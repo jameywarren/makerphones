@@ -9,18 +9,18 @@ related: [understanding-frequency-response, tuning-with-damping, damping-strateg
 read_time: 10
 tags: [measurement, tuning, frequency-response, target-curve]
 description: What measurement gives you that listening can't, and what it can't give you, plus why even a rough rig beats guessing once you're tuning a build.
-excerpt: Your ears are the final judge, but they're a moving target. Here's what measurement adds, catching what you can't hear, and turning "sounds off" into "here's the problem."
+excerpt: Your ears are the final judge, but they're a moving target. Measurement catches what you can't hear and turns "sounds off" into "here's the problem."
 ---
 
 *Measurement means running test tones close to your ears. Keep [Listening Safely](/learn/listening-safely/) in mind before your first sweep.*
 
-You can build and tune a good headphone entirely by ear, and plenty of great builds happen exactly that way. But there's a point in every build where measurement stops being optional and starts saving you hours: the point where you need to know *what's* actually happening. Measurement turns a vague feeling into something you can see and point at. That's why you pick up a mic.
+You can build and tune a good headphone entirely by ear, and plenty of great builds happen that way. But there's a point in every build where measurement stops being optional and starts saving you hours: the point where you need to know *what's* happening. Measurement turns a vague feeling into something you can see and point at.
 
 This chapter is about why measuring is worth the trouble, what it can and can't tell you, and how to hold your own measurements at the right level of trust, because a rig you misread is worse than no rig at all.
 
 ## Two different questions
 
-Your ears and a measurement rig don't answer the same question, and a builder needs both answers. Your ears tell you whether you *like* the sound: that's the only verdict that ultimately matters, and no graph overrides it. A measurement tells you *what the headphone is actually doing*: where the energy sits, where the imbalances are, what changed when you added felt. One's about taste; the other's about what's going on. Lean only on your ears and you'll guess wrong about why something sounds off. Lean only on the graph and you'll tune toward a number that sounds like hell.
+Your ears and a measurement rig don't answer the same question, and a builder needs both answers. Your ears tell you whether you *like* the sound: that's the only verdict that ultimately matters, and no graph overrides it. A measurement tells you *what the headphone is doing*: where the energy sits, where the imbalances are, what changed when you added felt. Lean only on your ears and you'll guess wrong about why something sounds off. Lean only on the graph and you'll tune toward a number that sounds like hell.
 
 ## What measurement gives you
 
@@ -30,21 +30,21 @@ Your ears and a measurement rig don't answer the same question, and a builder ne
 
 **Comparing to a target.** You can overlay your curve against a target, a research-based preference curve, a commercial headphone you like, or your own reference, and see precisely where and by how much you deviate. [Understanding frequency response](/learn/understanding-frequency-response) covers what those curves mean and why flat is not the goal.
 
-**Documenting your work.** Measure before and after each change and you build a record of what every tweak actually did. That record is what lets you back out of a change that made things worse, compare two builds honestly, and avoid repeating a mistake three sessions later. Memory is unreliable about sound; a saved measurement is not.
+**Documenting your work.** Memory is unreliable about sound, and a saved measurement is not. Measure before and after each change and you build a record of what every tweak did. That record is what lets you back out of a change that made things worse, compare two builds honestly, and avoid repeating a mistake three sessions later.
 
 ## What measurement can't do
 
-A measurement can't tell you whether you'll enjoy the headphone. A technically clean curve can sound wrong to you, and an unusual one can sound wonderful: preference is real and personal, and the graph has nothing to say about it. The curve helps you understand what's happening. It's not a score to chase.
+A measurement can't tell you whether you'll enjoy the headphone. A technically clean curve can sound wrong to you, and an unusual one can sound wonderful: preference is real and personal, and the graph has nothing to say about it. The curve helps you understand what's happening, but it isn't a score to chase.
 
 And your rig is not an industry-standard measurement head. A hobby setup gives you useful, repeatable *relative* information, but its absolute numbers are off, and some regions are barely trustworthy at all. The high treble especially, roughly the top octave, is extremely sensitive to your specific coupler, the exact seating, and tiny positional changes, so wild wiggles up there are often artifacts of your setup rather than real features of the headphone. Read your measurements as a reliable guide to *changes* and *shapes*, lean on them hard for that, and always confirm the final result with your ears.
 
 ## You're not chasing flat
 
-It's worth saying plainly, because the graph constantly tempts you toward it: the goal is not a flat line. We don't hear flat as neutral. The ear canal and the shape of the outer ear impose their own large response, a broad boost in the presence region and a roll-off pattern up top, which is exactly why measured target curves are tilted and bumped the way they are rather than ruler-straight. You're aiming at a target that accounts for how human hearing works, not at a horizon line. Tuning a headphone until its raw curve looks flat is a reliable way to make it sound thin and harsh. The listening research that produced those targets is mapped in [Sources & Further Reading](/learn/sources-and-further-reading/).
+The graph constantly tempts you toward a flat line, but flat is not the goal. We don't hear flat as neutral. The ear canal and the shape of the outer ear impose their own large response, a broad boost in the presence region and a roll-off pattern up top. That's why measured target curves are tilted and bumped the way they are rather than ruler-straight. You're aiming at a target that accounts for how human hearing works. Tuning a headphone until its raw curve looks flat is a reliable way to make it sound thin and harsh. The listening research that produced those targets is mapped in [Sources & Further Reading](/learn/sources-and-further-reading/).
 
 ## Calibrate your expectations
 
-The most useful first thing to do with a new rig isn't to measure your build: it's to measure a commercial headphone you know well. Seeing how a headphone you already understand looks on *your* rig teaches you what your particular setup does: where it reads high, where it reads low, how much the top octave jumps around between seatings. After that, every measurement of your own builds means more, because you know how to read your own instrument.
+The most useful first thing to do with a new rig is to measure a commercial headphone you know well, before you measure your build. Seeing how a headphone you already understand looks on *your* rig teaches you what your particular setup does: where it reads high, where it reads low, how much the top octave jumps around between seatings. After that, every measurement of your own builds means more, because you know how to read your own instrument.
 
 ## When you actually need it
 
@@ -58,7 +58,7 @@ Measure before *and* after every change, and save each file with a name that say
 
 :::caution
 - **Trusting absolute numbers from a hobby rig.** Read changes and shapes, not exact dB values as though they came from a reference head.
-- **Tuning to flat.** Chasing a ruler-straight graph fights the way you actually hear. Aim at a target curve instead.
+- **Tuning to flat.** Chasing a ruler-straight graph fights the way you hear. Aim at a target curve instead.
 - **Not saving measurements.** Without a record you can't compare, can't back out a bad change, and will repeat your own mistakes.
 - **Believing a single measurement.** Positioning varies seating to seating. Re-seat and remeasure before you act on a small feature. It may not be there the second time.
 - **Skipping the known-headphone check.** Measure something familiar first so you know how to read your own rig before you trust it on a build.
@@ -66,4 +66,4 @@ Measure before *and* after every change, and save each file with a name that say
 
 ## What's Next
 
-Knowing why to measure is one thing; getting a rig you can trust without spending thousands is the next, and a budget measurement setup, what to buy and how to assemble it, is where this section goes from here. Once you can measure, [tuning with damping](/learn/tuning-with-damping) puts the rig to work on an actual build.
+Next is getting a rig you can trust without spending thousands: a budget measurement setup, what to buy and how to assemble it. Once you can measure, [tuning with damping](/learn/tuning-with-damping) puts the rig to work on an actual build.
