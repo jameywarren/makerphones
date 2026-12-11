@@ -22,7 +22,7 @@ Before you even look at specs, answer these questions:
 
 **What's your sound signature preference?** Neutral and accurate, or fun and colored? Warm and smooth, or bright and detailed? This guides driver material and design choices.
 
-**What's your budget?** Be realistic. You can build excellent headphones with $15 Dayton Audio drivers, or spend $100+ on premium drivers. Neither is "wrong." They're different starting points.
+**What's your budget?** Be realistic. You can build excellent headphones with Dayton Audio drivers that cost a few dollars each, or spend $100+ on premium drivers. Neither is "wrong." They're different starting points.
 
 **Is this your first build?** If yes, choose forgiving drivers. Well-reviewed, popular options from known manufacturers. Save the exotic experiments for build #3.
 
@@ -54,9 +54,9 @@ Lower is generally better, but for headphone drivers, distortion at normal liste
 
 ## Recommended Drivers for First Builds
 
-### Budget Tier ($10–20 per pair)
+### Budget Tier (under $20 per pair)
 
-**Dayton Audio CE38MB-32 (38mm, 32Ω):** The one part in Dayton's catalog actually marketed as a headphone replacement driver, and remarkably good for the price. A solid first driver: decent frequency response, forgiving of enclosure variations, and cheap enough to buy extras for experimentation. One build note: the Mylar diaphragm is fragile, and Dayton specifies installing it behind a grille. Design your baffle accordingly.
+**Dayton Audio CE38MB-32 (38mm, 32Ω):** The one part in Dayton's catalog marketed as a headphone replacement driver, and the cheapest properly documented headphone driver: Dayton publishes its specs. It runs a few dollars each (the price is in [Sourcing Components](/learn/sourcing-components/)), cheap enough to buy extras for experimentation. How it sounds depends on the cup you put it in, so listen to it in yours, and measure it if you can. One build note: the Mylar diaphragm is fragile, and Dayton specifies installing it behind a grille. Design your baffle accordingly.
 
 A word about the rest of Dayton's CE series, because the names look tempting: it's mostly small *loudspeaker* drivers, 4 and 8Ω, paper or aluminum cones, that happen to be headphone-sized. The tell for headphone use is 32Ω impedance with a Mylar diaphragm, the "MB-32" type like the CE38MB-32. Don't drop a 4 or 8Ω cone driver into a headphone build and expect headphone behavior.
 
