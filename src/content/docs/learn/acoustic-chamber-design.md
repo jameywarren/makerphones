@@ -99,7 +99,7 @@ You can't easily add volume to a printed cup, but you can always take some away 
 Venting works the opposite way: easy to add, hard to take back once you've drilled it. So design vents you can open incrementally. The cheapest bass-tuning method in this whole hobby is to print the cup sealed but with a few small vent holes plugged, then open them one at a time and listen.
 
 :::tip
-Make your rear vents as small drilled holes you can cover with tape, and open them one at a time. It's the cheapest bass tuning you'll ever do: a roll of tape and your ears, with no reprinting or remodeling. Start fully taped, then peel one vent at a time and listen for where the boom lets go.
+Model your rear vents as small holes in the print, cover them with tape, and open them one at a time. It's the cheapest bass tuning you'll ever do: a roll of tape and your ears, with no reprinting or remodeling. Start fully taped, then peel one vent at a time and listen for where the boom lets go.
 :::
 
 ## Common Mistakes
