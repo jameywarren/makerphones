@@ -10,9 +10,9 @@ import { hatchV, arrowHead, sinePath } from './geometry';
 
 const cy = 180;
 const panels = [
-  { x: 170, name: 'FEEDFORWARD', sub: 'MIC OUTSIDE — PREDICTS', ff: true, fb: false },
-  { x: 410, name: 'FEEDBACK', sub: 'MIC AT THE EAR — CORRECTS', ff: false, fb: true },
-  { x: 650, name: 'HYBRID', sub: 'BOTH — PREDICT + CORRECT', ff: true, fb: true },
+  { x: 170, name: 'FEEDFORWARD', sub: 'MIC OUTSIDE: PREDICTS', ff: true, fb: false },
+  { x: 410, name: 'FEEDBACK', sub: 'MIC AT THE EAR: CORRECTS', ff: false, fb: true },
+  { x: 650, name: 'HYBRID', sub: 'BOTH: PREDICT + CORRECT', ff: true, fb: true },
 ];
 const sumArr1 = arrowHead(341, 404, 0, 5);
 const sumArr2 = arrowHead(430, 404, 0, 5);
@@ -32,7 +32,7 @@ const washAccent = 'color-mix(in srgb, var(--mp-accent) 7%, transparent)';
   viewBox="0 76 760 404"
   class="mp-dgm"
   role="img"
-  aria-label="Three ANC microphone topologies — feedforward with the mic outside the cup, feedback with the mic at the ear, and hybrid with both — above a summing diagram where noise plus inverted anti-noise leaves a much smaller residual, 20 to 30 decibels quieter at low frequencies"
+  aria-label="Three ANC microphone topologies (feedforward with the mic outside the cup, feedback with the mic at the ear, and hybrid with both) above a summing diagram where noise plus inverted anti-noise leaves a much smaller residual, 20 to 30 decibels quieter at low frequencies"
 >
   {
     panels.map((p) => (
@@ -75,7 +75,7 @@ const washAccent = 'color-mix(in srgb, var(--mp-accent) 7%, transparent)';
   <path d={sinePath(120, 404, 14, 64, 180)} fill="none" stroke={ink} stroke-width="1.5" stroke-dasharray="4 3"></path>
   <text x="120" y="376" font-size="10" font-weight="500" fill={label}>NOISE</text>
   <path d={sinePath(120, 404, 14, 64, 180, Math.PI)} fill="none" stroke={accent} stroke-width="2"></path>
-  <text x="196" y="440" font-size="10" font-weight="600" fill={accent}>ANTI-NOISE — INVERTED</text>
+  <text x="196" y="440" font-size="10" font-weight="600" fill={accent}>ANTI-NOISE: INVERTED</text>
   <circle cx="356" cy="404" r="13" fill="none" stroke={ink} stroke-width="1.5"></circle>
   <text x="356" y="408.5" font-size="11" font-weight="600" fill={dark} text-anchor="middle">Σ</text>
   <line x1="306" y1="404" x2="341" y2="404" stroke={ink} stroke-width="1.2"></line>
@@ -87,7 +87,7 @@ const washAccent = 'color-mix(in srgb, var(--mp-accent) 7%, transparent)';
   <text x="548" y="415" font-size="10" font-weight="500" fill={label}>AND ONLY DOWN LOW</text>
 
   <text x="24" y="470" font-size="10" font-weight="500" fill={label} opacity="0.9"
-    >JUST MIC PLACEMENT — FEEDFORWARD PREDICTS, FEEDBACK CORRECTS, HYBRID DOES BOTH AND COSTS BOTH.</text
+    >JUST MIC PLACEMENT: FEEDFORWARD PREDICTS, FEEDBACK CORRECTS, HYBRID DOES BOTH AND COSTS BOTH.</text
   >
 </svg>
 
