@@ -12,7 +12,7 @@ tags: [build-guide, first-build, beginner, project]
 
 You've read the manual, or skipped straight here, no judgment. Either way, it's time to build your first headphone. We're keeping it simple on purpose. The goal of a first build is going through the whole process once, and the headphone doesn't have to be perfect. Make the beginner mistakes where they're cheap, and come out understanding how all the pieces fit together. You'll build a better one next time. Everyone does. The first build is the hardest because everything is new.
 
-We'll build the most approachable thing there is: a simple over-ear with a single dynamic driver in a 3D-printed cup. One driver, no crossover, a design you can print and tune by ear. It touches every fundamental without the hard-mode complications.
+We'll build an approachable one: a simple over-ear with a single dynamic driver in a 3D-printed cup. One driver, no crossover, a design you can print and tune by ear. It touches every fundamental without the hard-mode complications.
 
 ## What you'll need
 
@@ -28,7 +28,7 @@ The driver is the heart of the build, so start here. For a first build, don't ch
 
 ## Stage 2: Get your cup
 
-You can design your own cup from scratch, [3D design for headphones](/learn/3d-design-for-headphones) walks through that, but for a first build the smarter move is to start from a known, simple design sized for your driver and modify it later once you understand what each change does. Lean toward an open or lightly vented cup. Open-back is the more forgiving choice for a beginner, because the seal is far less make-or-break than it is on a closed design. If you want to understand the volume and venting you're printing, [acoustic chamber design](/learn/acoustic-chamber-design) explains the levers.
+You can design your own cup from scratch, [3D design for headphones](/learn/3d-design-for-headphones) walks through that, but for a first build the smarter move is to start from a known, simple design sized for your driver and modify it later once you understand what each change does. The manual's own first build is [First Chair](/learn/first-chair-design-spec/), an open-back on-ear designed in the open. It's paused while the drivers get measured, and nothing in it has been print-verified yet, so this guide stays generic and works for any simple cup. Lean toward an open or lightly vented cup. Open-back is the more forgiving choice for a beginner, because the seal is far less make-or-break than it is on a closed design. If you want to understand the volume and venting you're printing, [acoustic chamber design](/learn/acoustic-chamber-design) explains the levers.
 
 ## Stage 3: Print the parts
 
