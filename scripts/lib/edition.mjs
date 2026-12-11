@@ -15,7 +15,7 @@
 export const BOOK_TITLE = 'The Art and Science of Headphone Design';
 export const BOOK_SUBTITLE =
   'A bench guide to how headphones are designed, measured & built';
-export const AUTHOR = 'Jamey Warren';             // pen name — byline on the cover + title page
+export const AUTHOR = 'Jamey Warren';             // preferred name (legal name James A. Warren); byline on the cover + title page
 export const COPYRIGHT_HOLDER = 'James A. Warren'; // legal name — copyright line + ISBN registrant of record
 export const IMPRINT = 'Warren Labs';
 
