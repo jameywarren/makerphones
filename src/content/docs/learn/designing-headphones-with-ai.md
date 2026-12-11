@@ -64,7 +64,7 @@ rendering a single piece of geometry.
 once, running batch operations against APIs. Where you'd reach for the command line, it's a
 productive layer on top.
 
-**Fusion 360 + Claude (MCP).** Autodesk and Anthropic shipped a Fusion integration on
+**Autodesk Fusion + Claude (MCP).** Autodesk and Anthropic shipped a Fusion integration on
 April 28, 2026, as part of Anthropic's "Claude for Creative Work" launch, one of nine
 design-tool connectors alongside Blender, Adobe, SketchUp and others. It lets Claude take real
 actions inside Fusion through natural language; Autodesk structured it as two MCPs, one for
@@ -106,11 +106,10 @@ doesn't require one. Less polished than Fusion (no surface tools, no fillet UI),
 iteration loop is dead simple. For open, reproducible designs, the code-based path has real
 merit: the files are text, they version-control naturally, and anyone can modify them.
 
-**Physical / production.** SendCutSend for laser-cut spring-steel arcs from a flat DXF
-(developed-arc geometry; ~$8–15 per piece at low quantity, dropping at volume); FDM print
-services (JLCPCB: cheap, slow) and SLA (Shapeways or Xometry: quality, expensive), or an
-inexpensive desktop printer once iteration frequency justifies it; Brainwavz HM5 pads as a
-common pad target for DIY headphones.
+**Physical / production.** FDM print services (JLCPCB: cheap, slow) and SLA (Shapeways or
+Xometry: quality, expensive), or an inexpensive desktop printer once iteration frequency
+justifies it. For pads, Brainwavz HM5 is one example of a common pad size for DIY
+headphones.
 
 ---
 
@@ -158,7 +157,7 @@ overselling.
 unpredictable. Tuning is a months-long process. AI doesn't shortcut any of it. It just makes
 the surrounding work less of a tax.
 
-**6. Two CAD paths, choose deliberately.** Fusion 360 + Claude MCP for polished work where
+**6. Two CAD paths, choose deliberately.** Autodesk Fusion + Claude MCP for polished work where
 industrial-design fit-and-finish matters. OpenSCAD or CadQuery for code-first,
 reproducibility-first work, which, for open and remixable designs, has real merit.
 
