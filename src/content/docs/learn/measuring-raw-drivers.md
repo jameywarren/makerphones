@@ -39,7 +39,7 @@ You need three things: the baffle, a measurement mic, and [REW](https://www.room
 
 Calibrate the mic first. This is the step people skip and then chase problems that were never real. Your mic shipped with a calibration file matched to its serial number; load it into REW's mic settings before you measure anything. Without it, the top octave will lie to you.
 
-Then lock your geometry down and don't touch it. Pick a mic distance and an on-axis spot over the driver and keep it identical for every driver you test. For comparison work, repeatability beats absolute accuracy every single time.
+Then lock your geometry down and don't touch it. Pick a mic distance and an on-axis spot over the driver and keep it identical for every driver you test. For comparison work, repeatability matters more than absolute accuracy.
 
 Set your levels so REW's input peaks land around −12 dBFS, and drive every driver at the same level, otherwise the sensitivity numbers aren't comparable. Run a log sweep from 20 Hz to 20 kHz.
 
@@ -47,7 +47,7 @@ Last, gate the measurement. Open the impulse response REW captured and set the w
 
 ## Two measurements worth adding
 
-Frequency response is only part of the story. Two more cheap measurements do most of the actual screening work.
+Frequency response is only part of the story. Two more cheap measurements do most of the screening work.
 
 Impedance is the big one. An impedance sweep is repeatable and doesn't care about your room or your mic. It hands you the free-air resonance (Fs), the voice-coil DC resistance, and the height and sharpness of the impedance peak. A driver with a rubbing or off-center coil gives itself away immediately as a ragged or doubled peak. The easy way to measure it is a Dayton DATS: a little USB pod you clip the driver leads to; it runs a sweep and reads out the numbers. You can also do it in REW with an interface and a sense resistor, but that's more fiddling and you have to mind your levels.
 
@@ -55,9 +55,9 @@ Distortion is the other. REW reports harmonic distortion straight from the same 
 
 ## Putting it to use
 
-Overlay everything in REW. Stack several samples of the same driver on one graph and watch how tightly they track through the midrange and treble. For a left/right pair, pick two that sit within a decibel or so of each other, mismatched channels are something you'll hear, and something you can't easily fix later.
+Overlay everything in REW. Stack several samples of the same driver on one graph and watch how tightly they track through the midrange and treble. For a left/right pair, pick two that sit within a decibel or so of each other. Mismatched channels are something you'll hear, and something you can't easily fix later.
 
-Then compare different candidates against each other and against whatever you were hoping for. You're not looking for perfection; you're looking for healthy, consistent, and roughly in range. A driver with a wild peak, a ragged impedance curve, or high distortion is telling you something. Believe it, and set it aside.
+Then compare different candidates against each other and against whatever you were hoping for. You're looking for healthy, consistent, and roughly in range, not perfection. A driver with a wild peak, a ragged impedance curve, or high distortion is telling you something. Believe it, and set it aside.
 
 That's the entire point of the bench: ten minutes here means you'll never again find out a driver was a dud *after* you've built a headphone around it.
 
@@ -75,7 +75,7 @@ That's the entire point of the bench: ten minutes here means you'll never again 
 
 ## What's Next
 
-Once you can trust a driver, the next step is measuring it loaded, in a cup, with pads, the way it'll actually be heard. That's where a coupler comes in, and [tuning with damping](/learn/tuning-with-damping) puts one to work on a finished cup.
+Once you can trust a driver, the next step is measuring it loaded, in a cup, with pads, the way it'll be heard. That takes a coupler, and [tuning with damping](/learn/tuning-with-damping) puts one to work on a finished cup.
 
 If you don't have a coupler rig yet, the [budget measurement setup](/learn/budget-measurement-setup) walks through the gear, and [taking and interpreting measurements](/learn/taking-and-interpreting-measurements) goes deeper on reading the curves. And if you're not yet sure which driver to put on the baffle in the first place, start with the [driver selection guide](/learn/driver-selection-guide).
 
@@ -94,4 +94,4 @@ If you don't have a coupler rig yet, the [budget measurement setup](/learn/budge
 
 ### Put a driver on the bench
 
-Build the baffle, load your calibration file into REW, and measure the first driver in your parts bin. Then measure a second one and overlay them. That single graph is the start of everything that follows.
+Build the baffle, load your calibration file into REW, and measure the first driver in your parts bin. Then measure a second one and overlay them.
