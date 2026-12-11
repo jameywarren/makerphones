@@ -54,7 +54,7 @@ One thing that stays hidden, though, is damping. The specific combination of dam
 
 ## Expect to build more prototypes than you think
 
-If there's one number worth tattooing somewhere, it's this: serious headphone designs go through roughly `15–40 prototypes` before a version ships. The first one almost never sounds right, the fourth is closer, and the design the company ships might be revision twenty. So when a DIY builder gets frustrated and walks away after `3–4 iterations`, they're not failing, they're stopping early by professional standards. Version one is a draft whose whole job is to tell you what to fix in version two.
+If there's one thing worth tattooing somewhere, it's this: serious headphone designs go through dozens of prototypes before a version ships. The first one almost never sounds right, the fourth is closer, and the design the company ships might be revision twenty. So when a DIY builder gets frustrated and walks away after `3–4 iterations`, they're not failing, they're stopping early by professional standards. Version one is a draft whose whole job is to tell you what to fix in version two.
 
 ## Where DIY builders win
 
