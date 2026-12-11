@@ -16,7 +16,7 @@ under the [Creative Commons Attribution-NonCommercial 4.0 license](https://creat
 Your builds are yours. Anything you make by following the manual, including things you sell,
 is not covered by this license; it only covers the written content itself.
 
-**Design files.** The Daily Driver is genuinely open source, and unlike the manual, it carries
+**Design files.** The Daily Driver is open source, and unlike the manual, it carries
 no non-commercial restriction. The whole repo, CAD models, STLs, the headband DXF, and the
 [design spec](/learn/daily-driver-design-spec/), is released under the
 [MIT License](https://github.com/makerphones/daily-driver/blob/main/LICENSE). Download it, modify

@@ -13,6 +13,6 @@ The Daily Driver is being designed with AI as a design partner; the
 workflow, and the [design methodology](/learn/design-methodology/) chapter describes the build
 process being followed. The source files live in the open at
 [github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver), and the
-[About page](/about/) has the short version of what the Daily Driver is.
+[About page](/about/) has a short description of the Daily Driver.
 
 The first entries are being written now.

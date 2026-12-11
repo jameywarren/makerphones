@@ -24,7 +24,7 @@ written down for makers instead.
 ### With thanks
 
 Two debts sit behind this manual. I owe my headphone knowledge, specifically, to **Tyll
-Hertsens** of HeadRoom — much of what's here traces back to him. And my real audio-engineering
+Hertsens** of HeadRoom. Much of what's here traces back to him. And my real audio-engineering
 education came from **Michael and Eben Grace**: the years I spent at Grace Design, working
 directly under the two brothers, were my true schooling in this craft.
 
