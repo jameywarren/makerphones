@@ -26,7 +26,7 @@ Unused ISBNs still in the block (for future editions/formats — e.g. hardcover,
 
 ## Names
 - **Legal:** James A. (Arthur) Warren — copyright holder + Bowker registrant of record.
-- **Pen name / byline:** Jamey Warren — on the cover and title page.
+- **Byline (preferred name, not a pen name):** Jamey Warren — on the cover and title page.
 - In `scripts/lib/edition.mjs` (one place, imported by the print, EPUB and render scripts): `AUTHOR`, `COPYRIGHT_HOLDER`, `ISBN_PAPERBACK`, `ISBN_EBOOK`, the edition statement, and `REVISION`.
 
 ## Where it's sold
