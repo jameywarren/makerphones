@@ -24,7 +24,7 @@ const { label, src, alt = '', height = 240, placeholder = 'PHOTO TO COME' } = As
       src ? (
         <img class="mp-plate-img" {src} {alt} style={`height: ${height}px;`} loading="lazy" />
       ) : (
-        <div class="mp-plate-empty" style={`height: ${height}px;`} role="img" aria-label={`${label} — photo to come`}>
+        <div class="mp-plate-empty" style={`height: ${height}px;`} role="img" aria-label={`${label}: photo to come`}>
           <span class="mono">{placeholder}</span>
         </div>
       )
