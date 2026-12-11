@@ -1,6 +1,6 @@
 ---
 title: About
-description: Who writes the makerphones Reference Manual, and the open-back headphone being designed in the open with AI as a design partner, the Daily Driver.
+description: Who writes the makerphones Reference Manual, and the headphones being designed in the open, First Chair first and the Daily Driver behind it.
 tableOfContents: false
 ---
 
@@ -28,16 +28,20 @@ Hertsens** of HeadRoom. Much of what's here traces back to him. And my real audi
 education came from **Michael and Eben Grace**: the years I spent at Grace Design, working
 directly under the two brothers, were my true schooling in this craft.
 
-## The Daily Driver
+## The builds
 
-The Daily Driver is the process happening in the open: an open-back headphone being designed with
-the same methods these chapters teach, driver selection, baffle and enclosure design, damping,
-measurement, voicing, and with AI as a design partner, the workflow the
-[Designing Headphones with AI](/learn/designing-headphones-with-ai/) chapter lays out. The full
-[design spec](/learn/daily-driver-design-spec/) is published in the build guides, and the source
-files live in the open at
-[github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver). The design
-story and its measurements will follow here as the build progresses.
+First Chair is the current build and the one to start with: an open-back on-ear, chosen because
+it needs less hardware than the Daily Driver and has no ear seal to get right. It's paused while the drivers get
+measured, and nothing has been print-verified yet. Its
+[design spec](/learn/first-chair-design-spec/) is in the build guides, and the source files live
+at [github.com/makerphones/first-chair](https://github.com/makerphones/first-chair).
+
+The Daily Driver, an open-back over-ear, is paused behind it. It's being designed with AI as a
+design partner, the workflow the
+[Designing Headphones with AI](/learn/designing-headphones-with-ai/) chapter lays out. Its
+[design spec](/learn/daily-driver-design-spec/) and
+[source files](https://github.com/makerphones/daily-driver) are published too. The design
+story and the measurements will follow here as the builds progress.
 
 ## The manual
 
