@@ -115,7 +115,7 @@ the backend keywords (Section 3) pull the book into adjacent shelves
 **Tagline (1 line):**
 > Read it once and the line stops being a mystery — you'll know what to change, and why.
 
-**Description (~185 words):**
+**Description (~210 words):**
 
 A headphone is a small, stubborn acoustic system — a driver, a sealed cavity, a
 pad against your skull — and every decision you make about it shows up in the
@@ -130,8 +130,11 @@ seven hands-on build guides and seven appendices, including a glossary and
 supplier lists. Every figure is drawn, not photographed — diagrams you could
 redraw at the bench.
 
-Written by an engineer who has spent 25+ years in pro audio and tuned headphones
-where the coffee is cold and the seal is never quite right. For the people who
+Written by Jamey Warren. He started in audio in 1997 as the first employee at
+Grace Design, working under Michael and Eben Grace. He later spent three stints
+at HeadRoom, starting in sales and finishing as President and CEO from 2012 to
+2017. He calls those years his University of Rock & Roll. He runs Warren Labs
+in Livingston, Montana. For the people who
 actually open the cup: DIY builders, audio engineers, and anyone who wants to
 stop trusting graphs they can't interpret.
 
@@ -139,11 +142,11 @@ stop trusting graphs they can't interpret.
 
 ## 6. Author bio (~60 words)
 
-> **Jamey Warren** has spent 25+ years in professional audio. He was employee #1
-> at Grace Design, then VP and later CEO of HeadRoom, where he relaunched the
-> headphone-amplifier line and tested thousands of headphones. He now designs
-> the open-back "Daily Driver" in the open. He writes down the manufacturer
-> knowledge usually locked behind NDAs — for makers instead.
+> **Jamey Warren** started in audio in 1997 as the first employee at Grace
+> Design, working under Michael and Eben Grace. He later spent three stints at
+> HeadRoom, starting in sales and finishing as President and CEO from 2012 to
+> 2017. He calls those years his University of Rock & Roll. He runs Warren Labs
+> in Livingston, Montana.
 
 ---
 
@@ -155,7 +158,7 @@ bought"-style positioning and in jacket/marketing copy.
 1. **Loudspeaker and Headphone Handbook** — John Borwick (Routledge/Focal
    Press). The closest reference by title, but a multi-author academic handbook
    spanning loudspeakers; headphones are a chapter, not the spine. *This book is
-   headphone-first and written by one bench engineer, not a committee.*
+   headphone-first and written by one person at the bench, not a committee.*
 
 2. **Designing Audio Power Amplifiers** — Bob Cordell (McGraw-Hill/Routledge).
    The genre model: six parts, comprehensive, engineer-authored. *Cordell builds
