@@ -8,7 +8,7 @@ related: [3d-design-for-headphones, budget-measurement-setup, acoustic-modeling,
 tags: [resources, tools, software, community, appendix]
 ---
 
-A short, curated set of the tools and communities that make building easier. This covers software, model libraries, and people, not parts suppliers, which have their own directory. Tools change, so treat this as a starting map rather than a fixed list, and favor whatever you'll actually learn well over whatever is newest.
+A short, curated set of the tools and communities that make building easier. This covers software, model libraries, and people, not parts suppliers, which have their own directory. Tools change, so treat this as a starting map rather than a fixed list, and favor whatever you'll learn well over whatever is newest.
 
 ## CAD and 3D modeling
 
@@ -26,7 +26,7 @@ Two free tools sit alongside REW once you have a measurement in hand. **AutoEq**
 
 ## Acoustic modeling and simulation
 
-For predicting how a driver and chamber will behave before you build, the accessible tools work on the lumped-element approach. **Hornresp** is free and widely used and handles sealed and vented systems well. **AKABAK** is a professional electroacoustic simulator with a free version that does everything but save results, coupling lumped-element and boundary-element methods. **VituixCAD** is free and excellent for crossovers and diffraction, more loudspeaker-oriented but useful background. Full finite-element packages exist but are priced for industry. [Acoustic modeling](/learn/acoustic-modeling) covers how to use these and, importantly, their limits.
+For predicting how a driver and chamber will behave before you build, the accessible tools work on the lumped-element approach. **Hornresp** is free and widely used and handles sealed and vented systems well. **AKABAK** is a professional electroacoustic simulator with a free version that does everything but save results, coupling lumped-element and boundary-element methods. **VituixCAD** is free and excellent for crossovers and diffraction, more loudspeaker-oriented but useful background. Full finite-element packages exist but are priced for industry. [Acoustic modeling](/learn/acoustic-modeling) covers how to use these and their limits.
 
 ## Model libraries
 
@@ -42,4 +42,4 @@ The DIY headphone and audio communities are where the real knowledge lives, and 
 
 ## A note on staying current
 
-Software versions, module availability, and prices move faster than a reference manual can. When a chapter names a specific tool or part, treat it as a pointer to a category as much as a recommendation, and check current options before you buy. The principles hold; the products around them won't.
+Software versions, module availability, and prices move faster than a reference manual can. When a chapter names a specific tool or part, treat it as a pointer to a category as much as a recommendation, and check current options before you buy. The principles will still hold when the products around them have changed.
