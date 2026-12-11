@@ -9,10 +9,10 @@ related: [sourcing-components, impedance-and-sensitivity, driver-technologies, y
 read_time: 7
 tags: [components, beginner, drivers, selection, practical]
 description: "Learn how to choose the right drivers for your DIY headphone build: size, impedance, materials, and specific recommendations for beginners."
-excerpt: "Hundreds of drivers are available, but which one is right for your build? Here's a practical guide to driver selection based on 25+ years of experience."
+excerpt: "Hundreds of drivers are available. This is a practical guide to picking the right one for your build, based on 25+ years of experience."
 ---
 
-Standing in front of Parts Express's website or scrolling through AliExpress listings, you hit the same wall everyone does: there are hundreds of options. How do you choose? What actually matters? Here's the decision process I use when selecting drivers, based on 25+ years of working with headphones.
+Standing in front of Parts Express's website or scrolling through AliExpress listings, you hit the same wall everyone does: there are hundreds of options. How do you choose? What matters? This is the decision process I use when selecting drivers, based on 25+ years of working with headphones.
 
 ## Start with Your Use Case
 
@@ -68,11 +68,11 @@ A word about the rest of Dayton's CE series, because the names look tempting: it
 
 At this level, you're buying drivers used in mid-range commercial headphones. You'll find some options on AliExpress from Chinese suppliers, but quality control is inconsistent. Research thoroughly before spending significant money.
 
-Honestly? For your first build, don't spend more than $30 on drivers. The enclosure design and tuning matters more. Save the premium drivers for a build where you have the skills to let them shine.
+For your first build, don't spend more than $30 on drivers. The enclosure design and tuning matters more. Save the premium drivers for a build where you have the skills to let them shine.
 
 ## AliExpress: Proceed with Caution
 
-AliExpress has inexpensive headphone drivers, and some are genuinely good. But the quality control is wildly inconsistent. The driver you buy may or may not match the advertised specs. Channel matching between left and right can be poor. Fakes of popular driver models exist.
+AliExpress has inexpensive headphone drivers, and some are good. But the quality control is wildly inconsistent. The driver you buy may or may not match the advertised specs. Channel matching between left and right can be poor. Fakes of popular driver models exist.
 
 If you use AliExpress:
 
