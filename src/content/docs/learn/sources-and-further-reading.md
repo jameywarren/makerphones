@@ -2,7 +2,7 @@
 title: "Sources & Further Reading"
 handle: sources-and-further-reading
 type: appendix
-description: "The credible sources behind headphone design, foundational acoustics texts, the Harman preference research, measurement standards, and the public measurement databases, sorted by what they're actually for."
+description: "The credible sources behind headphone design, foundational acoustics texts, the Harman preference research, measurement standards, and the public measurement databases, sorted by what they're for."
 excerpt: "A curated map of the credible headphone-design literature, the foundational texts, the Harman research, the standards, and the measurement databases, with an honest note on where to start."
 related: [understanding-frequency-response, why-measure-headphones, taking-and-interpreting-measurements, design-resources]
 tags: [sources, research, literature, measurement, standards, appendix]
@@ -11,7 +11,7 @@ tags: [sources, research, literature, measurement, standards, appendix]
 Reliable information on headphone design is scattered, and it clusters at two ends: deep
 acoustic theory, and a fast-moving pile of measurement data, with surprisingly little practical
 "how to actually build one" in between. That gap is much of why makerphones exists. This page is
-the shelf we wish we'd had: the credible sources worth your time, sorted by what they're actually
+the shelf we wish we'd had: the credible sources worth your time, sorted by what they're
 for, with an honest note on where to start.
 
 ---
@@ -33,9 +33,9 @@ The rest of this page is the full shelf.
 
 ---
 
-## Foundational theory — acoustics and transducers
+## Foundational theory: acoustics and transducers
 
-The bedrock. Rigorous, math-heavy, and not light reading, but the physics actually lives here.
+The bedrock. Rigorous, math-heavy, and not light reading, but the physics lives here.
 
 - **Beranek & Mellow, *Acoustics: Sound Fields and Transducers*** (and the second edition,
   *Acoustics: Sound Fields, Transducers and Vibration*). Tim Mellow's modern update of Leo
@@ -44,12 +44,12 @@ The bedrock. Rigorous, math-heavy, and not light reading, but the physics actual
   reference for the underlying physics.
 - ***Loudspeaker and Headphone Handbook*, edited by John Borwick** (3rd ed., 2001). Mostly a
   loudspeaker book, but **the "Headphones" chapter (ch. 14, by C.A. Poldy)** is an extended,
-  genuinely comprehensive treatment of headphone acoustics, one of the most thorough single
+  comprehensive treatment of headphone acoustics, one of the most thorough single
   references on the subject in print.
 
 ---
 
-## The science of "good" — psychoacoustics and preference
+## The science of "good": psychoacoustics and preference
 
 The modern revolution: rigorous listening research into what people actually prefer, which
 gave the field a shared target.
@@ -97,7 +97,7 @@ How measurement gets defined, so different rigs can agree.
 
 ## Measurement data and the modern ecosystem
 
-Where makers and enthusiasts actually live now: public databases and open tools built on the
+Where makers and enthusiasts live now: public databases and open tools built on the
 research above.
 
 > These are live sites, tools, and hardware. Links, ownership, and methods change. Treat the
@@ -115,7 +115,7 @@ research above.
   more. The underlying hardware varies: often a GRAS rig (the 45-series, or the 43-series), but Rtings, for one, uses other measurement heads.
 - **A standing caveat:** measurements shift with the rig, the seating, and the pad wear, and a
   headphone never sounds *exactly* like its graph. Read measurements as strong guidance, not
-  gospel, which is why [good measurement means averaging several
+  gospel. That's why [good measurement means averaging several
   seatings](/learn/taking-and-interpreting-measurements/).
 
 ---
@@ -127,7 +127,7 @@ Where the conversation happens and questions get answered.
 - **Head-Fi:** the largest and longest-running headphone enthusiast community.
 - **Audio Science Review (ASR):** measurement- and data-focused discussion.
 - **r/headphones, the DIY-audio forums, and the Fostex T50RP modding community:** where the
-  practical build-and-mod conversation actually happens, scattered as it is.
+  practical build-and-mod conversation happens, scattered as it is.
 - **The Audio Engineering Society (AES):** the professional body, its conventions, and its
   E-Library; the front door to the formal literature.
 
