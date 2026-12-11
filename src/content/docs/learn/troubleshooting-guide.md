@@ -16,7 +16,7 @@ Almost always one of two things. First, **reversed polarity**: if one channel is
 
 ## Boomy, one-note, or boxy bass
 
-This one lives in the chamber. A **rear chamber that's too small** is the classic cause: the trapped air stiffens and piles the bass onto one frequency. The fix is volume or venting, not foam: open a vent, or move to a larger rear volume. A small, pluggable vent opened one hole at a time is the cheapest way to dial it in. See [acoustic chamber design](/learn/acoustic-chamber-design).
+This one lives in the chamber. A **rear chamber that's too small** is the classic cause: the trapped air stiffens and piles the bass onto one frequency. The fix for that is volume or venting, not foam on the walls (a thin lining absorbs little this low): open a vent, or move to a larger rear volume. A small, pluggable vent opened one hole at a time is the cheapest way to dial it in. If the chamber is right and one tall peak is left, a little loose fill behind the driver is the damping move. See [acoustic chamber design](/learn/acoustic-chamber-design).
 
 ## One channel dead or quiet
 
@@ -28,7 +28,7 @@ A **channel mismatch**, and it's mechanical as often as electrical. Confirm both
 
 ## Harsh, hard, or fatiguing treble
 
-Usually a **resonance** ringing somewhere. If it's a sharp peak, a thin ring of damping in the front cavity can tame it, but apply it sparingly, because too much dulls the whole top end. If the hardness is more of a smear, it's often the cup walls or reflections; line the walls with felt. See [damping strategy and application](/learn/damping-strategy-and-application).
+Usually a **resonance** ringing somewhere. If it's a sharp peak, a thin ring of damping in the front cavity, or a small piece of felt over part of the driver face, can tame it, but apply it sparingly, because too much dulls the whole top end. If the hardness is more of a smear, it's often reflections inside the cup; line the walls with felt. If the walls themselves ring when you tap them, felt won't help, and the ringing-cup section below is the one you want. See [damping strategy and application](/learn/damping-strategy-and-application).
 
 ## Dead, lifeless, no air
 
