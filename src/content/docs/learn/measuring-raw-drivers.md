@@ -55,7 +55,7 @@ Distortion is the other. REW reports harmonic distortion straight from the same 
 
 ## Putting it to use
 
-Overlay everything in REW. Stack several samples of the same driver on one graph and watch how tightly they track through the midrange and treble. For a left/right pair, pick two that sit within a decibel or so of each other. Mismatched channels are something you'll hear, and something you can't easily fix later.
+Overlay everything in REW. Stack several samples of the same driver on one graph and watch how tightly they track through the midrange and treble. For a left/right pair, pick two raw drivers whose curves sit within a decibel or so of each other on the baffle. That's tighter than a finished pair will hold, because pads and seal add their own spread. Mismatched channels are something you'll hear, and something you can't easily fix later.
 
 Then compare different candidates against each other and against whatever you were hoping for. You're looking for healthy, consistent, and roughly in range, not perfection. A driver with a wild peak, a ragged impedance curve, or high distortion is telling you something. Believe it, and set it aside.
 
