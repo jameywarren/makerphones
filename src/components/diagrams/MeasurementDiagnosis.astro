@@ -34,10 +34,10 @@ function path(fn: (lg: number) => number): string {
 }
 
 const flags = [
-  { n: '01', f: 45, lab: 'BASS DOWN, LOW END ONLY', fix: 'SEAL LEAK — RE-SEAT PADS, RETEST', lx: 110, ly: 120, fn: measured, below: false },
-  { n: '02', f: 5000, lab: 'SHARP, HIGH-Q PEAK', fix: 'CAVITY RESONANCE — DAMP THE FRONT', lx: 404, ly: 112, fn: measured, below: false },
+  { n: '01', f: 45, lab: 'BASS DOWN, LOW END ONLY', fix: 'SEAL LEAK: RE-SEAT PADS, RETEST', lx: 110, ly: 120, fn: measured, below: false },
+  { n: '02', f: 5000, lab: 'SHARP, HIGH-Q PEAK', fix: 'CAVITY RESONANCE: DAMP THE FRONT', lx: 404, ly: 112, fn: measured, below: false },
   // 03 marks the R trace where it sits under L, so its label hangs below the curves
-  { n: '03', f: 700, lab: 'CHANNELS DIVERGE', fix: 'MISMATCH — SEAL, DAMPING, OR DRIVER', lx: 300, ly: 326, fn: other, below: true },
+  { n: '03', f: 700, lab: 'CHANNELS DIVERGE', fix: 'MISMATCH: SEAL, DAMPING, OR DRIVER', lx: 300, ly: 326, fn: other, below: true },
 ];
 
 const ink = 'var(--mp-charcoal)';
@@ -51,7 +51,7 @@ const faint = 'var(--mp-faint)';
   viewBox="0 92 760 380"
   class="mp-dgm"
   role="img"
-  aria-label="A measured frequency-response trace against the expected curve with three problem features flagged: bass loss from a seal leak, a sharp high-Q resonance peak near 5 kilohertz, and the two channels diverging by a few decibels through the midrange — each flag paired with its fix. Illustrative curves, level in decibels against frequency"
+  aria-label="A measured frequency-response trace against the expected curve with three problem features flagged: bass loss from a seal leak, a sharp high-Q resonance peak near 5 kilohertz, and the two channels diverging by a few decibels through the midrange. Each flag is paired with its fix. Illustrative curves, level in decibels against frequency"
 >
   <path d={path(healthy)} fill="none" stroke={faint} stroke-width="1.2" stroke-dasharray="5 4"></path>
   <path d={path(other)} fill="none" stroke={label} stroke-width="1.6" stroke-dasharray="2 3"></path>
@@ -92,14 +92,14 @@ const faint = 'var(--mp-faint)';
   }
 
   <line x1={x0} y1="434" x2={x0 + 24} y2="434" stroke={accent} stroke-width="2.2"></line>
-  <text x={x0 + 32} y="437.5" font-size="10" font-weight="500" fill={label}>MEASURED — L</text>
+  <text x={x0 + 32} y="437.5" font-size="10" font-weight="500" fill={label}>MEASURED · L</text>
   <line x1={x0 + 150} y1="434" x2={x0 + 174} y2="434" stroke={label} stroke-width="1.6" stroke-dasharray="2 3"></line>
-  <text x={x0 + 182} y="437.5" font-size="10" font-weight="500" fill={label}>MEASURED — R</text>
+  <text x={x0 + 182} y="437.5" font-size="10" font-weight="500" fill={label}>MEASURED · R</text>
   <line x1={x0 + 300} y1="434" x2={x0 + 324} y2="434" stroke={faint} stroke-width="1.2" stroke-dasharray="5 4"></line>
   <text x={x0 + 332} y="437.5" font-size="10" font-weight="500" fill={label}>EXPECTED</text>
 
   <text x="24" y="462" font-size="10" font-weight="500" fill={label} opacity="0.9"
-    >EVERY WIGGLE HAS A CAUSE AND A FIX — READ WHERE, HOW SHARP, AND ONE CHANNEL OR BOTH.</text
+    >EVERY WIGGLE HAS A CAUSE AND A FIX. READ WHERE, HOW SHARP, AND ONE CHANNEL OR BOTH.</text
   >
 </svg>
 
