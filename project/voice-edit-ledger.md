@@ -85,3 +85,5 @@ verification re-ran the harness and diffed the worst offenders.
 - **Lock-in:** "Avoiding AI tells" checklist appended to the Content & Style Guide (v1.4);
   `scripts/voice-lint.mjs` is the runnable gate (`--ci` fails on HARD tells).
 - **Deferred:** full `astro build` validation until the concurrent book-PDF render released `dist/`.
+
+> **Note, 2026-12-11.** The "HeadRoom cables" anecdote was corrected by Jamey: it was not a blind test and there were no trained listeners. The current wording in `cables-connectors-hardware.mdx` is his account. Treat the new wording as the anecdote to protect, and never restore the old one. Source: `hq/BIOFACTS.md`.
