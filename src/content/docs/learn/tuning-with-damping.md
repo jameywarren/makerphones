@@ -9,10 +9,10 @@ related: [damping-strategy-and-application, why-measure-headphones, damping-mate
 read_time: 10
 tags: [tuning, damping, measurement, frequency-response]
 description: "The measurement-driven tuning loop: read the curve, make one targeted change, remeasure, repeat. How to turn a measurement into a fix, and when to stop."
-excerpt: "This is where measurement and damping meet: a tight loop of measure, change one thing, measure again. Here's how to read the curve and act on it without chasing your tail."
+excerpt: "Measurement and damping meet in a tight loop: measure, change one thing, measure again. How to read the curve and act on it without chasing your tail."
 ---
 
-With a rig you can trust and some damping material on the bench, you can tune by data instead of by guess. The loop itself is simple, almost embarrassingly so. The discipline to run it cleanly is the entire game, and it's where most builders trip, by changing too much at once and learning nothing from any of it.
+With a rig you can trust and some damping material on the bench, you can tune by data instead of by guess. The loop itself is simple, almost embarrassingly so. The hard part is the discipline to run it cleanly. Most builders trip there, by changing too much at once and learning nothing from any of it.
 
 Everything in [damping strategy and application](/learn/damping-strategy-and-application) about where damping goes and what it does still applies here. This chapter just adds a measurement at every step, so you're acting on what you can see rather than what you hope is true.
 
@@ -54,7 +54,7 @@ The advice above tells you *which way* to move; this table tells you *what to re
 A *dip* is usually not a damping problem. Damping removes energy; it can't add it, so no amount of foam will fill a hole in the response. A thin low end means the headphone isn't producing enough down there: check the seal, the chamber volume, and the pad depth, or change the driver. That's a design fix, and no amount of damping substitutes for it.
 :::
 
-## What one pass actually looks like
+## What one pass looks like
 
 Say your build measures with a tall, narrow peak in the upper bass and an otherwise reasonable curve. You take it three times, re-seating between each, and the peak holds steady every time, so it's real, not an artifact. You add a small amount of fill behind the driver, nothing else, and remeasure with the same seating routine. The peak drops by a few decibels and widens slightly; the rest of the curve barely moves. Good. That's the placement working. You note the change in your log, listen to confirm the boom has eased without the bass going lifeless, and decide whether the remaining peak is worth another small pass or whether you've reached the point of diminishing returns.
 
@@ -62,16 +62,16 @@ String a handful of those clean passes together and you've tuned a headphone del
 
 ## One change at a time
 
-This is the rule that makes the whole method work, so it bears repeating: change one thing, then measure. Overlay the new curve on the previous one and look only at the difference. If you change three things between measurements, you've learned nothing reliable about any of them, and you'll drift toward over-damping, because each individual change felt harmless on its own.
+Change one thing, then measure. It's the rule that makes the whole method work, so it bears repeating. Overlay the new curve on the previous one and look only at the difference. If you change three things between measurements, you've learned nothing reliable about any of them, and you'll drift toward over-damping, because each individual change felt harmless on its own.
 
 ## Knowing when to stop
 
-Stop when the curve is close to your target *and* it sounds right to you. Both conditions have to be met together; either one alone will mislead you. Chasing the last decibel on the graph past the point where it sounds good is exactly how you over-damp a build into lifelessness: the graph improves while the music gets worse.
+Stop when the curve is close to your target *and* it sounds right to you. Both conditions have to be met together; either one alone will mislead you. Chasing the last decibel on the graph past the point where it sounds good is how you over-damp a build into lifelessness: the graph improves while the music gets worse.
 
 The first few changes do most of the work, and after that you hit diminishing returns fast. Obsessing over tiny wiggles isn't worth it, especially since many of those wiggles are your rig's artifacts rather than anything a listener would ever notice. Knowing when a build is *done* is as much a skill as knowing what to change, and it's mostly the discipline to stop when both your eyes and your ears agree.
 
 :::tip
-Keep a log. Name each measurement file with what you changed: "rear-fill-2g," "wall-felt," "front-ring-thin." Three sessions in, that log is how you remember what worked, avoid repeating a change that didn't, and stop going in circles. It's the cheapest tool in the whole process and the one builders most often skip, right up until the night they wish they hadn't.
+Keep a log. Name each measurement file with what you changed: "rear-fill-2g," "wall-felt," "front-ring-thin." Three sessions in, that log is how you remember what worked, avoid repeating a change that didn't, and stop going in circles. It's the cheapest tool in the whole process and the one builders most often skip.
 :::
 
 ## Common Mistakes
