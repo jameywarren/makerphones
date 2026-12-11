@@ -30,11 +30,11 @@ Pads are acoustic parts as much as comfort parts, so this is a real decision. De
 
 ## Damping materials
 
-You rarely need a branded kit. Acoustic foam, felt, fiber fill or natural wool, and even modeling clay for baffles are inexpensive from general craft, hardware, and online sources, and many builders buy what amounts to a lifetime's supply for the price of a single branded mod kit. The branded kits save you the cutting and the guesswork, which has value for a first project, but the materials themselves are commodity items. [Damping materials](/learn/damping-materials) covers what each one does.
+You rarely need a branded kit. Acoustic foam, felt, fiberfill or natural wool, and even modeling clay for baffles are inexpensive from general craft, hardware, and online sources, and many builders buy what amounts to a lifetime's supply for the price of a single branded mod kit. The branded kits save you the cutting and the guesswork, which has value for a first project, but the materials themselves are commodity items. [Damping materials](/learn/damping-materials) covers what each one does.
 
 ## Cable and connectors
 
-DIY-audio retailers and the marketplace carry headphone cable and the connectors you'll need: 3.5 mm and 2.5 mm plugs, mini-XLR for balanced connections, and MMCX or two-pin for in-ear monitors. [Cables, connectors, and hardware](/learn/cables-connectors-hardware) covers the choices and the wiring.
+DIY-audio retailers and the marketplace carry headphone cable and the connectors you'll need: 3.5mm and 2.5mm plugs, mini-XLR for balanced connections, and MMCX or two-pin for in-ear monitors. [Cables, connectors, and hardware](/learn/cables-connectors-hardware) covers the choices and the wiring.
 
 ## Filament and 3D printing
 

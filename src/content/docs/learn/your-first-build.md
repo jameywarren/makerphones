@@ -16,7 +16,7 @@ We'll build the most approachable thing there is: a simple over-ear with a singl
 
 ## What you'll need
 
-**Materials:** a single full-range dynamic driver, an inexpensive, well-regarded model in the common 40 mm class is a perfect place to start; filament (PLA or PETG) for the cups and baffles; a set of ear pads; a length of cable and a connector; some felt or fiber fill for damping; a headband, either printed or repurposed from an old pair; and basic hardware, screws or a gasket to hold the driver.
+**Materials:** a single full-range dynamic driver, an inexpensive, well-regarded model in the common 40mm class is a perfect place to start; filament (PLA or PETG) for the cups and baffles; a set of ear pads; a length of cable and a connector; some felt or fiberfill for damping; a headband, either printed or repurposed from an old pair; and basic hardware, screws or a gasket to hold the driver.
 
 **Tools:** access to a 3D printer; a soldering iron and solder; a hobby knife and basic hand tools; optionally a multimeter; and, if you catch the bug, a measurement rig later on.
 

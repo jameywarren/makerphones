@@ -52,7 +52,7 @@ This also lets you iterate one piece at a time: if the chamber's wrong, you repr
 
 A model that looks right on screen can be impossible to print or impossible to fit together. Build these in from the start:
 
-**Wall thickness.** Too thin and a cup wall warps as it cools and rings when the driver plays. For a structural cup, 2–3 mm of PETG is a sensible starting point, rigid and acoustically dead without wasting filament. Tune from there.
+**Wall thickness.** Too thin and a cup wall warps as it cools and rings when the driver plays. For a structural cup, 2–3mm of PETG is a sensible starting point, rigid and acoustically dead without wasting filament. Tune from there.
 
 **Tolerance and fit.** Printed parts aren't dimensionally perfect, and they vary printer to printer. Any two parts that mate need a planned gap, a few tenths of a millimeter for a friction fit, and the only way to know the right number for *your* printer is to test it.
 
@@ -69,7 +69,7 @@ Before you commit to an eight-hour cup print, print a small test coupon that exe
 ## Common Mistakes
 
 :::caution
-- **Modeling parts to exact nominal size.** A 40.0 mm bore for a 40.0 mm driver gives you a part that won't seat, or one that's loose. Add clearance, tuned to your printer with test fits.
+- **Modeling parts to exact nominal size.** A 40.0mm bore for a 40.0mm driver gives you a part that won't seat, or one that's loose. Add clearance, tuned to your printer with test fits.
 - **Walls too thin to be dead.** A thin cup rings and colors the sound. Give structural walls real thickness.
 - **Printing threads.** They strip under assembly. Use heat-set inserts for anything you'll take apart.
 - **Supports on a sealing surface.** Support scars wreck a pad or driver seal. Reorient or split the part so critical faces print clean.

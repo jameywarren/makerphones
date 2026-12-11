@@ -52,7 +52,7 @@ That's **seating and seal variation**, and it's normal to a degree, but if it's 
 
 ## Measurements that don't match anyone else's
 
-Expected, and not a fault. Different rigs aren't comparable, and a hobby rig isn't an industry-standard head: it's reliable to roughly 10 kHz and reads relative, not absolute. Use your measurements to track *your* changes and match *your* channels, not to chase someone else's graph. See [budget measurement setup](/learn/budget-measurement-setup).
+Expected, and not a fault. Different rigs aren't comparable, and a hobby rig isn't an industry-standard head: it's reliable to roughly 10kHz and reads relative, not absolute. Use your measurements to track *your* changes and match *your* channels, not to chase someone else's graph. See [budget measurement setup](/learn/budget-measurement-setup).
 
 ## When in doubt
 

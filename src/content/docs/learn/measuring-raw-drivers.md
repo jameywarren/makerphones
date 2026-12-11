@@ -41,7 +41,7 @@ Calibrate the mic first. This is the step people skip and then chase problems th
 
 Then lock your geometry down and don't touch it. Pick a mic distance and an on-axis spot over the driver and keep it identical for every driver you test. For comparison work, repeatability matters more than absolute accuracy.
 
-Set your levels so REW's input peaks land around −12 dBFS, and drive every driver at the same level, otherwise the sensitivity numbers aren't comparable. Run a log sweep from 20 Hz to 20 kHz.
+Set your levels so REW's input peaks land around −12 dBFS, and drive every driver at the same level, otherwise the sensitivity numbers aren't comparable. Run a log sweep from 20Hz to 20kHz.
 
 Last, gate the measurement. Open the impulse response REW captured and set the window to end just before the first reflection shows up. That window sets the lowest frequency your gated curve is honest down to, and the higher your baffle sits, the lower that limit goes.
 

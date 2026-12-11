@@ -12,7 +12,7 @@ description: "Where and how to apply damping in your build to fix specific probl
 excerpt: Damping isn't "add foam until it sounds better." Each placement fixes a specific problem. How to think about where it goes and why.
 ---
 
-Damping is the finest tuning lever you have, and the easiest one to overdo. [Damping materials](/learn/damping-materials) covered what to use: felt, open-cell foam, fiber fill, and what each does to sound. This chapter is about where to put it and why, which is a different and more useful skill than knowing the materials. A builder who understands placement can tune a headphone with a single sheet of felt; a builder who doesn't will stuff a cup full of foam and wonder why it went dead.
+Damping is the finest tuning lever you have, and the easiest one to overdo. [Damping materials](/learn/damping-materials) covered what to use: felt, open-cell foam, fiberfill, and what each does to sound. This chapter is about where to put it and why, which is a different and more useful skill than knowing the materials. A builder who understands placement can tune a headphone with a single sheet of felt; a builder who doesn't will stuff a cup full of foam and wonder why it went dead.
 
 ## Damping solves problems, not "general badness"
 

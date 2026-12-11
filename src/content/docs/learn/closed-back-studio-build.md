@@ -16,7 +16,7 @@ This is a real step up, so it's worth doing after you've got a build or two behi
 
 ## What you'll need
 
-**Materials:** a driver that handles a sealed load well, controlled bass rather than already-boomy; filament, with PETG worth considering here for its extra mass and damping in the shell; a sealed cup design, possibly with a small tuned vent; good isolating pads that seal well, leatherette or protein leather seal better than velour; cable and a connector; more damping material than an open-back build needs: felt, foam, fiber fill, and modeling clay for the baffle; a headband; and hardware with gaskets for a proper seal.
+**Materials:** a driver that handles a sealed load well, controlled bass rather than already-boomy; filament, with PETG worth considering here for its extra mass and damping in the shell; a sealed cup design, possibly with a small tuned vent; good isolating pads that seal well, leatherette or protein leather seal better than velour; cable and a connector; more damping material than an open-back build needs: felt, foam, fiberfill, and modeling clay for the baffle; a headband; and hardware with gaskets for a proper seal.
 
 **Tools:** a 3D printer; a soldering iron and solder; hand tools; a multimeter is worth having; and a measurement rig is strongly recommended, because closed-back hides its problems and a rig is what lets you find them.
 

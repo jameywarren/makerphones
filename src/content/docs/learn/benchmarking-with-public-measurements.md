@@ -58,7 +58,7 @@ The database tells you where good headphones land; your own rig tells you where 
 ## Common Mistakes
 
 :::caution
-- **Matching absolute decibels across rigs.** Your 8 kHz peak and theirs aren't measuring the same thing. Compare shape, never raw level. This is the single biggest mistake, and it sends people down rabbit holes that don't exist.
+- **Matching absolute decibels across rigs.** Your 8kHz peak and theirs aren't measuring the same thing. Compare shape, never raw level. This is the single biggest mistake, and it sends people down rabbit holes that don't exist.
 - **Treating one measurement as gospel.** Even on a GRAS rig, a single seating shifts the result, and unit-to-unit variation between two copies of the same headphone is real. The good public measurers average several seatings; your numbers deserve the same respect before you trust them.
 - **Chasing an exact copy of a database curve.** It was measured on different hardware, on a different physical unit, maybe with different pads than yours. Aim for the overall shape, not an exact match to their line.
 - **Forgetting it's data, not preference.** A target tells you what most listeners prefer on average. It doesn't tell you what *you* prefer. Use the databases as a starting line, then trust your own ears to make the last calls.

@@ -21,7 +21,7 @@ The manual uses a fair amount of vocabulary, and most of it is defined where it 
 
 **Bass reflex**: An enclosure design that uses a tuned port to extend bass response below the driver's sealed-box rolloff. Also called a vented enclosure.
 
-**Break-up mode**: A condition where different parts of the diaphragm move non-uniformly, producing resonances typically above 5 kHz.
+**Break-up mode**: A condition where different parts of the diaphragm move non-uniformly, producing resonances typically above 5kHz.
 
 **Boundary element method (BEM)**: A simulation technique that solves the wave equation across a 3D mesh, used for radiation and diffraction. More accurate and more demanding than lumped-element modeling.
 
@@ -39,7 +39,7 @@ The manual uses a fair amount of vocabulary, and most of it is defined where it 
 
 **CSD (cumulative spectral decay)**: A "waterfall" plot showing how energy at each frequency decays over time, revealing resonances that ring on after the signal stops.
 
-**Damping**: Material (felt, foam, fiber fill) added to absorb acoustic energy, used to tame resonances, reflections, and excess bass.
+**Damping**: Material (felt, foam, fiberfill) added to absorb acoustic energy, used to tame resonances, reflections, and excess bass.
 
 **Diaphragm**: The thin membrane that moves to push air and create sound. The heart of any driver.
 
@@ -63,7 +63,7 @@ The manual uses a fair amount of vocabulary, and most of it is defined where it 
 
 **Harman target**: A research-based preference curve describing how a neutral-sounding headphone tends to measure on a standard rig. A common reference target, not a law.
 
-**IEC 60318-4**: The standard (often called "711") for the coupler used in headphone and IEM measurement. Reliable to roughly 10 kHz.
+**IEC 60318-4**: The standard (often called "711") for the coupler used in headphone and IEM measurement. Reliable to roughly 10kHz.
 
 **Impedance**: The driver's opposition to current, in ohms, and how it varies with frequency. Affects how it pairs with an amplifier.
 
@@ -79,7 +79,7 @@ The manual uses a fair amount of vocabulary, and most of it is defined where it 
 
 **Mass loading**: Adding mass to a vibrating structure to lower its resonant frequency and damp structural vibrations. Different from acoustic damping: it affects the structure, not the air.
 
-**Nominal impedance**: A single representative impedance value for a driver, typically measured at 1 kHz. The actual impedance varies with frequency.
+**Nominal impedance**: A single representative impedance value for a driver, typically measured at 1kHz. The actual impedance varies with frequency.
 
 **Open-back**: A design with a vented or open rear, giving a more spacious, natural sound but little isolation and bass that leaks out both ways.
 

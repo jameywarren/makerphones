@@ -26,7 +26,7 @@ Everything you need for a complete headphone build:
 
 ## Drivers: Your Main Suppliers
 
-**Parts Express (parts-express.com):** The go-to source for North American DIY builders: reliable quality control, reasonable prices, fast shipping. One caution about the house brand: most of the Dayton Audio catalog is loudspeaker drivers, not headphone drivers. The one Dayton part that genuinely belongs in a headphone build is the CE38MB-32 (part # 285-131), a 38 mm, 32-ohm mini driver around $3.49 that Dayton actually markets as a headphone replacement driver, and that the DIY community has real build history with. Its known character: bass-heavy in a closed-back design, so plan your damping accordingly.
+**Parts Express (parts-express.com):** The go-to source for North American DIY builders: reliable quality control, reasonable prices, fast shipping. One caution about the house brand: most of the Dayton Audio catalog is loudspeaker drivers, not headphone drivers. The one Dayton part that genuinely belongs in a headphone build is the CE38MB-32 (part # 285-131), a 38mm, 32Ω mini driver around $3.49 that Dayton actually markets as a headphone replacement driver, and that the DIY community has real build history with. Its known character: bass-heavy in a closed-back design, so plan your damping accordingly.
 
 **Madisound (madisound.com):** Another excellent US supplier. More focused on high-end components, sometimes carries drivers you won't find elsewhere. Good customer service and technical knowledge.
 
@@ -40,7 +40,7 @@ Ear pad sourcing depends on your design. If you're using an existing headphone c
 
 **Geekria (geekria.com):** Specializes in replacement audio accessories. Better quality than random Amazon generics, reasonable prices, good selection of materials.
 
-**Brainwavz (brainwavzaudio.com):** Well-regarded in the DIY community for quality pads. Earpads are their specialty. Higher price but consistent quality.
+**Brainwavz (brainwavzaudio.com):** Well-regarded in the DIY community for quality pads. Ear pads are their specialty. Higher price but consistent quality.
 
 **What to look for in pads:** Inner diameter (must match your design), material (velour for breathability, leather/pleather for isolation), depth/thickness (affects driver-to-ear distance and sound), and attachment method (many DIY designs use a simple friction ring).
 

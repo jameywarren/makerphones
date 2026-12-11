@@ -40,7 +40,7 @@ For portable use: 32Ω. Full stop. For desktop use with amplification: 32–150�
 
 ### Sensitivity: How Loud Will They Get?
 
-For portable use, you need at least 95 dB/mW, ideally 100+ dB/mW. For desktop use with a proper amp, sensitivity matters less. Your amp compensates.
+For portable use, you need at least 95dB/mW, ideally 100+ dB/mW. For desktop use with a proper amp, sensitivity matters less. Your amp compensates.
 
 ### Frequency Response: What Does It Show?
 
@@ -58,7 +58,7 @@ Lower is generally better, but for headphone drivers, distortion at normal liste
 
 **Dayton Audio CE38MB-32 (38mm, 32Ω):** The one part in Dayton's catalog actually marketed as a headphone replacement driver, and remarkably good for the price. A solid first driver: decent frequency response, forgiving of enclosure variations, and cheap enough to buy extras for experimentation. One build note: the Mylar diaphragm is fragile, and Dayton specifies installing it behind a grille. Design your baffle accordingly.
 
-A word about the rest of Dayton's CE series, because the names look tempting: it's mostly small *loudspeaker* drivers, 4 and 8 ohm, paper or aluminum cones, that happen to be headphone-sized. The tell for headphone use is 32-ohm impedance with a Mylar diaphragm, the "MB-32" type like the CE38MB-32. Don't drop a 4 or 8 ohm cone driver into a headphone build and expect headphone behavior.
+A word about the rest of Dayton's CE series, because the names look tempting: it's mostly small *loudspeaker* drivers, 4 and 8Ω, paper or aluminum cones, that happen to be headphone-sized. The tell for headphone use is 32Ω impedance with a Mylar diaphragm, the "MB-32" type like the CE38MB-32. Don't drop a 4 or 8Ω cone driver into a headphone build and expect headphone behavior.
 
 ### Mid-Range Tier ($20–50 per pair)
 
