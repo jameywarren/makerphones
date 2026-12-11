@@ -39,7 +39,7 @@ export const MANUAL_PARTS: ManualPart[] = [
     num: 2,
     title: 'Components & Materials',
     level: 'Beginner → Intermediate',
-    desc: 'Drivers, chambers, pads, damping, cables: what each part does, and where to actually get it.',
+    desc: 'Drivers, chambers, pads, damping, cables: what each part does, and where to get it.',
     handles: [
       'driver-selection-guide',
       'sourcing-components',
