@@ -9,7 +9,7 @@ related: [ear-pads-and-comfort, damping-materials, open-vs-closed-back-design, 3
 read_time: 8
 tags: [components, intermediate, acoustics, design, enclosure]
 description: "Learn how acoustic chamber design affects headphone sound: volume, shape, materials, and how to design enclosures that work."
-excerpt: "Your driver is only half the equation. The enclosure around it shapes everything from bass extension to midrange clarity."
+excerpt: "Your driver is only half the equation. The enclosure around it shapes everything from bass level to midrange clarity."
 ---
 
 import Figure from '../../../components/Figure.astro';
@@ -21,7 +21,7 @@ You can have the best drivers in the world, but put them in the wrong enclosure 
 
 As we discussed in [How Headphones Create Sound](/learn/how-headphones-create-sound/), you're building a complete acoustic system, not a driver housing. The chamber affects:
 
-- **Bass extension and level:** Chamber volume is directly related to how deep your bass goes and how loud it is
+- **Bass level:** Chamber volume changes the bass. How low it holds depends a lot on the seal
 - **Resonances:** Every enclosed volume has resonant frequencies, peaks and dips that color the sound
 - **Driver behavior:** The back pressure in a closed chamber affects the driver's compliance and resonant frequency
 - **Damping requirements:** Chamber shape and volume determine where and how much damping you need
@@ -58,7 +58,7 @@ The front chamber, the space between driver and ear, is primarily determined by 
 Push the driver farther from your ear and a few things happen together:
 
 - Reduces high-frequency energy (highs fall off with distance)
-- Creates a slightly larger front chamber volume (more bass, more spacious sound)
+- Creates a slightly larger front chamber volume, which moves the bass and upper mids (which way depends on the seal, so measure it)
 - Can improve soundstage (more "room" for the sound)
 
 Pull it closer and you get the reverse:
@@ -71,7 +71,7 @@ Standard over-ear pads are typically 18–25mm deep. This range works well for m
 
 ## Chamber Shape: Why Asymmetry Helps
 
-A perfectly cylindrical chamber with parallel walls creates standing waves at specific frequencies. These show up as peaks in your frequency response and usually sound unpleasant, often described as a "boxiness" or "cupped hands" character.
+A perfectly cylindrical chamber with parallel walls creates standing waves at specific frequencies. These show up as peaks in your frequency response, high up. A cup is too small for standing waves down where boxiness sits (300Hz–1kHz): the lowest mode of a 100mm cavity is about 1.7kHz. That boxy, "cupped hands" character comes from the cup and its air acting on the driver.
 
 Commercial headphone manufacturers use several strategies to minimize standing wave problems:
 
@@ -89,7 +89,7 @@ The material your cup is made from affects the sound. Hard, rigid materials refl
 
 **PLA (3D printing):** Rigid, resonant. Good for structural parts but the material itself can ring. Adding internal damping materials compensates. Brittle. Consider PETG for structural pieces.
 
-**PETG (3D printing):** Slightly more flexible than PLA, less resonant. Better choice for structural components like headbands. Similar acoustic properties to PLA for cups.
+**PETG (3D printing):** Slightly more flexible than PLA and less brittle. Better choice for structural components like headbands. Similar acoustic properties to PLA for cups, so the material won't quiet the shell. Thicker walls and ribs do that.
 
 **Wood:** Naturally damped compared to plastic. Wood cups have a reputation for "warmth" that may partly be acoustic (internal damping) and partly the resonant character of wood itself. Harder to work with but worth exploring later.
 
