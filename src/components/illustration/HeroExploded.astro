@@ -171,14 +171,14 @@ const ring = (cx: number, cy: number, rO: number, rI: number) =>
         <text x="554" y="44" font-size="9.5" font-weight="500" fill={label} text-anchor="middle">HEADBAND</text>
         <line x1="554" y1="50" x2="554" y2="74" stroke={faint} stroke-width="1"></line>
         <circle cx="554" cy="74" r="2.2" fill={faint}></circle>
-        <text x="812" y="170" font-size="9.5" font-weight="500" fill={label}>ASSEMBLED — R</text>
+        <text x="812" y="170" font-size="9.5" font-weight="500" fill={label}>ASSEMBLED · R</text>
         <line x1="818" y1="176" x2="730" y2="216" stroke={faint} stroke-width="1"></line>
         <circle cx="730" cy="216" r="2.2" fill={faint}></circle>
         {parts.map((p, i) => {
           const c = CALLOUTS[p.id];
           return (
             <g>
-              <text x={c.lx} y={c.ly} font-size="9.5" font-weight="500" fill={label} text-anchor={c.anchor === 'end' ? 'end' : 'start'}>{`0${i + 1} — ${p.label}`}</text>
+              <text x={c.lx} y={c.ly} font-size="9.5" font-weight="500" fill={label} text-anchor={c.anchor === 'end' ? 'end' : 'start'}>{`0${i + 1} · ${p.label}`}</text>
               <line x1={c.anchor === 'end' ? c.lx + 6 : c.lx - 6} y1={c.ly - 4} x2={c.tx} y2={c.ty} stroke={faint} stroke-width="1" />
               <circle cx={c.tx} cy={c.ty} r="2.2" fill={faint} />
             </g>
