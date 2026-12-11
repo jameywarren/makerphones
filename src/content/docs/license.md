@@ -17,7 +17,8 @@ Your builds are yours. Anything you make by following the manual, including thin
 is not covered by this license; it only covers the written content itself.
 
 **Design files.** The Daily Driver is open source, and unlike the manual, it carries
-no non-commercial restriction. The whole repo, CAD models, STLs, the headband DXF, and the
-[design spec](/learn/daily-driver-design-spec/), is released under the
+no non-commercial restriction. The whole repo, including the
+[design spec](/learn/daily-driver-design-spec/) and the parametric CAD source that generates
+the printable parts, is released under the
 [MIT License](https://github.com/makerphones/daily-driver/blob/main/LICENSE). Download it, modify
 it, build it, and sell what you make. All I ask is credit to makerphones by [Warren Labs](https://warrenlabs.com).
