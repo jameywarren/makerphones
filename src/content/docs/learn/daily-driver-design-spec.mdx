@@ -1,5 +1,5 @@
 ---
-title: "Daily Driver — Design Spec"
+title: "Daily Driver: Design Spec"
 handle: daily-driver-design-spec
 type: build-guide
 read_time: 12
@@ -16,16 +16,16 @@ import PartsViewer from '../../../components/PartsViewer.astro';
   groups="https://makerphones.github.io/daily-driver/models/daily-driver.groups.json"
 />
 
-🧊 **Spin it in 3D** — drag to orbit, scroll to zoom, slide to **explode**, click a part to **isolate** it, and toggle the **reference head** on to preview the worn fit. This is the live model, developed in the open at [github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver). **Want every part to print?** [See the full parts list →](/learn/daily-driver-parts/)
+🧊 **Spin it in 3D**: drag to orbit, scroll to zoom, slide to **explode**, click a part to **isolate** it, and toggle the **reference head** on to preview the worn fit. This is the live model, developed in the open at [github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver). **Want every part to print?** [See the full parts list →](/learn/daily-driver-parts/)
 
 **Status:** Design phase, CAD in progress. This document is the functional spec the CAD is
 built against, and the reference behind the build guide, the parts list, and the measurements.
 
 :::note[Reconciliation in progress (2026-06-27)]
 The **live 3D model above** and the repo's `DESIGN-LOG.md`, `BOM.md`, and `PARTS.md` are the
-authoritative current state. Some prose below predates recent decisions — the headband is now a
+authoritative current state. Some prose below predates recent decisions: the headband is now a
 sprung **Beyerdynamic metal bow**, the cup↔yoke joint a **shoulder-screw pivot**, the earcup a
-**one-piece** shell, and the driver a **Kingstate 40 mm** — a full spec refresh follows the
+**one-piece** shell, and the driver a **Kingstate 40 mm**. A full spec refresh follows the
 current readiness pass (acoustics + headband).
 :::
 
@@ -58,9 +58,9 @@ Four printed/sourced parts per side, each interface independently iterable:
 ```
 SPRING STEEL ARC  (sourced, laser-cut flat, formed over a jig)
         |
-SLIDER × 2  (printed) — adjusts length, wraps the arc, carries the yoke pivot post
+SLIDER × 2  (printed): adjusts length, wraps the arc, carries the yoke pivot post
         |
-YOKE × 2  (printed) — connects slider to cup, allows ±20° tilt
+YOKE × 2  (printed): connects slider to cup, allows ±20° tilt
         |
 CUP ASSEMBLY × 2  (printed: cup shell + separate baffle plate)
 ```
@@ -91,10 +91,10 @@ touching the others.
 
 ### Cup shell
 - **Symmetric**: identical left and right; L/R marked in the surface only.
-- **Acoustic volumes** (computed from the geometry, so they track the design — full breakdown in the
+- **Acoustic volumes** (computed from the geometry, so they track the design, with the full breakdown in the
   repo's generated `ACOUSTICS.md`):
-  - Rear (cup interior): **~143 cc** (⌀78 × 30 mm — the earlier "~90 cc" was an arithmetic slip)
-  - Front (ear ↔ baffle): **~68 cc** (pad opening ⌀60 × 24 mm pad depth — the main tuning lever)
+  - Rear (cup interior): **~143 cc** (⌀78 × 30 mm. The earlier "~90 cc" was an arithmetic slip.)
+  - Front (ear ↔ baffle): **~68 cc** (pad opening ⌀60 × 24 mm pad depth, the main tuning lever)
   - Total enclosed: **~211 cc**. Parameterized for easy adjustment (the reasoning lives in
     [acoustic chambers and enclosures](/learn/acoustic-chambers-and-enclosures/)).
 - **Open-back vent**: ring of 6–8 oval slots on the rear face, ~40% open area.
@@ -279,7 +279,7 @@ specific driver against the selection criteria above, ideally one with published
 
 ---
 
-## Locked vs. open — for the form/industrial-design work
+## Locked vs. open, for the form/industrial-design work
 
 **Locked (the design must respect these):**
 
