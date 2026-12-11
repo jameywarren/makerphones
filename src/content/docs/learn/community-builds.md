@@ -3,12 +3,12 @@ title: Community Builds
 handle: community-builds
 type: appendix
 description: "A place for builds from the community, yours included. Why sharing builds matters, what makes a build worth documenting, and how to contribute one."
-excerpt: "The manual teaches the how. This is where builders show what they made: successes, failures, and iterations alike. Here's why it matters and how to share yours."
+excerpt: "The manual teaches the how. On this page builders show what they made: successes, failures, and iterations alike. Why it matters and how to share yours."
 related: [manufacturing-for-consistency, troubleshooting-guide, damping-strategy-and-application]
 tags: [community, builds, showcase, appendix]
 ---
 
-The rest of this manual is me telling you how to build a headphone. This section is for everybody else's builds, yours included. It's where people show what they actually made, and over time it becomes the most useful part of the whole resource, because a real build that someone documented well teaches more than any chapter can.
+The rest of this manual is me telling you how to build a headphone. This section is for everybody else's builds, yours included. It's where people show what they made, and over time it becomes the most useful part of the whole resource, because a real build that someone documented well teaches more than any chapter can.
 
 ## Why builds are worth sharing
 
@@ -18,9 +18,9 @@ The failures and the iterations matter just as much as the finished result. The 
 
 ## What makes a build worth documenting
 
-A great shared build is one another person could actually replicate, and that comes down to documentation. The single most valuable thing you can include is the build spec, in the spirit of [manufacturing for consistency](/learn/manufacturing-for-consistency): the driver you used, the chamber design and dimensions, the damping recipe by weight and placement, the print profile, and the assembly steps. "Some felt in the back" tells the next person nothing. "This much fill behind the driver, this lining on the walls" lets them build it.
+A great shared build is one another person could replicate, and that comes down to documentation. The single most valuable thing you can include is the build spec, in the spirit of [manufacturing for consistency](/learn/manufacturing-for-consistency): the driver you used, the chamber design and dimensions, the damping recipe by weight and placement, the print profile, and the assembly steps. "Some felt in the back" tells the next person nothing. "This much fill behind the driver, this lining on the walls" lets them build it.
 
-Beyond the spec, a few things lift a write-up. Measurements, if you have them, so others can see what you achieved and aim at it. The process, including what went wrong and how you fixed it, because that's where the real teaching happens. And photos, because seeing the build is half of understanding it. None of this needs to be polished. An honest, well-documented build beats a beautiful one with no details every time.
+Beyond the spec, a few things lift a write-up. Measurements, if you have them, so others can see what you achieved and aim at it. The process, including what went wrong and how you fixed it, because that's where the real teaching happens. And photos, because seeing the build is half of understanding it. None of this needs to be polished. An honest, well-documented build is worth more than a beautiful one with no details.
 
 ## Modding a commercial headphone first
 
@@ -44,11 +44,11 @@ The best first build is the one you actually finish. That means constrained scop
 
 **Use a driver with published specs.** A driver with full published Thiele-Small parameters lets you check your design intent against real numbers before you cut or print anything, instead of guessing and hoping.
 
-**Plan for disassembly.** You will open the headphone at least five times during tuning, so design the closure to be reopened: screws rather than glue for driver mounting, a solid mechanical pad attachment, accessible wiring. Builds that are hard to take apart stop getting tuned, which is the same as stopping before they're good.
+**Plan for disassembly.** You will open the headphone at least five times during tuning, so design the closure to be reopened: screws rather than glue for driver mounting, a solid mechanical pad attachment, accessible wiring. Builds that are hard to take apart stop getting tuned before they're good.
 
 **Measure at each step.** Without measurement you're guessing; with it you're iterating. You don't need expensive gear. The budget measurement setup guide covers a rig that gets you there for not much money.
 
-**Keep a dated build journal.** Note what you changed, when, and what it did. Acoustic tuning has enough variables that memory alone isn't reliable, and even a plain text file with dated notes means you can reproduce your successes and actually understand your failures.
+**Keep a dated build journal.** Note what you changed, when, and what it did. Acoustic tuning has enough variables that memory alone isn't reliable, and even a plain text file with dated notes means you can reproduce your successes and understand your failures.
 
 ## How to share yours
 
