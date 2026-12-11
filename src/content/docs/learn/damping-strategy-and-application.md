@@ -9,7 +9,7 @@ related: [damping-materials, acoustic-chamber-design, tuning-with-damping, drive
 read_time: 10
 tags: [damping, tuning, build, acoustics]
 description: "Where and how to apply damping in your build to fix specific problems: a strategy for using felt, foam, and fill instead of just stuffing the cup."
-excerpt: Damping isn't "add foam until it sounds better." Each placement fixes a specific problem. Here's how to think about where it goes and why.
+excerpt: Damping isn't "add foam until it sounds better." Each placement fixes a specific problem. How to think about where it goes and why.
 ---
 
 Damping is the finest tuning lever you have, and the easiest one to overdo. [Damping materials](/learn/damping-materials) covered what to use: felt, open-cell foam, fiber fill, and what each does to sound. This chapter is about where to put it and why, which is a different and more useful skill than knowing the materials. A builder who understands placement can tune a headphone with a single sheet of felt; a builder who doesn't will stuff a cup full of foam and wonder why it went dead.
@@ -34,7 +34,7 @@ Work from coarse to fine: the placements with the biggest effect first, the deli
 
 **Over a vent (resistive damping).** Covering a vent or port with a layer of felt or foam doesn't block it: it adds resistance, slowing the airflow through it. This is how you fine-tune a vent's effect without changing its size, and it's a gentler control than drilling.
 
-**In the front cavity, around the driver.** This affects treble, and it's the riskiest spot. A thin ring of felt can tame a sharp treble peak, but a little too much and the whole top end goes dull and closed-in. Use it sparingly, deliberately, and never as a default first move.
+**In the front cavity, around the driver.** This affects treble, and it's the riskiest spot. A thin ring of felt can tame a sharp treble peak, but a little too much and the whole top end goes dull and closed-in. Use it sparingly, and never as a default first move.
 
 ## Less is more
 
@@ -57,13 +57,13 @@ Damping refines a chamber; it can't rescue a badly wrong one. If the rear volume
 ## Common Mistakes
 
 :::caution
-- **Stuffing the cup full "to be safe."** This kills bass and life. More damping isn't safer — it just trades one problem for a worse one (dead bass).
+- **Stuffing the cup full "to be safe."** This kills bass and life. More damping isn't safer. It trades one problem for a worse one (dead bass).
 - **Asymmetric damping between channels.** Different fill in left and right gives you an imbalance you'll hear but can't easily place. Match them exactly.
 - **Using damping to fix a wrong chamber.** It can't. Sort the volume and the seal first, then voice with damping.
 - **Gluing before tuning.** Commit only once you're sure. Keep everything removable while you work.
-- **Chasing a treble peak into a dull top end.** A thin ring is plenty up front. Too much felt and you've traded a peak for a lifeless treble, a worse trade than you think.
+- **Chasing a treble peak into a dull top end.** A thin ring is plenty up front. Too much felt and you've made a worse trade than you think: a peak for a lifeless treble.
 :::
 
 ## What's Next
 
-You can do all of this by ear, and many great builds are tuned exactly that way. But the moment you want to see what each change actually does, and stop guessing, you bring in measurement. [Tuning with damping](/learn/tuning-with-damping) is the measurement-driven version of everything here: measure, change one thing, measure again, and watch the problem shrink.
+You can do all of this by ear, and many great builds are tuned that way. But the moment you want to see what each change does, and stop guessing, you bring in measurement. [Tuning with damping](/learn/tuning-with-damping) is the measurement-driven version of everything here: measure, change one thing, measure again, and watch the problem shrink.
