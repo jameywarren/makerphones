@@ -8,8 +8,9 @@ at [makerphones.com](https://makerphones.com).
 
 **Resource mode:** the manual is the product. No commerce is built; the
 content stays portable (clean Markdown + frontmatter) for a deterministic
-Shopify conversion later. See `Project-Compass.md` for positioning, the
-canonical author bio, and voice rules — it is authoritative.
+Shopify conversion later. See `Project-Compass.md` for positioning and
+voice rules — it is authoritative. The author bio there is a copy; the
+owner of every career fact is hq/BIOFACTS.md and hq/career/timeline.md.
 
 ## Layout
 
