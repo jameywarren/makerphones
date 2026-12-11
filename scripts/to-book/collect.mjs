@@ -375,13 +375,17 @@ function processFigures(inner, chapterNum, lof) {
 }
 
 /** Resolve in-prose cross-references: a link to /learn/<handle> for a numbered
- *  chapter gets a "(Chapter N)" tag appended (print isn't clickable). */
+ *  chapter gets a "(Chapter N)" tag appended (print isn't clickable), and a
+ *  link to a web-only page gets "(online at makerphones.com)". */
 function linkChapterRefs(html, handleNum) {
   return html.replace(
     /<a\b[^>]*href="[^"]*\/learn\/([a-z0-9-]+)\/?[^"]*"[^>]*>[\s\S]*?<\/a>/g,
     (m, handle) => {
       const n = handleNum.get(handle);
-      return n ? `${m}<span class="xref"> (Chapter ${n})</span>` : m;
+      if (n) return `${m}<span class="xref"> (Chapter ${n})</span>`;
+      // A page that is on the site but not in the book: say where it is.
+      if (WEB_ONLY.includes(handle)) return `${m}<span class="xref"> (online at makerphones.com)</span>`;
+      return m;
     },
   );
 }
