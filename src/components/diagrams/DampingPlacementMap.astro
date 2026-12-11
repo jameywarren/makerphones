@@ -12,10 +12,10 @@ const bx = 430,
   cy = 250;
 
 const zones = [
-  { n: '01', name: 'REAR CHAMBER', fx: 'ABSORBS THE BACK WAVE — KILLS BOXINESS', lx: 60, ly: 130, tx: 300, ty: 196, start: false },
-  { n: '02', name: 'DRIVER FRONT', fx: 'FELT DISC — TAMES TREBLE PEAKS', lx: 545, ly: 130, tx: 472, ty: cy - 14, start: true },
-  { n: '03', name: 'CUP WALLS', fx: 'MASS + FOAM LINING — STOPS SHELL RING', lx: 60, ly: 390, tx: 252, ty: 330, start: false },
-  { n: '04', name: 'BAFFLE', fx: 'SEAL & STIFFEN — STOPS PANEL RING', lx: 545, ly: 390, tx: bx + 9, ty: 330, start: true },
+  { n: '01', name: 'REAR CHAMBER', fx: 'ABSORBS THE BACK WAVE, KILLS BOXINESS', lx: 60, ly: 130, tx: 300, ty: 196, start: false },
+  { n: '02', name: 'DRIVER FRONT', fx: 'FELT DISC: TAMES TREBLE PEAKS', lx: 545, ly: 130, tx: 472, ty: cy - 14, start: true },
+  { n: '03', name: 'CUP WALLS', fx: 'MASS + FOAM LINING: STOPS SHELL RING', lx: 60, ly: 390, tx: 252, ty: 330, start: false },
+  { n: '04', name: 'BAFFLE', fx: 'SEAL & STIFFEN: STOPS PANEL RING', lx: 545, ly: 390, tx: bx + 9, ty: 330, start: true },
 ];
 
 const ink = 'var(--mp-charcoal)';
@@ -84,7 +84,7 @@ const washAccent = 'color-mix(in srgb, var(--mp-accent) 7%, transparent)';
   }
 
   <text x="24" y="446" font-size="10" font-weight="500" fill={label} opacity="0.9"
-    >EACH ZONE SOLVES A DIFFERENT PROBLEM — WORK 01 → 04 AND MEASURE AFTER EACH CHANGE.</text
+    >EACH ZONE SOLVES A DIFFERENT PROBLEM. WORK 01 → 04 AND MEASURE AFTER EACH CHANGE.</text
   >
 </svg>
 
