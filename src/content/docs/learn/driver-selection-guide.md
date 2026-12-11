@@ -9,10 +9,10 @@ related: [sourcing-components, impedance-and-sensitivity, driver-technologies, y
 read_time: 7
 tags: [components, beginner, drivers, selection, practical]
 description: "Learn how to choose the right drivers for your DIY headphone build: size, impedance, materials, and specific recommendations for beginners."
-excerpt: "Hundreds of drivers are available. This is a practical guide to picking the right one for your build, based on 25+ years of experience."
+excerpt: "Hundreds of drivers are available. This is a practical guide to picking the right one for your build."
 ---
 
-Standing in front of Parts Express's website or scrolling through AliExpress listings, you hit the same wall everyone does: there are hundreds of options. How do you choose? What matters? This is the decision process I use when selecting drivers, based on 25+ years of working with headphones.
+Standing in front of Parts Express's website or scrolling through AliExpress listings, you hit the same wall everyone does: there are hundreds of options. How do you choose? What matters? This is the decision process I use when selecting drivers.
 
 ## Start with Your Use Case
 
