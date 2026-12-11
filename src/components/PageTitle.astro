@@ -42,7 +42,7 @@ const isSplash = (entry.data as { template?: string }).template === 'splash';
           <a href="/contents/#appendices">Appendices</a>
         ) : (
           <a href={`/contents/#part-${chapter.partNum}`}>
-            Part {String(chapter.partNum).padStart(2, '0')} — {chapter.partTitle}
+            Part {String(chapter.partNum).padStart(2, '0')} · {chapter.partTitle}
           </a>
         )}
         <span class="sep" aria-hidden="true">/</span>

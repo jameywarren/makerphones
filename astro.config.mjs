@@ -122,7 +122,7 @@ export default defineConfig({
     starlight({
       title: 'makerphones',
       description:
-        'An open reference for designing and building your own headphones — real engineering, explained plainly.',
+        'An open reference for designing and building your own headphones: real engineering, explained plainly.',
       sidebar,
       favicon: '/favicon.svg',
       head: [

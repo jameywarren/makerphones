@@ -16,7 +16,7 @@ const { label, caption } = Astro.props;
   <slot />
   {caption && (
     <figcaption class="mp-figcaption">
-      {label && <b>{label}</b>}{label && ' — '}{caption}
+      {label && <b>{label}</b>}{label && ' · '}{caption}
     </figcaption>
   )}
 </figure>

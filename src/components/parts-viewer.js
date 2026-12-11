@@ -297,7 +297,7 @@ export function initPartsViewer(root) {
         if (!node) return;
         isolated = node;
         for (const p of parts) p.visible = p === node;
-        setStatus(`Isolated: ${prettyName(node.name)} — Reset to show all`);
+        setStatus(`Isolated: ${prettyName(node.name)}. Reset to show all`);
         requestRender();
       };
       canvas.addEventListener('pointerup', onUp);
@@ -368,7 +368,7 @@ export function initPartsViewer(root) {
     })();
 
     canvas.setAttribute('tabindex', '0');
-    canvas.setAttribute('aria-label', 'Daily Driver 3D parts viewer — drag to orbit, use the slider to explode, click a part to isolate it');
+    canvas.setAttribute('aria-label', 'Daily Driver 3D parts viewer. Drag to orbit, use the slider to explode, click a part to isolate it');
     setStatus('');
     requestRender();
   }
