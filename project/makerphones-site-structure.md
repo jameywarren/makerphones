@@ -83,7 +83,7 @@ The original doc's detailed page inventory, reorganized as input for the unwritt
 - **vs. DIY Open Headphone** — academic with minimal assembly support; makerphones is maker-focused and practical.
 - **vs. Instructables** — one-off projects of varying quality; makerphones is curated, explained, and supported.
 
-**Unique position:** the only comprehensive, beginner-to-expert resource for DIY headphone design, backed by 25+ years of professional audio and headphone-industry experience (Grace Design employee #1; HeadRoom VP Ops → President & CEO; now designing his own open-back headphone, the Daily Driver, in the open).
+**Unique position:** the only comprehensive, beginner-to-expert resource for DIY headphone design, backed by the author's work in audio since 1997 (Grace Design employee #1; three stints at HeadRoom, finishing as President & CEO, 2012 to 2017; see hq/BIOFACTS.md, copy dated 2026-12-11).
 
 ## Parked (from the original doc)
 
