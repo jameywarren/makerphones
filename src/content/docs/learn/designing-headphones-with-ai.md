@@ -5,13 +5,13 @@ type: build-guide
 read_time: 9
 related: [daily-driver-design-spec, design-methodology]
 tags: [ai, workflow, design-process, tools, methodology]
-description: "A working framework for AI-assisted headphone design: where the current tools genuinely save time, where they don't, and how to fold them into the design process without building tooling instead of designing."
-excerpt: "A working framework: what the current AI tools are actually good for in headphone design, and what they aren't. The methodology behind the Daily Driver and future builds."
+description: "A working framework for AI-assisted headphone design: where the current tools save time, where they don't, and how to fold them into the design process without building tooling instead of designing."
+excerpt: "A working framework: what the current AI tools are good for in headphone design, and what they aren't. The methodology behind the Daily Driver and future builds."
 ---
 
 AI tools started saving real time on headphone design work across 2025–2026, but in narrow,
 specific ways, and most "design a headphone by talking to it" claims oversell what's real.
-This is a framework from actually doing the work: where AI saves real time, where it doesn't,
+This is a framework from doing the work: where AI saves real time, where it doesn't,
 and how to fold it in without getting lost building tooling instead of designing.
 
 ---
@@ -57,7 +57,7 @@ domain-expertise game.
 logic, parameter-table setup, BOM analysis, articulating trade-offs, cross-referencing
 existing products, drafting prompts for other tools. The
 [Daily Driver design spec](/learn/daily-driver-design-spec/) is a worked example of what this
-is genuinely good at: parametric thinking, sequencing, and supplier insight, without
+is good at: parametric thinking, sequencing, and supplier insight, without
 rendering a single piece of geometry.
 
 **Claude Code.** For scripted work: orchestrating multi-step pipelines, editing many files at
@@ -132,8 +132,7 @@ generation, image-to-3D conversion, documentation rendering.
 For a headphone project the working combination is: a **knowledge base** of your chapters,
 specs, and measurement data for grounding; **interactive tools** like Fusion during CAD work
 for action; **batch services** for image generation and image-to-3D when you need volume; and
-plain **file edits** for documentation. That's it: a knowledge base, the tools you're already
-in, and some batch scripts.
+plain **file edits** for documentation.
 
 ---
 
@@ -149,8 +148,7 @@ workflow from day one. AI is a real help with the documentation work itself: dra
 restructuring, keeping decision logs current.
 
 **3. Phase-gate tool adoption.** Don't evaluate a render tool in Phase 2. Don't set up Fusion
-MCP in Phase 1. Wait until the phase needs it. This protects focus more than any productivity
-hack.
+MCP in Phase 1. Wait until the phase needs it. This protects focus.
 
 **4. Keep the judgment calls in your hands.** Driver selection, acoustic intuition, tuning
 preference, voicing decisions. These stay with the designer. AI that pretends otherwise is
