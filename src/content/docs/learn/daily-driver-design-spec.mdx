@@ -24,8 +24,8 @@ built against, and the reference behind the build guide, the parts list, and the
 :::note[Reconciliation in progress (2026-06-27)]
 The **live 3D model above** and the repo's `DESIGN-LOG.md`, `BOM.md`, and `PARTS.md` are the
 authoritative current state. Some prose below predates recent decisions: the headband is now a
-sprung **Beyerdynamic metal bow**, the cup↔yoke joint a **shoulder-screw pivot**, the earcup a
-**one-piece** shell, and the driver a **Kingstate 40 mm**. A full spec refresh follows the
+sprung **Beyerdynamic metal bow**, the cup↔yoke joint a **shoulder-screw pivot**, the ear cup a
+**one-piece** shell, and the driver a **Kingstate 40mm**. A full spec refresh follows the
 current readiness pass (acoustics + headband).
 :::
 
@@ -37,7 +37,7 @@ home for the design files.
 
 ## Overview
 
-The Daily Driver is the canonical first build: a 40 mm [open-back](/learn/open-vs-closed-back-design/)
+The Daily Driver is the canonical first build: a 40mm [open-back](/learn/open-vs-closed-back-design/)
 headphone that's forgiving to design and to assemble, buildable by a first-timer, and good
 enough to keep wearing once it's done. It's fully parametric and built to be modified: change
 the driver, the pad, or the head size and the model follows. A pre-sourced kit may be offered
@@ -93,15 +93,15 @@ touching the others.
 - **Symmetric**: identical left and right; L/R marked in the surface only.
 - **Acoustic volumes** (computed from the geometry, so they track the design, with the full breakdown in the
   repo's generated `ACOUSTICS.md`):
-  - Rear (cup interior): **~143 cc** (⌀78 × 30 mm. The earlier "~90 cc" was an arithmetic slip.)
-  - Front (ear ↔ baffle): **~68 cc** (pad opening ⌀60 × 24 mm pad depth, the main tuning lever)
-  - Total enclosed: **~211 cc**. Parameterized for easy adjustment (the reasoning lives in
+  - Rear (cup interior): **~143cc** (⌀78 × 30mm. The earlier "~90cc" was an arithmetic slip.)
+  - Front (ear ↔ baffle): **~68cc** (pad opening ⌀60 × 24mm pad depth, the main tuning lever)
+  - Total enclosed: **~211cc**. Parameterized for easy adjustment (the reasoning lives in
     [acoustic chambers and enclosures](/learn/acoustic-chambers-and-enclosures/)).
 - **Open-back vent**: ring of 6–8 oval slots on the rear face, ~40% open area.
-- **Pad attachment**: a DT770-style retaining lip on the cup's outer rim; the earpad's elastic
+- **Pad attachment**: a DT770-style retaining lip on the cup's outer rim; the ear pad's elastic
   mount-ring stretches over it. **Default pads: Beyerdynamic DT 770/880/990 family** (Dekoni and
   Brainwavz pads are interchangeable premium/tuning swaps).
-- **Walls**: 3 mm minimum shell, 4 mm at structural points (baffle flange, yoke boss).
+- **Walls**: 3mm minimum shell, 4mm at structural points (baffle flange, yoke boss).
 - **Print orientation**: open face down, no supports.
 - **Material**: PLA+ for prototyping, PETG for durable/kit parts.
 
@@ -110,16 +110,16 @@ touching the others.
   and tuning.
 - **Driver cutout**: acoustic aperture only; the driver sits on a ledge (the frame doesn't
   pass through).
-- **Gasket channel**: 2 mm wide × 1.5 mm deep around the driver cutout.
+- **Gasket channel**: 2mm wide × 1.5mm deep around the driver cutout.
 - **Insert placement**: 4 inserts, symmetric, ~70% of radius from center.
-- **Cable entry**: 6–7 mm hole near one edge, toward the headband side.
+- **Cable entry**: 6–7mm hole near one edge, toward the headband side.
 - **Print orientation**: flat, no supports.
 
 ### Yoke
 - **Separate from the cup**: lets the cup and yoke iterate independently.
-- **Own pivot spec**: a 6 mm-diameter post, deliberately *not* cross-compatible with
+- **Own pivot spec**: a 6mm-diameter post, deliberately *not* cross-compatible with
   commercial (e.g. Beyerdynamic) yokes; this is the project's own interface.
-- **Pivot post**: 6 mm diameter, 8 mm tall, one flat face, M3 through-hole for a retention
+- **Pivot post**: 6mm diameter, 8mm tall, one flat face, M3 through-hole for a retention
   screw.
 - **Rotation**: ±20° tilt, with hard stops in the geometry to protect the cable.
 - **Single axis**: tilt only; no fold mechanism on v1.
@@ -130,7 +130,7 @@ touching the others.
 - **Adjustment**: friction clamp: a printed spring arm presses on the steel face.
 - **Detent-ready**: the boss geometry also works with punched holes in the steel for a
   click-fit upgrade.
-- **Carries the pivot post**: 6 mm post matching the yoke bore, M3 retention screw.
+- **Carries the pivot post**: 6mm post matching the yoke bore, M3 retention screw.
 
 ### Cable
 - **Dual entry**: each cup has its own exit; Y-split at chin level. No routing through the
@@ -149,39 +149,39 @@ a full cup set.
 
 | Parameter | Starting value | Notes |
 |---|---|---|
-| Outer frame diameter (`driver_od`) | 42 mm | 38–42 mm class; **measure your actual driver** |
-| Acoustic aperture (`driver_aperture`) | 35 mm | Driver sits on the ledge inside this |
-| Gasket ledge width | 3.5 mm/side | (`driver_od` − `driver_aperture`) / 2 |
-| Driver depth | 10 mm | Sets minimum cup interior depth |
-| Cutout tolerance | +0.3 mm | Actual cut ≈ 35.3 mm for fit |
-| Impedance target | 32 Ω | Works from phones/laptops, no amp |
+| Outer frame diameter (`driver_od`) | 42mm | 38–42mm class; **measure your actual driver** |
+| Acoustic aperture (`driver_aperture`) | 35mm | Driver sits on the ledge inside this |
+| Gasket ledge width | 3.5mm/side | (`driver_od` − `driver_aperture`) / 2 |
+| Driver depth | 10mm | Sets minimum cup interior depth |
+| Cutout tolerance | +0.3mm | Actual cut ≈ 35.3mm for fit |
+| Impedance target | 32Ω | Works from phones/laptops, no amp |
 
 **Selecting a driver.** The [driver selection guide](/learn/driver-selection-guide/) has the
-full method; for this design look for: 40 mm nominal, 32 Ω, neodymium magnet, a *smooth*
-response without aggressive peaks above ~3 kHz, and ideally a published measurement from
+full method; for this design look for: 40mm nominal, 32Ω, neodymium magnet, a *smooth*
+response without aggressive peaks above ~3kHz, and ideally a published measurement from
 another builder. Good options sit in the $12–18 range at Parts Express or Madisound.
 
-> **Budget option, with a caveat.** The Dayton CE38MB-32 (~$3.49, 40 mm frame, 32 Ω, Ø35.5 mm
-> opening, ~5.6 mm deep) is the cheapest way in, but it has a peaky upper midrange that takes
+> **Budget option, with a caveat.** The Dayton CE38MB-32 (~$3.49, 40mm frame, 32Ω, Ø35.5mm
+> opening, ~5.6mm deep) is the cheapest way in, but it has a peaky upper midrange that takes
 > extra damping work to tame, workable, but not the easiest first-build driver. Choose it
 > only if cost is the priority, and expect to spend more time on damping.
 
 ### Ear pads
-- Brainwavz HM5 velour, 90 mm oval (widely available; the design is built to this pad).
+- Brainwavz HM5 velour, 90mm oval (widely available; the design is built to this pad).
 - Friction-ring attachment: pushes over the cup's pad lip.
 - Confirm the HM5 inner ring diameter with calipers before finalizing the lip OD (nominal
-  ~60 mm; cup lip OD target 61–62 mm).
+  ~60mm; cup lip OD target 61–62mm).
 
 ### Spring steel arc
 
 | Parameter | Value | Notes |
 |---|---|---|
 | Material | 1095 high-carbon spring steel | Standard headband material |
-| Thickness | 0.7 mm | 0.6 mm lighter/gentler, 0.8 mm firmer |
-| Width | 10 mm | Standard headband width |
-| Target inside arc radius | ~100 mm | Needs prototype iteration (see Open questions) |
-| Developed (flat) length | ~370 mm | ~100 mm radius × ~90° arc + 30 mm terminations each end |
-| Detent holes (optional) | 3 mm dia., 6 mm spacing | Punched at cut time for click-adjust |
+| Thickness | 0.7mm | 0.6mm lighter/gentler, 0.8mm firmer |
+| Width | 10mm | Standard headband width |
+| Target inside arc radius | ~100mm | Needs prototype iteration (see Open questions) |
+| Developed (flat) length | ~370mm | ~100mm radius × ~90° arc + 30mm terminations each end |
+| Detent holes (optional) | 3mm dia., 6mm spacing | Punched at cut time for click-adjust |
 
 **Sourcing the steel.** Draw the arc as a *flat developed profile* (imagine
 the arc unrolled), export a DXF, and order it laser-cut in 1095 spring steel from a service
@@ -197,7 +197,7 @@ imprecise.) The DXF ships alongside the STLs so anyone can order their own.
 - **Material:** PETG (durable, slight flex, good for cups and the stressed gimbal/headband
   parts) or PLA+ (easy, rigid, fine for prototypes). Avoid brittle plain PLA on any stressed
   part.
-- **Tolerances:** start 0.2 mm clearance for a friction fit, 0.3–0.4 mm for a slip fit; tune
+- **Tolerances:** start 0.2mm clearance for a friction fit, 0.3–0.4mm for a slip fit; tune
   to your printer.
 - **Heat-set inserts:** M3 brass inserts in printed bosses for any joint opened and closed
   (driver retention, gimbal), far more durable than screwing into plastic.
@@ -246,14 +246,14 @@ iterating often, an inexpensive desktop printer pays for itself quickly.
 
 | Component | Source | Est. cost |
 |---|---|---|
-| 2× 40 mm driver, 32 Ω | Parts Express / Madisound | $8–18 |
+| 2× 40mm driver, 32Ω | Parts Express / Madisound | $8–18 |
 | 1× Brainwavz HM5 velour pads | Brainwavz | $20–25 |
 | 1× spring steel arc (laser-cut, formed) | SendCutSend + form | $8–15 |
 | 8× M3 heat-set inserts | hardware/online | $1 |
-| 8× M3×8 mm button-head screws | hardware/online | $1 |
+| 8× M3×8mm button-head screws | hardware/online | $1 |
 | Foam gasket tape (small roll) | hardware | $1 |
 | Damping pack (foam + felt + fiberfill) | Parts Express | $3–5 |
-| Cable + Y-split + 3.5 mm TRS plug | online | $8–15 |
+| Cable + Y-split + 3.5mm TRS plug | online | $8–15 |
 | Printed parts (2× cup, baffle, yoke, slider) | own printer or service | $3–25 |
 | **Approx. total** | | **~$55–105** |
 
@@ -267,11 +267,11 @@ end.
 These are the live problems still being worked, documented as the design develops.
 
 **Spring steel arc radius.** Arc radius and steel thickness together set clamping force: too
-tight is uncomfortable, too loose falls off. Approach: print forming jigs at 95 / 105 / 115 mm
+tight is uncomfortable, too loose falls off. Approach: print forming jigs at 95 / 105 / 115mm
 inside radius, form a blank over each, test across head sizes before committing. Cold-formed
 spring steel springs back ~10–15% when released, so cut the jig radius 10–15% *smaller* than
-the target. If the best radius gives the wrong clamping force, change thickness (0.6 mm
-lighter, 0.8 mm firmer) before changing geometry.
+the target. If the best radius gives the wrong clamping force, change thickness (0.6mm
+lighter, 0.8mm firmer) before changing geometry.
 
 **Driver confirmation.** The baffle is parametric specifically so the production driver can be
 locked late: update `driver_od` / `driver_aperture` and the baffle follows. Confirm a
@@ -283,11 +283,11 @@ specific driver against the selection criteria above, ideally one with published
 
 **Locked (the design must respect these):**
 
-- The four-part architecture and the project's own 6 mm pivot interface
+- The four-part architecture and the project's own 6mm pivot interface
 - Driver seat parametric to `driver_od`; baffle aperture to `driver_aperture`; grille protects
   the driver
-- Pad lip sized to the Brainwavz HM5 (61–62 mm OD)
-- Circumaural fit; spring steel headband, 1095 / 0.7 mm / 10 mm
+- Pad lip sized to the Brainwavz HM5 (61–62mm OD)
+- Circumaural fit; spring steel headband, 1095 / 0.7mm / 10mm
 - Standard cable connector
 
 **Open (the form playground):**

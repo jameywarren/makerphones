@@ -19,7 +19,7 @@ Adding a microphone turns a pair of headphones into a headset, for calls, gaming
 
 ## Mic types
 
-**Electret condenser.** Cheap, common, and good enough for most voice work, the electret is the workhorse of headset boom mics. It needs a small bias voltage, "plug-in power", supplied by the host device, which most headset jacks provide. An audio interface with XLR mic inputs supplies 48 V phantom power instead, which is a different thing, so an electret wired for plug-in power needs an adapter built to convert it, not a plain 3.5 mm to XLR cable.
+**Electret condenser.** Cheap, common, and good enough for most voice work, the electret is the workhorse of headset boom mics. It needs a small bias voltage, "plug-in power", supplied by the host device, which most headset jacks provide. An audio interface with XLR mic inputs supplies 48 V phantom power instead, which is a different thing, so an electret wired for plug-in power needs an adapter built to convert it, not a plain 3.5mm to XLR cable.
 
 **MEMS.** Tiny silicon microphones, the kind in phones and laptops. They come in analog and digital flavors and are ideal where space is tight, like an inline or in-cup mic. Compact and consistent, they're increasingly the default for small integrations.
 
@@ -33,13 +33,13 @@ Placement matters more for intelligibility than the element itself. Getting the 
 
 **Inline mic.** On the cable, like phone earbuds. Convenient, but the mic is far from your mouth and picks up more of the room, so voice quality suffers. Fine for casual calls, not for streaming.
 
-**In-cup mic.** A mic built into the earcup is the simplest to wire and the worst for voice, because it's the farthest from your mouth. Reserve it for cases where convenience matters more than clarity.
+**In-cup mic.** A mic built into the ear cup is the simplest to wire and the worst for voice, because it's the farthest from your mouth. Reserve it for cases where convenience matters more than clarity.
 
 ## Wiring and connectors
 
 Most headset problems live here, so it's worth getting right.
 
-A stereo headphone uses three conductors: tip, ring, sleeve (TRS): left, right, and ground. Add a microphone and you need a fourth conductor, which gives you TRRS: left, right, ground, and mic. TRRS on a single 3.5 mm plug is the headset standard on phones and laptops.
+A stereo headphone uses three conductors: tip, ring, sleeve (TRS): left, right, and ground. Add a microphone and you need a fourth conductor, which gives you TRRS: left, right, ground, and mic. TRRS on a single 3.5mm plug is the headset standard on phones and laptops.
 
 There are two competing TRRS pinouts, and they are not interchangeable. CTIA is the modern standard used by essentially all current phones; OMTP is the older arrangement, with the mic and ground positions swapped. Plug a headset wired for one standard into a device expecting the other and the mic won't work, or the audio comes out wrong. If a headset misbehaves on a particular device, a pinout mismatch is the first thing to check.
 
@@ -47,7 +47,7 @@ There are two competing TRRS pinouts, and they are not interchangeable. CTIA is 
   <MicWiring />
 </Figure>
 
-The alternatives: on PCs with separate jacks, you can split into two plugs: a 3.5 mm headphone plug and a separate mic plug. Or you can go USB, where the mic and audio are digitized on board, which needs an onboard DAC and ADC and is a more involved build, but sidesteps the analog pinout question entirely.
+The alternatives: on PCs with separate jacks, you can split into two plugs: a 3.5mm headphone plug and a separate mic plug. Or you can go USB, where the mic and audio are digitized on board, which needs an onboard DAC and ADC and is a more involved build, but sidesteps the analog pinout question entirely.
 
 Inside the build, route the mic wire with care. Use shielded mic cable to avoid picking up hum, keep it away from the driver leads, and give it strain relief at the connector and the boom joint, the same discipline from [cables, connectors, and hardware](/learn/cables-connectors-hardware) and [driver mounting and assembly](/learn/driver-mounting-and-assembly). Mic signals are low-level and far more vulnerable to noise than your driver leads.
 

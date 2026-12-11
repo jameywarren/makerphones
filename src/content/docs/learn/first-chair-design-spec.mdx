@@ -19,7 +19,7 @@ import PartsViewer from '../../../components/PartsViewer.astro';
 🧊 **Spin it in 3D**: drag to orbit, scroll to zoom, slide to **explode**, and click a part to **isolate** it. This is the live model, developed in the open at [github.com/makerphones/first-chair](https://github.com/makerphones/first-chair). **Want every part to print?** [See the full parts list →](/learn/first-chair-parts/)
 
 **Status:** Paused while the drivers get measured. Nothing is print-verified. The cup was rebuilt to
-the locked 54 mm profile on 2026-08-06; the baffle has not been yet. This document is the
+the locked 54mm profile on 2026-08-06; the baffle has not been yet. This document is the
 functional spec the CAD is built against.
 
 :::caution[The dimensions are settled. The form is decided, but not modelled yet.]
@@ -28,17 +28,17 @@ This is the **beta** view: the model as of 2026-08-07, when the build paused.
 **The shape in the viewer is a placeholder, and an inherited one.** First Chair was forked
 from the over-ear Daily Driver. The dimensions below were reset to the on-ear numbers and
 are real; the *form* was not redesigned, so the model still carries a DT880-family domed cup
-and a circumaural stance on a 54 mm rim. It reads as a shrunken over-ear because that's
+and a circumaural stance on a 54mm rim. It reads as a shrunken over-ear because that's
 exactly what it is. A supra-aural is a different object, not a small version of another one.
 
 **The form has since been decided:** a straight front wall from the lip, tapering to a Ø29
-back face, split at 12 mm. The CAD hasn't been rebuilt to it yet, so the viewer still shows
+back face, split at 12mm. The CAD hasn't been rebuilt to it yet, so the viewer still shows
 the inherited dome. In that form the baffle becomes part of the front piece and the rear cup
 is the part you iterate. The one-piece cup and separate baffle described below are the
 current model.
 
 Everything under **the locked geometry** and **the decisions** below is real and settled. One
-thing is known-unfinished: the **baffle** is still the Daily Driver's 77 mm plate on a 54 mm
+thing is known-unfinished: the **baffle** is still the Daily Driver's 77mm plate on a 54mm
 cup, and has not been rebuilt. All tracked in the repo's design log.
 :::
 
@@ -94,18 +94,18 @@ bass shelf.
 We had the measurement and hadn't looked. Six headphones captured on the same rig,
 2026-08-03, placement standard deviation in dB:
 
-| | 20–200 Hz | 2–8 kHz | 8–20 kHz |
+| | 20–200Hz | 2–8kHz | 8–20kHz |
 |---|---|---|---|
 | **SR60x** (on-ear, small pads) | 0.56 / 0.21 | **0.85** | **2.72** |
 | HD 650 (over-ear) | 0.40 / 0.59 | 1.41 / 2.45 | 3.48 / 5.13 |
 | RS1x (on-ear, larger pads) | 0.71 / 0.53 | 2.15 / 2.00 | 4.37 / 5.91 |
 
 **The on-ear was the most repeatable of the three, in exactly the bands the argument
-predicted it would be worst.** The rig's noise floor was ~0.1 dB and constant, so that spread
+predicted it would be worst.** The rig's noise floor was ~0.1dB and constant, so that spread
 is physical, not instrument.
 
 The more useful comparison is SR60x vs RS1x, because it holds form factor constant and varies
-pad size: the smaller-padded one is ~2.5× more repeatable through 2–8 kHz. That points at
+pad size: the smaller-padded one is ~2.5× more repeatable through 2–8kHz. That points at
 **pad size**, not supra- vs circumaural, as the dominant variable. It's a direct design
 input: **prefer the smaller pad.**
 
@@ -199,7 +199,7 @@ The foam stretches over the Ø54 rim and grips the Ø48 body behind it. Retentio
 so the grip is *locating*, not clamping. That means **lip depth matters more than rim-diameter
 precision**, and the interface is forgiving: the same pads fit cups across a Ø54–56.7 family.
 
-Driver: **40 mm**, confirmed. It's the standard and the design doesn't chase a non-standard
+Driver: **40mm**, confirmed. It's the standard and the design doesn't chase a non-standard
 part.
 
 ### Where we diverge from Grado on purpose
@@ -209,7 +209,7 @@ Copying a Grado would be the least interesting version of this project.
 | Grado does | We do | Why |
 |---|---|---|
 | Ø39.2 register *smaller* than the driver, so it seats behind a restricted aperture | Treat the aperture as a **free acoustic variable**, decoupled from the mount | With a clamp ring the aperture doesn't have to double as the register |
-| Screen as a separate Ø45 × 2 mm disc | Integral printed grille | One fewer part, one fewer thing to source |
+| Screen as a separate Ø45 × 2mm disc | Integral printed grille | One fewer part, one fewer thing to source |
 | Barrel profile from wood turning | Whatever prints well | A barrel is a *lathe* form; inheriting it would be copying a manufacturing process we don't use |
 | Glued / pressed assembly | Clamp ring, serviceable | The tie-breaker above |
 
@@ -234,7 +234,7 @@ This repo ships CAD publicly under MIT.
 - **Height adjustment.** The yoke has a post and nothing receives it yet. We deleted the
   Daily Driver's thumbscrew lock rather than inherit it. Whether First Chair adjusts at all
   is an open question.
-- **The baffle** is still the Daily Driver's 77 mm plate and needs the same 54 mm rebuild
+- **The baffle** is still the Daily Driver's 77mm plate and needs the same 54mm rebuild
   the cup just had.
 - **Cable entry** (fixed or detachable) is undecided.
 - **Clamp force as a number.** The HD 600 / DT 770 target is a feel, not a spec. Converting
