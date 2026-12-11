@@ -243,7 +243,9 @@ This repo ships CAD publicly under MIT.
 
 ---
 
-**Source:** The CAD, STLs, and the running design log are developed in the open at
+**Source:** The CAD and the running design log are developed in the open at
 [github.com/makerphones/first-chair](https://github.com/makerphones/first-chair), the
-canonical home for the design files. The model is fully parametric: change the driver, the
+canonical home for the design files. The repo doesn't ship STL files for the parts. You
+generate them yourself by running `python build.py`, which writes STLs and STEPs to `output/`;
+the repo's README has the setup steps. The model is fully parametric: change the driver, the
 pad, or the head size and the parts regenerate to match.
