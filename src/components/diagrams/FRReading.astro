@@ -62,21 +62,21 @@ const washInkSoft = 'color-mix(in srgb, var(--mp-charcoal) 5%, transparent)';
 
   <FrFrame x0={x0} y0={y0} W={W} H={H} dbTicks={[-10, 0, 10]} pxPerDb={px} yZero={yZero} dbTitle="LEVEL (dB)" />
 
-  <text x="130" y="188" font-size="10" font-weight="500" fill={label}>BASS SHELF — FELT, NOT HEARD</text>
+  <text x="130" y="188" font-size="10" font-weight="500" fill={label}>BASS SHELF: FELT, NOT HEARD</text>
   <line x1="138" y1="194" x2="146" y2={yZero - target(60) * px - 6} stroke={faint} stroke-width="1"></line>
   <circle cx="146" cy={yZero - target(60) * px - 6} r="2.2" fill={faint}></circle>
   <text x="520" y="176" font-size="10" font-weight="500" fill={label} text-anchor="end">PRESENCE LIFT ≈ 3 kHz</text>
   <line x1="512" y1="182" x2={lgx(3000, x0, W)} y2={yZero - target(3000) * px - 6} stroke={faint} stroke-width="1"></line>
   <circle cx={lgx(3000, x0, W)} cy={yZero - target(3000) * px - 6} r="2.2" fill={faint}></circle>
-  <text x="398" y="300" font-size="10" font-weight="500" fill={label}>FLAT (0 dB) — REFERENCE</text>
+  <text x="398" y="300" font-size="10" font-weight="500" fill={label}>FLAT (0 dB): REFERENCE</text>
   <line x1="406" y1="294" x2="430" y2={yZero + 2} stroke={faint} stroke-width="1"></line>
   <circle cx="430" cy={yZero + 2} r="2.2" fill={faint}></circle>
-  <text x="600" y="328" font-size="10" font-weight="500" fill={label}>TARGET — AT-EAR</text>
+  <text x="600" y="328" font-size="10" font-weight="500" fill={label}>TARGET: AT-EAR</text>
   <line x1="634" y1="316" x2={lgx(9000, x0, W)} y2={yZero - target(9000) * px + 4} stroke={faint} stroke-width="1"></line>
   <circle cx={lgx(9000, x0, W)} cy={yZero - target(9000) * px + 4} r="2.2" fill={faint}></circle>
 
   <text x="24" y="476" font-size="10" font-weight="500" fill={label} opacity="0.9"
-    >FLAT ≠ NEUTRAL — AT THE EARDRUM, NEUTRAL TAKES A BASS SHELF AND A PRESENCE LIFT. THE TARGET IS THE GOAL.</text
+    >FLAT ≠ NEUTRAL. AT THE EARDRUM, NEUTRAL TAKES A BASS SHELF AND A PRESENCE LIFT. THE TARGET IS THE GOAL.</text
   >
 </svg>
 
