@@ -26,7 +26,7 @@ Everything you need for a complete headphone build:
 
 ## Drivers: Your Main Suppliers
 
-**Parts Express (parts-express.com):** The go-to source for North American DIY builders: reliable quality control, reasonable prices, fast shipping. One caution about the house brand: most of the Dayton Audio catalog is loudspeaker drivers, not headphone drivers. The one Dayton part that genuinely belongs in a headphone build is the CE38MB-32 (part # 285-131), a 38mm, 32Ω mini driver around $3.49 that Dayton actually markets as a headphone replacement driver, and that the DIY community has real build history with. Its known character: bass-heavy in a closed-back design, so plan your damping accordingly.
+**Parts Express (parts-express.com):** The go-to source for North American DIY builders: reliable quality control, reasonable prices, fast shipping. One caution about the house brand: most of the Dayton Audio catalog is loudspeaker drivers, not headphone drivers. The one Dayton part that genuinely belongs in a headphone build is the CE38MB-32 (part # 285-131), a 38mm, 32Ω mini driver that Dayton markets as a headphone replacement driver, and that the DIY community has real build history with. Dayton's own list price is $4.99 each, so figure a few dollars a driver and check the current price. How it sounds depends on the cup, so listen to it in yours, and measure it if you can, before you plan the damping.
 
 **Madisound (madisound.com):** Another excellent US supplier. More focused on high-end components, sometimes carries drivers you won't find elsewhere. Good customer service and technical knowledge.
 
@@ -60,7 +60,7 @@ Covered in detail in [Cables, Connectors & Hardware](/learn/cables-connectors-ha
 
 **Wire:** Mogami, Canare, or Belden from professional audio suppliers like B&H Photo, Sweetwater, or Redco Audio. For budget builds, 24 AWG stranded copper from Parts Express works fine.
 
-**Connectors:** Neutrik for quality (3.5mm TRS jacks, mini-XLR). Amazon for budget 3.5mm jacks: buy name brands like Amphenol, not the cheapest option.
+**Connectors:** Neutrik for quality 3.5mm TRS jacks, and Switchcraft or REAN for mini-XLR. Amazon for budget 3.5mm jacks: buy name brands like Amphenol, not the cheapest option.
 
 ## Damping Materials
 
@@ -94,13 +94,13 @@ You don't need measurement equipment for your first build: listening is sufficie
 
 For a realistic first build budget:
 
-- Drivers: $15–30
+- Drivers: $10–30
 - Ear pads: $15–25
 - Cable and connectors: $10–20
 - Damping materials: $10–15
 - Hardware (screws, inserts): $10–20
 - 3D printing filament: $5–10 (if printing your own parts)
-- **Total: $65–120**
+- **Total: $60–120**
 
 Budget separately for measurement equipment if you want it: [Budget Measurement Setup](/learn/budget-measurement-setup/) breaks down what each tier costs.
 
