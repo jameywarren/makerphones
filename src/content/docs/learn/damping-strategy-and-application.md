@@ -28,13 +28,13 @@ A few rough signatures help you point the damping in the right direction. A reso
 
 Work from coarse to fine: the placements with the biggest effect first, the delicate ones last.
 
-**Behind the driver, in the rear chamber.** This is the highest-impact placement. Fill here absorbs the rear wave, tames the main resonance, and kills boxiness. More fill means more control, but past a point it strangles the bass and drains the life out of the sound, because you're absorbing energy the driver needs. This is your main lever and the one to approach most carefully.
+**Behind the driver, in the rear chamber.** This is the highest-impact placement. Fill here absorbs the rear wave, tames the main resonance, and can ease boxiness. Loose fill flattens a bass peak and makes the chamber act a little bigger, so the boom comes down while the low end can reach lower. More fill means more control, but past a point it strangles the bass and drains the life out of the sound, because you're absorbing energy the driver needs. Listen or measure before and after so you know which way your build went. This is your main lever and the one to approach most carefully.
 
-**On the cup walls.** A lining of felt or thin foam kills reflections and wall resonances, cleaning up the midrange and reducing hardness. This is usually safe and effective, and it's the right place to start if the build sounds congested or hard rather than specifically peaky.
+**On the cup walls.** A lining of felt or thin foam absorbs the reflections bouncing between the walls, from about 1kHz up, cleaning up the upper midrange and reducing hardness. It won't stop a wall that rings when you tap it. That needs mass or stiffness, which is covered in [resonance control](/learn/resonance-control). Lining is usually safe and effective, and it's the right place to start if the build sounds congested or hard rather than specifically peaky.
 
 **Over a vent (resistive damping).** Covering a vent or port with a layer of felt or foam doesn't block it: it adds resistance, slowing the airflow through it. This is how you fine-tune a vent's effect without changing its size, and it's a gentler control than drilling.
 
-**In the front cavity, around the driver.** This affects treble, and it's the riskiest spot. A thin ring of felt can tame a sharp treble peak, but a little too much and the whole top end goes dull and closed-in. Use it sparingly, and never as a default first move.
+**In the front cavity, around the driver.** This affects treble, and it's the riskiest spot. A thin ring of felt around the driver, or a small piece over part of its face, can tame a sharp treble peak, but a little too much and the whole top end goes dull and closed-in. Use it sparingly, and never as a default first move.
 
 ## Less is more
 
@@ -61,7 +61,7 @@ Damping refines a chamber; it can't rescue a badly wrong one. If the rear volume
 - **Asymmetric damping between channels.** Different fill in left and right gives you an imbalance you'll hear but can't easily place. Match them exactly.
 - **Using damping to fix a wrong chamber.** It can't. Sort the volume and the seal first, then voice with damping.
 - **Gluing before tuning.** Commit only once you're sure. Keep everything removable while you work.
-- **Chasing a treble peak into a dull top end.** A thin ring is plenty up front. Too much felt and you've made a worse trade than you think: a peak for a lifeless treble.
+- **Chasing a treble peak into a dull top end.** A little thin felt is plenty up front. Too much felt and you've made a worse trade than you think: a peak for a lifeless treble.
 :::
 
 ## What's Next
