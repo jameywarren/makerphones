@@ -46,14 +46,14 @@ const BIO = {
   ],
   meta: ['25+ YRS PRO AUDIO', 'GRACE DESIGN · HEADROOM', 'NOW: DAILY DRIVER'],
 };
-const DD_REPO = 'https://github.com/makerphones/daily-driver';
+const FC_REPO = 'https://github.com/makerphones/first-chair';
 const BENCH = {
-  text: 'An open-back headphone, designed in the open with AI as a design partner. Follow the spec, the prototypes, and the dead ends as they happen. The measured curves land once there is hardware to measure.',
+  text: "An open-back on-ear, and the build to start with. It's paused while the drivers get measured. The over-ear Daily Driver waits behind it. The measured curves land once there is hardware to measure.",
   // [label, value, href?] — SOURCE renders as a link to the build's repo.
   meta: [
-    ['STATUS', 'Design, in progress'],
-    ['TARGET', 'Open-back, bright & detailed'],
-    ['SOURCE', 'github.com/makerphones/daily-driver', DD_REPO],
+    ['STATUS', 'Paused on drivers'],
+    ['TARGET', 'On-ear, bright & detailed'],
+    ['SOURCE', 'github.com/makerphones/first-chair', FC_REPO],
   ] as [string, string, string?][],
 };
 ---
@@ -153,7 +153,7 @@ const BENCH = {
     <div class="mp-darkscope mp-bench-in">
       <div>
         <p class="mono orange">From the bench</p>
-        <h2 class="h-display" style="font-size: clamp(2rem, 3.4vw, 2.875rem); margin: 14px 0 18px;">Daily Driver</h2>
+        <h2 class="h-display" style="font-size: clamp(2rem, 3.4vw, 2.875rem); margin: 14px 0 18px;">First Chair</h2>
         <p class="serif-lg" style="max-width: 44ch;">{BENCH.text}</p>
         <dl class="mp-bench-meta">
           {BENCH.meta.map(([k, v, href]) => (
