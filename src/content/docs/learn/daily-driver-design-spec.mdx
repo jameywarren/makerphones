@@ -5,8 +5,8 @@ type: build-guide
 read_time: 12
 related: [driver-selection-guide, open-vs-closed-back-design, acoustic-chambers-and-enclosures, ear-pads-and-comfort, damping-materials, taking-and-interpreting-measurements, simple-open-back-build]
 tags: [build-guide, spec, daily-driver, open-back, design, parametric]
-description: "The functional design specification for the Daily Driver, makerphones' canonical first-build open-back: system architecture, acoustic approach, component specs, parametric setup, and the open design questions."
-excerpt: "Design Specification · v0.2 · 2026-06-12, the functional spec the CAD is built against, and the reference behind the build guide, the parts list, and the measurements."
+description: "The June 2026 design specification for the Daily Driver, the over-ear open-back you move to after First Chair: system architecture, acoustic approach, component specs, parametric setup, and the open design questions. Paused since August 2026."
+excerpt: "Design Specification · v0.2 · 2026-06-12. The over-ear open-back's spec as written in June 2026, paused since August while First Chair goes first."
 ---
 
 import PartsViewer from '../../../components/PartsViewer.astro';
@@ -18,28 +18,32 @@ import PartsViewer from '../../../components/PartsViewer.astro';
 
 🧊 **Spin it in 3D**: drag to orbit, scroll to zoom, slide to **explode**, click a part to **isolate** it, and toggle the **reference head** on to preview the worn fit. This is the live model, developed in the open at [github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver). **Want every part to print?** [See the full parts list →](/learn/daily-driver-parts/)
 
-**Status:** Design phase, CAD in progress. This document is the functional spec the CAD is
-built against, and the reference behind the build guide, the parts list, and the measurements.
-
-:::note[Reconciliation in progress (2026-06-27)]
-The **live 3D model above** and the repo's `DESIGN-LOG.md`, `BOM.md`, and `PARTS.md` are the
-authoritative current state. Some prose below predates recent decisions: the headband is now a
-sprung **Beyerdynamic metal bow**, the cup↔yoke joint a **shoulder-screw pivot**, the ear cup a
-**one-piece** shell, and the driver a **Kingstate 40mm**. A full spec refresh follows the
-current readiness pass (acoustics + headband).
+:::caution[Paused: this is the June 2026 spec]
+This is the design spec as written in June 2026. The Daily Driver has been paused since
+August 2026 while [First Chair](/learn/first-chair-design-spec/) goes first, and nothing here
+is print-verified. The repo has moved on in places. The cup is now 20mm deep, so the rear
+volume is about 96cc. The driver opening is 34.5mm, derived from a measured 39.5mm driver
+frame. The headband is a bought **Beyerdynamic metal bow**, and the cup tilts on
+**shoulder screws**. The pads stretch over the cup's outer rim instead of a 62mm pad lip.
+Where the body below describes something that's since been replaced, it's marked
+**June spec**. The repo at
+[github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver) is the
+source of truth.
 :::
 
-**Source:** The CAD, STLs, headband DXF, and this spec are developed in the open at
+**Source:** The CAD and this spec are developed in the open at
 [github.com/makerphones/daily-driver](https://github.com/makerphones/daily-driver), the canonical
-home for the design files.
+home for the design files. The repo doesn't ship STL or DXF files. You generate the printable
+parts yourself by running `python build.py`, which writes STLs and STEPs to `output/`; the
+repo's README has the setup steps.
 
 ---
 
 ## Overview
 
-The Daily Driver is the canonical first build: a 40mm [open-back](/learn/open-vs-closed-back-design/)
-headphone that's forgiving to design and to assemble, buildable by a first-timer, and good
-enough to keep wearing once it's done. It's fully parametric and built to be modified: change
+The Daily Driver is the over-ear you move to once you've built
+[First Chair](/learn/first-chair-design-spec/): a 40mm [open-back](/learn/open-vs-closed-back-design/)
+headphone that's forgiving to design and good enough to keep wearing once it's done. It's fully parametric and built to be modified: change
 the driver, the pad, or the head size and the model follows. A pre-sourced kit may be offered
 later; everything here is also exactly what you need to build it yourself. For the same
 architecture as a hands-on walkthrough, see the
@@ -53,10 +57,10 @@ rather than chasing sub-bass the hardware can't make.
 
 ## System architecture
 
-Four printed/sourced parts per side, each interface independently iterable:
+The June spec has four printed/sourced parts per side, each interface independently iterable:
 
 ```
-SPRING STEEL ARC  (sourced, laser-cut flat, formed over a jig)
+SPRING STEEL ARC  (June spec, abandoned: now a bought metal bow)
         |
 SLIDER × 2  (printed): adjusts length, wraps the arc, carries the yoke pivot post
         |
@@ -91,18 +95,21 @@ touching the others.
 
 ### Cup shell
 - **Symmetric**: identical left and right; L/R marked in the surface only.
-- **Acoustic volumes** (computed from the geometry, so they track the design, with the full breakdown in the
-  repo's generated `ACOUSTICS.md`):
-  - Rear (cup interior): **~143cc** (⌀78 × 30mm. The earlier "~90cc" was an arithmetic slip.)
+- **Acoustic volumes** (June spec figures; the repo's generated `ACOUSTICS.md` has the
+  current breakdown):
+  - Rear (cup interior): **~143cc** (⌀78 × 30mm, June spec. The repo's cup is now 20mm deep,
+    about 96cc.)
   - Front (ear ↔ baffle): **~68cc** (pad opening ⌀60 × 24mm pad depth, the main tuning lever)
-  - Total enclosed: **~211cc**. Parameterized for easy adjustment (the reasoning lives in
+  - Total enclosed: **~211cc** in the June spec, about 163cc in the repo now. Parameterized for easy adjustment (the reasoning lives in
     [acoustic chambers and enclosures](/learn/acoustic-chambers-and-enclosures/)).
-- **Open-back vent**: ring of 6–8 oval slots on the rear face, ~40% open area.
+- **Open-back vent**: ring of 6–8 oval slots on the rear face, ~40% open area (June spec;
+  the repo's rear is now a printed triangular lattice, about 38% open).
 - **Pad attachment**: a DT770-style retaining lip on the cup's outer rim; the ear pad's elastic
   mount-ring stretches over it. **Default pads: Beyerdynamic DT 770/880/990 family** (Dekoni and
   Brainwavz pads are interchangeable premium/tuning swaps).
 - **Walls**: 3mm minimum shell, 4mm at structural points (baffle flange, yoke boss).
-- **Print orientation**: open face down, no supports.
+- **Print orientation**: open face down, no supports (June spec; the repo's print guide now
+  says grille face down, with light supports under the pivot bosses).
 - **Material**: PLA+ for prototyping, PETG for durable/kit parts.
 
 ### Baffle plate
@@ -110,22 +117,31 @@ touching the others.
   and tuning.
 - **Driver cutout**: acoustic aperture only; the driver sits on a ledge (the frame doesn't
   pass through).
-- **Gasket channel**: 2mm wide × 1.5mm deep around the driver cutout.
-- **Insert placement**: 4 inserts, symmetric, ~70% of radius from center.
-- **Cable entry**: 6–7mm hole near one edge, toward the headband side.
+- **Gasket channel**: 2mm wide × 1.5mm deep around the driver cutout (June spec, since
+  replaced by a flat foam ring under a clamp ring).
+- **Insert placement**: 4 inserts, symmetric, ~70% of radius from center (June spec; the
+  screws now sit out at the rim).
+- **Cable entry**: 6–7mm hole near one edge, toward the headband side (June spec; the cable
+  now leaves through a 5mm hole in the bottom of the cup).
 - **Print orientation**: flat, no supports.
 
 ### Yoke
 - **Separate from the cup**: lets the cup and yoke iterate independently.
-- **Own pivot spec**: a 6mm-diameter post, deliberately *not* cross-compatible with
-  commercial (e.g. Beyerdynamic) yokes; this is the project's own interface.
-- **Pivot post**: 6mm diameter, 8mm tall, one flat face, M3 through-hole for a retention
-  screw.
-- **Rotation**: ±20° tilt, with hard stops in the geometry to protect the cable.
-- **Single axis**: tilt only; no fold mechanism on v1.
+- **Own pivot spec** (June spec): a 6mm-diameter post, deliberately *not* cross-compatible with
+  commercial (e.g. Beyerdynamic) yokes; this is the project's own interface. The repo has
+  since replaced it: the cup tilts on M3 shoulder screws threaded into heat-set inserts.
+- **Pivot post** (June spec): 6mm diameter, 8mm tall, one flat face, M3 through-hole for a
+  retention screw.
+- **Rotation**: ±20° tilt, with hard stops in the geometry to protect the cable (June spec;
+  the hard stop was removed, and the cup now rotates freely).
+- **Single axis**: tilt only; no fold mechanism on v1 (June spec; in the repo the cup also
+  swivels and adjusts for height on the post).
 - **Left/right**: mirror images, two files.
 
 ### Slider
+June spec. The slider was redesigned around the bought bow; the repo's `ASSEMBLY.md` has
+the current one.
+
 - **Wraps the spring steel arc** on three sides.
 - **Adjustment**: friction clamp: a printed spring arm presses on the steel face.
 - **Detent-ready**: the boss geometry also works with punched holes in the steel for a
@@ -147,6 +163,10 @@ Design the baffle around named parameters so a specific driver can be locked lat
 real numbers with calipers and print a baffle test piece (a ~20-minute print) before committing
 a full cup set.
 
+The table is the June spec. The repo now uses a measured 39.5mm driver frame, a 2.5mm ledge,
+a 34.5mm aperture derived from those two, a 5mm body depth, and puts the +0.3mm tolerance on
+the rear recess (39.8mm).
+
 | Parameter | Starting value | Notes |
 |---|---|---|
 | Outer frame diameter (`driver_od`) | 42mm | 38–42mm class; **measure your actual driver** |
@@ -167,12 +187,21 @@ another builder. Good options sit in the $12–18 range at Parts Express or Madi
 > only if cost is the priority, and expect to spend more time on damping.
 
 ### Ear pads
-- Brainwavz HM5 velour, 90mm oval (widely available; the design is built to this pad).
-- Friction-ring attachment: pushes over the cup's pad lip.
-- Confirm the HM5 inner ring diameter with calipers before finalizing the lip OD (nominal
-  ~60mm; cup lip OD target 61–62mm).
+Superseded. The v0.2 text of 2026-06-12 was built around the Brainwavz HM5 velour pad
+(90mm oval) on a 61–62mm pad lip. The later June choice is the Beyerdynamic
+DT 770/880/990-family pad named under Cup shell above, stretched over the cup's outer rim. The repo's `BOM.md` has the
+current pad.
 
 ### Spring steel arc
+
+:::caution[Abandoned: don't build this headband]
+This was the June plan for the headband. Forming our own bow over printed jigs was tried
+and failed: the steel springs back and the jig deflects before the stock does. SendCutSend
+doesn't sell the blank described below either: as of November 2026, its thinnest 1095 is
+3.18mm. The design now uses the bought Beyerdynamic metal head bow
+named at the top of this page, listed in the repo's `BOM.md`. The table and the sourcing
+note are kept as the June record.
+:::
 
 | Parameter | Value | Notes |
 |---|---|---|
@@ -188,7 +217,7 @@ the arc unrolled), export a DXF, and order it laser-cut in 1095 spring steel fro
 like SendCutSend (~$10–15 delivered at low quantity). They ship flat precision blanks; you
 form the curve cold over a printed radius jig. No metal shop, no minimum orders. (Builders on
 a tighter budget can salvage spring steel from a cheap fashion headset, functional, but
-imprecise.) The DXF ships alongside the STLs so anyone can order their own.
+imprecise.) No DXF was published, and the repo doesn't ship one.
 
 ---
 
@@ -209,8 +238,11 @@ imprecise.) The DXF ships alongside the STLs so anyone can order their own.
 
 ## Parametric setup (for builders who want to modify it)
 
-The model is driven by named parameters so it can be adapted without re-modeling. Starting
-values:
+The model is driven by named parameters so it can be adapted without re-modeling. These are
+the June spec's starting values. Several have changed in the repo's `params.py`: `cup_depth`
+is now 20mm, `driver_od` is a measured 39.5mm, `driver_aperture` is derived from it, and
+there's no longer a `gasket_channel_*`, `pad_lip_od`, `pivot_post_diameter` or
+`vent_slot_count`.
 
 ```
 cup_interior_diameter = 78 mm
@@ -244,6 +276,10 @@ iterating often, an inexpensive desktop printer pays for itself quickly.
 
 ## Bill of materials (build-it-yourself)
 
+This is the June bill of materials and it's out of date: it still has the formed steel arc
+and the HM5 pads, and it leaves out most of the hardware. The repo's generated
+[`BOM.md`](https://github.com/makerphones/daily-driver/blob/main/BOM.md) is the current list.
+
 | Component | Source | Est. cost |
 |---|---|---|
 | 2× 40mm driver, 32Ω | Parts Express / Madisound | $8–18 |
@@ -266,15 +302,15 @@ end.
 
 These are the live problems still being worked, documented as the design develops.
 
-**Spring steel arc radius.** Arc radius and steel thickness together set clamping force: too
-tight is uncomfortable, too loose falls off. Approach: print forming jigs at 95 / 105 / 115mm
-inside radius, form a blank over each, test across head sizes before committing. Cold-formed
-spring steel springs back ~10–15% when released, so cut the jig radius 10–15% *smaller* than
-the target. If the best radius gives the wrong clamping force, change thickness (0.6mm
-lighter, 0.8mm firmer) before changing geometry.
+**Spring steel arc radius (abandoned).** Arc radius and steel thickness together set clamping
+force: too tight is uncomfortable, too loose falls off. The June plan was to form blanks over
+printed jigs at several radii and test them across head sizes. Forming our own bow was tried
+and failed (see the note under Spring steel arc), so the headband is now the bought metal bow
+and this question no longer applies.
 
 **Driver confirmation.** The baffle is parametric specifically so the production driver can be
-locked late: update `driver_od` / `driver_aperture` and the baffle follows. Confirm a
+locked late: update `driver_od` and the baffle follows (in the repo, `driver_aperture` is
+derived from it). Confirm a
 specific driver against the selection criteria above, ideally one with published measurements.
 
 ---
@@ -283,11 +319,14 @@ specific driver against the selection criteria above, ideally one with published
 
 **Locked (the design must respect these):**
 
-- The four-part architecture and the project's own 6mm pivot interface
+- The four-part architecture and the project's own 6mm pivot interface (June spec; the pivot
+  is now M3 shoulder screws)
 - Driver seat parametric to `driver_od`; baffle aperture to `driver_aperture`; grille protects
   the driver
-- Pad lip sized to the Brainwavz HM5 (61–62mm OD)
-- Circumaural fit; spring steel headband, 1095 / 0.7mm / 10mm
+- Pad lip sized to the Brainwavz HM5 at 61–62mm OD (superseded: the pad now stretches over
+  the cup's outer rim)
+- Circumaural fit; spring steel headband, 1095 / 0.7mm / 10mm (abandoned: the headband is now
+  the bought metal bow)
 - Standard cable connector
 
 **Open (the form playground):**
