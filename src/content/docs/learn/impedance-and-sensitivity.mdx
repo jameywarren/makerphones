@@ -8,14 +8,14 @@ prerequisites: [how-headphones-create-sound]
 related: [driver-selection-guide, open-vs-closed-back-design, understanding-frequency-response, sourcing-components]
 read_time: 7
 tags: [fundamentals, beginner, theory, specifications, drivers]
-description: "Learn what impedance and sensitivity actually mean for headphone builders, why these specs matter, and how to match drivers to your amplifier."
-excerpt: "Impedance and sensitivity aren't just numbers on a spec sheet: they determine whether your headphones will actually work well with your gear. Here's what you need to know."
+description: "Learn what impedance and sensitivity mean for headphone builders, why these specs matter, and how to match drivers to your amplifier."
+excerpt: "Impedance and sensitivity determine whether your headphones will work well with your gear."
 ---
 
 import Figure from '../../../components/Figure.astro';
 import ImpedanceSensitivity from '../../../components/diagrams/ImpedanceSensitivity.astro';
 
-When you're looking at driver specs, two numbers always show up: impedance and sensitivity. Most people gloss over these or assume "higher is better" (or lower, depending on what they've heard). Get these wrong and your headphones either won't get loud enough or won't play nice with your amp. So let's figure out what the numbers actually mean.
+When you're looking at driver specs, two numbers always show up: impedance and sensitivity. Most people gloss over these or assume "higher is better" (or lower, depending on what they've heard). Get these wrong and your headphones either won't get loud enough or won't play nice with your amp. So let's figure out what the numbers mean.
 
 ## What Impedance Really Measures
 
@@ -37,7 +37,7 @@ When you see a headphone listed as "150Ω," that's the nominal impedance: a sing
 
 There's a big peak at the driver's resonant frequency (Fs), often 50–150Hz for headphone drivers. Below that, impedance drops. Above that, impedance gradually rises due to inductance. The "nominal" impedance is typically measured at 1kHz, where things are relatively stable.
 
-This matters because your amplifier's output impedance interacts with the headphone impedance. If your amp has high output impedance (common in tube amps), the frequency response actually changes based on the impedance curve. A 300Ω headphone on a high-impedance amp will sound different than the same headphone on a low-impedance amp.
+This matters because your amplifier's output impedance interacts with the headphone impedance. If your amp has high output impedance (common in tube amps), the frequency response changes based on the impedance curve. A 300Ω headphone on a high-impedance amp will sound different than the same headphone on a low-impedance amp.
 
 <Figure label="Fig. 1" caption="Impedance is a curve, not a number (illustrative): the resonance peak, the inductive rise, and what sensitivity and impedance mean for amp matching.">
   <ImpedanceSensitivity />
@@ -59,8 +59,6 @@ You'll see values like "103 dB/mW" or "110 dB/V." Higher number = louder for the
 
 ### Making Sense of the Numbers
 
-Here's what matters practically:
-
 **For portable use (phone/laptop):** You need high sensitivity, around 100 dB/mW or higher. These sources are power-limited. Low sensitivity means low volume.
 
 **For desktop use with amplification:** Sensitivity matters less. Almost any driver will get loud enough with a proper amp.
@@ -69,7 +67,7 @@ Here's what matters practically:
 
 ### The Sensitivity-Impedance Interaction
 
-Here's where it gets interesting. Sensitivity and impedance are related through the driver's efficiency. A driver with the same efficiency but different impedance will measure differently in dB/mW vs. dB/V.
+Sensitivity and impedance are related through the driver's efficiency. A driver with the same efficiency but different impedance will measure differently in dB/mW vs. dB/V.
 
 Without getting deep into the math: if you're comparing drivers for portable use, use dB/mW. If you're comparing for desktop use with voltage-output amps, use dB/V. If you only have one measurement available, note which standard it uses.
 
