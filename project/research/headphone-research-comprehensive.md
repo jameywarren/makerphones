@@ -2137,7 +2137,7 @@ One builder reported: "My first PLA headband, despite feeling sturdy, was slowly
 
 **Your Unique Value Proposition:**
 
-"30 years of professional audio experience (HeadRoom, Grace Design) meets DIY maker accessibility - the comprehensive headphone design education that doesn't exist."
+"Professional audio experience since 1997 (Grace Design, HeadRoom) meets DIY maker accessibility - the comprehensive headphone design education that doesn't exist."
 
 **What you can offer that nobody else can:**
 - Professional manufacturing insights made accessible
@@ -2286,7 +2286,7 @@ This research reveals a **thriving but fragmented DIY headphone ecosystem** with
 - Community wants better resources (proven by T50RP phenomenon)
 
 **Your Advantages:**
-- Professional manufacturing experience (30 years)
+- Professional manufacturing experience (production at Grace Design)
 - Deep technical knowledge
 - Maker mindset (not just theory)
 - Can bridge professional and DIY worlds
