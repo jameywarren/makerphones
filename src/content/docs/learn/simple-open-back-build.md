@@ -4,15 +4,15 @@ handle: simple-open-back-build
 type: build-guide
 difficulty: Beginner
 time_estimate: A weekend
-description: "A clean, intentional open-back build, leaning into the airy, out-of-your-head sound open-back does best. The forgiving design, done with enough care to actually sound open."
+description: "A clean, intentional open-back build, leaning into the airy, out-of-your-head sound open-back does best. The forgiving design, done with enough care to sound open."
 excerpt: "Open-back is where a lot of builders fall for this hobby: spacious, natural, out-of-your-head sound, and a forgiving build. If your first one taught you the process, this one is about doing it with intent."
 related: [driver-selection-guide, open-vs-closed-back-design, 3d-design-for-headphones, damping-strategy-and-application, ear-pads-and-comfort, why-measure-headphones]
 tags: [build-guide, open-back, project, intermediate]
 ---
 
-Open-back is where a lot of builders fall in love with this hobby. It's the more forgiving design, the rear wave escapes into the room instead of fighting you inside a sealed cup, and it rewards you with the out-of-your-head sound that open-backs are known for. If your first build was about learning the process end to end, this one is about doing it with intent: building a clean open-back that actually sounds open.
+Open-back is where a lot of builders fall in love with this hobby. It's the more forgiving design, the rear wave escapes into the room instead of fighting you inside a sealed cup, and it rewards you with the out-of-your-head sound that open-backs are known for. If your first build was about learning the process end to end, this one is about doing it with intent: building a clean open-back that sounds open.
 
-The trade-off, stated plainly up front: open-back leaks both ways. It won't isolate you from the room or the room from anyone near you, and it gives up some deep-bass slam compared to a sealed design. In exchange you get soundstage, naturalness, and an easier build. For listening at home in a quiet space, it's a wonderful place to live.
+The trade-off: open-back leaks both ways. It won't isolate you from the room or the room from anyone near you, and it gives up some deep-bass slam compared to a sealed design. In exchange you get soundstage, naturalness, and an easier build. For listening at home in a quiet space, it's a wonderful place to live.
 
 ## What you'll need
 
@@ -20,31 +20,31 @@ The trade-off, stated plainly up front: open-back leaks both ways. It won't isol
 
 **Tools:** a 3D printer; a soldering iron and solder; hand tools; optionally a multimeter; and a measurement rig if you want to verify your work.
 
-## Stage 1 — Pick a driver suited to open-back
+## Stage 1: Pick a driver suited to open-back
 
 Because an open-back gives up some sub-bass by nature, a driver with a present, articulate mid-bass and a smooth top end suits it well: you're playing to the design's strengths rather than fighting its weaknesses. [Driver selection guide](/learn/driver-selection-guide) covers what to look for; buy a matched pair.
 
-## Stage 2 — Design the cup with an open back
+## Stage 2: Design the cup with an open back
 
 The defining feature here is the open rear that lets the back wave radiate freely. Print a grille, fit a mesh, or leave an open frame: the goal is a large, unobstructed rear opening. Keep the front cavity, between driver and pad, sensible and consistent. If you want to understand *why* the open back changes the sound so much, [open vs closed-back design](/learn/open-vs-closed-back-design) lays out the acoustics, and [3D design for headphones](/learn/3d-design-for-headphones) covers the modeling.
 
-## Stage 3 — Print the parts
+## Stage 3: Print the parts
 
 Print both cups with the same settings and material so the pair matches: the consistency habit from [manufacturing for consistency](/learn/manufacturing-for-consistency) applies to every build. Check the driver seats cleanly in the baffle.
 
-## Stage 4 — Mount and wire
+## Stage 4: Mount and wire
 
 Open at the back doesn't mean sloppy at the front: the driver-to-baffle seal still matters, because the front cavity is what loads the driver into your ear. Gasket the driver, get the polarity right and both channels in phase, add strain relief, and play a mono track to confirm the image sits dead center before you finish up. Full detail in [driver mounting and assembly](/learn/driver-mounting-and-assembly) and [cables, connectors, and hardware](/learn/cables-connectors-hardware).
 
-## Stage 5 — Fit the pads
+## Stage 5: Fit the pads
 
 Open-back designs pair beautifully with airy, breathable pads, velour is a common choice. Fit them evenly on both sides, and treat the pad as part of the acoustic design, per [ear pads and comfort](/learn/ear-pads-and-comfort).
 
-## Stage 6 — Tune, gently
+## Stage 6: Tune, gently
 
-Here's the open-back lesson: you need *less* damping than a closed design, because the back wave escapes into the room instead of bouncing around a sealed cavity. Your job is mostly taming reflections off the cup interior and smoothing the driver's own peaks, not fighting trapped air. A light lining and perhaps a thin layer behind the driver is often plenty. The temptation to add more material is strong and almost always wrong here: an open-back wants to breathe. [Damping strategy and application](/learn/damping-strategy-and-application) covers what little you do add.
+The open-back lesson: you need *less* damping than a closed design, because the back wave escapes into the room instead of bouncing around a sealed cavity. Your job is mostly taming reflections off the cup interior and smoothing the driver's own peaks, not fighting trapped air. A light lining and perhaps a thin layer behind the driver is often plenty. The temptation to add more material is strong and almost always wrong here: an open-back wants to breathe. [Damping strategy and application](/learn/damping-strategy-and-application) covers what little you do add.
 
-## Stage 7 — Listen, and verify if you like
+## Stage 7: Listen, and verify if you like
 
 You're chasing that open, spacious presentation, and an open-back done well throws a soundstage a sealed cup just can't. If you want to check your channel matching or see what your light tuning did, [why measure headphones](/learn/why-measure-headphones) makes the case for a quick measurement.
 
@@ -73,7 +73,7 @@ Strip and tin your wires *before* you ever touch the driver terminals. Those ter
 Then prove it with a meter before you close anything up. Set the multimeter to resistance and measure between each channel pin and ground at the plug: you should read roughly the driver's impedance, around `~32Ω` for a `32Ω` driver, on each channel. An open circuit means a cold joint or a broken wire. Find it now, while everything is still open and easy to reach.
 
 :::caution
-Don't skip the continuity check to save five minutes. Once the baffle is screwed down and the pads are on, a cold joint turns into a teardown. The meter reading is your proof the channel is actually alive.
+Don't skip the continuity check to save five minutes. Once the baffle is screwed down and the pads are on, a cold joint turns into a teardown. The meter reading is your proof the channel is alive.
 :::
 
 ### Close up the baffle
@@ -82,9 +82,9 @@ Run a thin bead of glue around the gasket channel on the cup side to reinforce t
 
 Then flex-test it: hold the assembled cup and press lightly around the baffle edge. Any flex is a spot that isn't sealing. A very thin bead of glue along the *exterior* seam closes minor gaps, but if there's real flex, fix the root cause rather than caulking over a warped part.
 
-### Damp it — lightly, on purpose
+### Damp it lightly, on purpose
 
-The open-back discipline from the tuning stage above becomes physical here. Start with a single layer of felt on the rear wall of the cup, cut to fit without blocking the vents, plus about a golf ball's worth of loose fiberfill in the chamber, loosely placed, not packed. That's the whole starting recipe.
+The open-back discipline from the tuning stage above becomes physical here. Start with a single layer of felt on the rear wall of the cup, cut to fit without blocking the vents, plus about a golf ball's worth of loose fiberfill in the chamber, loosely placed, not packed.
 
 Deliberately under-damp this first listen. You'll hear something a touch bass-heavy and a little resonant, and that's correct: it's a starting point. You add damping a bit at a time and listen again; you can't take it back out once it's changed the sound. [Damping strategy and application](/learn/damping-strategy-and-application) walks the full iteration.
 
