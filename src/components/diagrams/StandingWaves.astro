@@ -47,8 +47,8 @@ const dimL = arrowHead(xL + 6, 384, 180, 6);
 const dimR = arrowHead(xR - 6, 384, 0, 6);
 const caption =
   harmonic === 2
-    ? 'THE NEXT MODE UP — f₂ = c / L · TWICE THE FREQUENCY, WITH A DEAD SPOT AT CENTRE'
-    : 'REFLECTIONS REINFORCE AT f₁ ≈ c / 2L (AND MULTIPLES) — AMPLITUDE BUILDS WITH EACH PASS';
+    ? 'THE NEXT MODE UP: f₂ = c / L · TWICE THE FREQUENCY, WITH A DEAD SPOT AT CENTRE'
+    : 'REFLECTIONS REINFORCE AT f₁ ≈ c / 2L (AND MULTIPLES). AMPLITUDE BUILDS WITH EACH PASS.';
 ---
 
 <svg
@@ -88,7 +88,7 @@ const caption =
     harmonic === 2 ? (
       <g>
         <circle cx={xm} cy={cy} r="3" fill={dark} />
-        <text x={xm} y="358" font-size="10" font-weight="500" fill={label} text-anchor="middle">NODE — λ = L</text>
+        <text x={xm} y="358" font-size="10" font-weight="500" fill={label} text-anchor="middle">NODE · λ = L</text>
         <line x1={xm} y1="346" x2={xm} y2={cy + 8} stroke={faint} stroke-width="1" />
         <circle cx={xm} cy={cy + 8} r="2.2" fill={faint} />
         <text x={xL + L / 4} y="96" font-size="10" font-weight="500" fill={label} text-anchor="middle">ANTINODE</text>
