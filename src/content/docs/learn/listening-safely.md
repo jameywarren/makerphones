@@ -25,10 +25,10 @@ The fixes are easy, and worth making automatic.
 
 **Keep test levels modest.** You don't need a loud sweep to get a clean measurement. Moderate is plenty, and it's gentler on both your ears and the driver.
 
-**Watch the clock and the creep.** If you've been tuning for an hour and keep nudging the volume up, that's your ears getting tired. The headphones haven't changed — you have. Take a break. Your read on the sound gets worse as your ears tire anyway, so breaks make you a better tuner, not just a safer one.
+**Watch the clock and the creep.** If you've been tuning for an hour and keep nudging the volume up, that's your ears getting tired. The headphones haven't changed, you have. Take a break. Your read on the sound gets worse as your ears tire anyway, so breaks make you a better tuner as well as a safer one.
 
 ## A rough yardstick
 
-The recommended workplace limit is 85 dBA for an eight-hour day, and even that isn't risk-free. The allowed time drops fast above it: cut it in half for every 3 dB louder. The guidance written for headphone listening is stricter, about 80 dB for 40 hours a week. The catch is you can't really know your level by ear, which is exactly why the habits matter more than any number. A simple gut check: if the music's loud enough that you couldn't hold a normal conversation over it, it's loud enough to add up over time.
+The recommended workplace limit is 85 dBA for an eight-hour day, and even that isn't risk-free. The allowed time drops fast above it: cut it in half for every 3 dB louder. The guidance written for headphone listening is stricter, about 80 dB for 40 hours a week. The catch is you can't really know your level by ear, so the habits matter more than any number. A simple gut check: if the music's loud enough that you couldn't hold a normal conversation over it, it's loud enough to add up over time.
 
-None of this is about being precious. Hearing damage is cumulative and permanent, and tinnitus is a genuine occupational hazard in audio. Plenty of people who've spent a career around sound have the ringing to show for it. Protecting your ears isn't caution for its own sake. You're protecting the only tool you've got for judging whether the thing sounds good.
+None of this is about being precious. Hearing damage is cumulative and permanent, and tinnitus is a real occupational hazard in audio. Plenty of people who've spent a career around sound have the ringing to show for it. You're protecting the only tool you've got for judging whether the thing sounds good.
