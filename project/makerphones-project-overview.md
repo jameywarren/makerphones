@@ -2,7 +2,7 @@
 
 **Version 2.1 · June 26, 2026**
 
-*Ported from the January 2026 planning doc and rewritten to resource mode. The original (commerce-forward) version is preserved verbatim in `_source/makerphones-project-overview.md`. Positioning, the canonical bio, and voice rules live in `Project-Compass.md` — that doc wins on any conflict.*
+*Ported from the January 2026 planning doc and rewritten to resource mode. The original (commerce-forward) version is preserved verbatim in `_source/makerphones-project-overview.md`. Positioning and voice rules live in `Project-Compass.md` — that doc wins on any conflict. The author bio is owned by hq/BIOFACTS.md and hq/career/timeline.md.*
 
 ---
 
@@ -41,14 +41,11 @@ Community features, design-file libraries, videos, and products are all future p
 
 ## What makes this credible
 
-**Jamey Warren's background** (canonical — per Project-Compass.md):
+**Jamey Warren's background** (see hq/BIOFACTS.md; copy of the short bio dated 2026-12-11):
 
-- 25+ years in professional audio and the headphone industry
-- **Grace Design** — employee #1 (1997–2001)
-- **HeadRoom** — VP of Operations → President & CEO (2003–2017); relaunched the entire headphone-amplifier line
-- Now designing his own open-back headphone, the **Daily Driver**, in the open — with AI as a design partner
+> Jamey Warren started in audio in 1997 as the first employee at Grace Design, working under Michael and Eben Grace. He later spent three stints at HeadRoom, starting in sales and finishing as President and CEO from 2012 to 2017. He calls those years his University of Rock & Roll. He runs Warren Labs in Livingston, Montana.
 
-This means: production experience at scale, thousands of headphones tested, manufacturer relationships most DIYers never get, and the ability to explain professional concepts accessibly. Building for himself first — an authentic use case.
+This means: years of building audio gear, then selling, measuring and repairing headphones, and the ability to explain professional concepts accessibly. Building for himself first — an authentic use case.
 
 ### vs. the alternatives
 
@@ -115,7 +112,7 @@ From Jamey's perspective:
 
 Most people don't have access to manufacturers. They don't have decades to figure it out. They just want to build something cool and understand how it works.
 
-This is the resource I wish existed when I started. It's sharing the knowledge that's usually locked behind NDAs and corporate walls. And honestly? I'm building this for myself too — documenting my own learning, organizing my knowledge, for people who geek out about this stuff the way I do."
+This is the resource I wish existed when I started. And honestly? I'm building this for myself too — documenting my own learning, organizing my knowledge, for people who geek out about this stuff the way I do."
 
 ---
 
