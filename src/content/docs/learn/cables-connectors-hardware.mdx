@@ -37,16 +37,18 @@ Wire gauge matters for two reasons: electrical resistance and mechanical durabil
 
 Wire thickness is measured in AWG. **Smaller numbers = thicker wire.** Yes, it's backwards.
 
-- **24 AWG**: Standard for most headphone cables, good for 3-10 feet
-- **26 AWG**: Thinner, more flexible, fine for short runs (under 5 feet)
-- **28 AWG**: Very thin, flexible, use only for very short runs or low-power applications
+- **24 AWG**: The easy choice. Tough, simple to strip and solder, and under 1Ω out to about 19 feet of cable
+- **26 AWG**: Thinner, more flexible, under 1Ω out to about 12 feet, a bit more delicate at the joints
+- **28 AWG**: Very thin, flexible, under 1Ω out to about 7 feet, fiddly to solder and the first to break
 - **22 AWG**: Thicker, stiffer, only needed for very long runs or special cases
+
+Those lengths are calculated from the standard AWG resistance table, counting the wire out to the driver and back, against the 1Ω rule below. The real limit on thin wire is mechanical.
 
 **For DIY headphones: 24 AWG is your sweet spot.** Flexible enough to work with, thick enough to be durable, low enough resistance for any headphone impedance.
 
 ### Resistance Matters (A Little)
 
-Cable resistance creates a voltage divider with your headphone [impedance](/learn/impedance-and-sensitivity/). For typical headphones, cable resistance under 1Ω is fine for low-impedance headphones, under 2Ω for medium impedance. 24 AWG copper wire has about 0.025Ω per foot. Even a 10-foot cable is negligible compared to headphone impedance.
+Cable resistance creates a voltage divider with your headphone [impedance](/learn/impedance-and-sensitivity/). For typical headphones, cable resistance under 1Ω is fine for low-impedance headphones, under 2Ω for medium impedance. 24 AWG copper wire has about 0.025Ω per foot, so a 10-foot cable is about 0.5Ω out and back. That's negligible compared to headphone impedance.
 
 ## Shielding: When You Need It
 
@@ -108,7 +110,7 @@ Tiny footprint, rotates freely (good for cable management), many aftermarket cab
 
 **Adjustment mechanisms:** Ratchet/detent system clicks into position and stays put; friction fit is simple and reliable but can slip; spring-loaded pins are secure and adjustable but require more complex design.
 
-**Materials for headband structure:** PETG (3D printed flexible plastic) is better than PLA. PLA fatigues and breaks. Steel spring bands are durable but can be uncomfortable. Aluminum is light and strong but expensive to fabricate.
+**Materials for headband structure:** A printed PETG band works to start, and PETG is better than PLA. PLA fatigues and breaks. Expect a printed band to loosen with use. A bought sprung-steel band is the durable choice but can be uncomfortable. Aluminum is light and strong but expensive to fabricate.
 
 ### Ear Cup Pivots and Hinges
 
@@ -124,13 +126,13 @@ Cable failures almost always happen at the entry point to the ear cup. Strain re
 
 **Wire and cable, Budget option:** Parts Express (24 AWG speaker wire, $0.15-0.30/foot), Amazon ("headphone cable bulk wire"), Monoprice. **Better option:** Mogami 2893 (professional miniature quad cable, $1-2/foot), Canare L-4E6S (star quad, excellent noise rejection, under $1/foot), Redco Audio.
 
-**Connectors, 3.5mm TRS jacks:** Neutrik NMJ4HF (gold standard, $3-5 each), Amphenol KS3P (good quality, $1-2 each). **Mini-XLR:** Neutrik NC3MRX (3-pin right angle, $5-7 each). **MMCX:** Mouser/Digikey ($2-4 each, reliable).
+**Connectors, 3.5mm TRS jacks:** Use a quality panel-mount 3.5mm stereo jack from a name-brand connector maker, not the cheapest unbranded one. **Mini-XLR:** Switchcraft and REAN both make mini-XLR connectors. **MMCX:** Mouser/Digikey ($2-4 each, reliable).
 
 **Hardware, Heat-set inserts:** McMaster-Carr (M3 brass inserts, $0.10-0.30 each) or Amazon kits ($10-15 for 100 pieces). **Screws:** McMaster-Carr for best selection; Amazon for assortment kits.
 
 ## Assembly Considerations
 
-**Good soldering practices:** Clean tip, proper temperature (650-700°F); tin both surfaces before joining; heat the joint, not the solder; use rosin-core solder (60/40 or 63/37); don't move joint while cooling. Keep your head out of the smoke and use a fume extractor. That smoke is rosin flux fume, and it's a top cause of work-related asthma.
+**Good soldering practices:** Clean tip, proper temperature (650–700°F, about 340–370°C); tin both surfaces before joining; heat the joint, not the solder; use rosin-core solder, leaded (60/40 or 63/37) or lead-free; don't move joint while cooling. Leaded and lead-free both work in that temperature range. Lead-free flows less easily and cools to a duller joint. Keep your head out of the smoke and use a fume extractor. That smoke is rosin flux fume, and it's a top cause of work-related asthma.
 
 **Heat shrink tubing:** Slide on BEFORE soldering (obvious but easy to forget); 2:1 shrink ratio minimum; heat evenly.
 
@@ -140,7 +142,7 @@ Cable failures almost always happen at the entry point to the ear cup. Strain re
 
 :::caution
 
-**Mistake: Using wire too thin for the run length.** Problem: Thin wire breaks at the solder joints and where the cable flexes, and a long run costs you a little volume. Solution: 24 AWG for runs up to 10 feet.
+**Mistake: Using wire too thin for the run length.** Problem: Thin wire breaks at the solder joints and where the cable flexes, and a long run costs you a little volume. Solution: 24 AWG at any length you'd build, or 26 AWG if you want a more flexible cable.
 
 **Mistake: No strain relief.** Problem: Cable breaks at cup entry within weeks. Solution: Always include proper strain relief, test flex cycles.
 
