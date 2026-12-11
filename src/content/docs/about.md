@@ -10,21 +10,22 @@ It's written and maintained by one person, and it's free to read.
 
 ## The author
 
-**Jamey Warren** has spent 25+ years in professional audio and the headphone industry:
+**Jamey Warren** started in audio in 1997:
 
-- **Grace Design**: employee #1 (1997–2001), then consulting through 2003
-- **HeadRoom**: VP of Operations, then President & CEO (2003–2017); relaunched the entire
-  headphone-amplifier line
-- Now designing his own open-back headphone, the **Daily Driver**, in the open, with AI as a design partner
+- **Grace Design**: employee #1 (1997–2001)
+- **HeadRoom**: three stints, starting in sales and finishing as President & CEO (2012–2017)
+- Now running **Warren Labs** in Livingston, Montana
 
-That background is the reason this manual exists: production experience at scale, thousands of
-headphones tested, and the kind of manufacturer knowledge that's usually locked behind NDAs,
-written down for makers instead.
+He calls his years at Grace and HeadRoom his University of Rock & Roll.
+
+That background is the reason this manual exists: years of building audio gear, then selling,
+measuring and repairing headphones, written down for makers.
 
 ### With thanks
 
-Two debts sit behind this manual. I owe my headphone knowledge, specifically, to **Tyll
-Hertsens** of HeadRoom. Much of what's here traces back to him. And my real audio-engineering
+Two debts sit behind this manual. **Tyll Hertsens** of HeadRoom was a big influence on what I
+know about headphones. He gave me my start there as a salesperson, a lot of freedom to grow
+within the company, and the resources to learn. And my real audio-engineering
 education came from **Michael and Eben Grace**: the years I spent at Grace Design, working
 directly under the two brothers, were my true schooling in this craft.
 
