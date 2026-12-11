@@ -9,14 +9,14 @@ related: [driver-selection-guide, acoustic-chambers-and-enclosures, ear-pads-and
 read_time: 7
 tags: [components, beginner, practical, suppliers, shopping]
 description: "A complete guide to sourcing everything you need for DIY headphones: drivers, pads, cables, materials, and hardware. Includes specific suppliers and recommendations."
-excerpt: "Knowing what to buy is one thing. Knowing WHERE to buy it is another. Here's your complete sourcing guide with specific suppliers and real pricing."
+excerpt: "You know what to buy. This guide covers WHERE to buy it, with specific suppliers and real pricing."
 ---
 
-You know what drivers you want. You have a design in mind. Now comes the practical question: where do you actually buy everything? After building dozens of headphones over the years, I've learned which suppliers are reliable, which ones to avoid, and how to find components that aren't always obvious. Let me save you the trial and error I went through.
+You know what drivers you want. You have a design in mind. Now comes the practical question: where do you buy everything? After building dozens of headphones over the years, I've learned which suppliers are reliable, which ones to avoid, and how to find components that aren't always obvious. Let me save you the trial and error I went through.
 
 ## The Complete Parts List
 
-Here's everything you need for a complete headphone build:
+Everything you need for a complete headphone build:
 
 **Essential components:** Drivers (2), ear cups/housings (2), ear pads (1 pair), headband, cable, connectors (if detachable), damping materials (foam, felt, cotton), and hardware (screws, nuts, washers, heat-set inserts).
 
@@ -50,7 +50,7 @@ Headband components are where DIY gets interesting. For your first build, you ha
 
 **Salvage from broken headphones:** The headband and adjustment mechanism are often the hardest parts to design from scratch. A broken headphone with good mechanical components (even if the drivers are blown) is a valuable resource. Thrift stores and eBay are excellent sources.
 
-**3D print your own:** Once you have CAD skills (covered in [3D Design for Headphones](/learn/3d-design-for-headphones/)), you can print adjustment sliders, cups, and other structural components. Use PETG for structural parts: PLA is too brittle for parts that see repeated stress. If you're deciding *which* printer to buy, or whether you need one at all, [Choosing a 3D Printer for Headphones](/learn/choosing-a-3d-printer/) breaks down what actually matters for these small parts: the machine recommendations stay current there rather than here.
+**3D print your own:** Once you have CAD skills (covered in [3D Design for Headphones](/learn/3d-design-for-headphones/)), you can print adjustment sliders, cups, and other structural components. Use PETG for structural parts: PLA is too brittle for parts that see repeated stress. If you're deciding *which* printer to buy, or whether you need one at all, [Choosing a 3D Printer for Headphones](/learn/choosing-a-3d-printer/) breaks down what matters for these small parts. The machine recommendations stay current there rather than here.
 
 **Headband kits:** A few suppliers offer headband components. Search "headphone headband parts" on eBay and Amazon. Quality varies dramatically.
 
@@ -74,7 +74,7 @@ Covered thoroughly in [Damping Materials](/learn/damping-materials/), but the qu
 
 ## Hardware and Fasteners
 
-**McMaster-Carr (mcmaster.com):** The absolute best source for hardware. They have every fastener, grommet, spring, and specialty part you could want, with detailed specifications. Fast shipping. Slightly higher prices but worth it for specific parts you can't find elsewhere.
+**McMaster-Carr (mcmaster.com):** The best source for hardware. They have every fastener, grommet, spring, and specialty part you could want, with detailed specifications. Fast shipping. Slightly higher prices but worth it for specific parts you can't find elsewhere.
 
 **Amazon:** Good for assortment kits of common sizes (M3 screws in various lengths, heat-set inserts). Often cheaper than buying individually for common sizes.
 
@@ -86,7 +86,7 @@ Covered thoroughly in [Damping Materials](/learn/damping-materials/), but the qu
 
 Not strictly a component, but you'll want it for tuning. The full breakdown, what to buy at each budget tier, and what each rig can and can't tell you, lives in [Budget Measurement Setup](/learn/budget-measurement-setup/). The gear recommendations stay current there rather than here.
 
-One sourcing note worth making in this chapter: the usual entry-level calibrated USB mic, the MiniDSP UMIK-1, is frequently supply-constrained. Don't plan around a single source: any calibrated measurement microphone with a downloadable calibration file does the same job in REW, so keep an alternative in mind for when the UMIK-1 is out of stock.
+The usual entry-level calibrated USB mic, the MiniDSP UMIK-1, is frequently supply-constrained. Don't plan around a single source. Any calibrated measurement microphone with a downloadable calibration file does the same job in REW, so keep an alternative in mind for when the UMIK-1 is out of stock.
 
 You don't need measurement equipment for your first build: listening is sufficient. But once you're serious about tuning, measurement tools become invaluable.
 
@@ -106,4 +106,4 @@ Budget separately for measurement equipment if you want it: [Budget Measurement 
 
 ## What's Next
 
-The acoustic chamber is the most critical physical design element, and it's the next thing to get right. In [Acoustic Chambers and Enclosures](/learn/acoustic-chambers-and-enclosures/), we'll cover how chamber design affects sound, what materials work best, and how to design enclosures that actually sound good.
+The acoustic chamber is the most critical physical design element, and it's the next thing to get right. In [Acoustic Chambers and Enclosures](/learn/acoustic-chambers-and-enclosures/), we'll cover how chamber design affects sound, what materials work best, and how to design enclosures that sound good.
