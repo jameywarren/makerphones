@@ -16,13 +16,13 @@ This is a real step up, so it's worth doing after you've got a build or two behi
 
 ## What you'll need
 
-**Materials:** a driver that handles a sealed load well, controlled bass rather than already-boomy; filament, with PETG worth considering here for its extra mass and damping in the shell; a sealed cup design, possibly with a small tuned vent; good isolating pads that seal well, leatherette or protein leather seal better than velour; cable and a connector; more damping material than an open-back build needs: felt, foam, fiberfill, and modeling clay for the baffle; a headband; and hardware with gaskets for a proper seal.
+**Materials:** a driver that handles a sealed load well, controlled bass rather than already-boomy; filament, with PETG worth considering here because it's less brittle than PLA; a sealed cup design, possibly with a small tuned vent; good isolating pads that seal well, leatherette or protein leather seal better than velour; cable and a connector; more damping material than an open-back build needs: felt, foam, fiberfill, and modeling clay for the baffle; a headband; and hardware with gaskets for a proper seal.
 
 **Tools:** a 3D printer; a soldering iron and solder; hand tools; a multimeter is worth having; and a measurement rig is strongly recommended, because closed-back hides its problems and a rig is what lets you find them.
 
 ## Stage 1: Pick a driver that suits a sealed design
 
-A closed-back reinforces bass, so a driver that's already heavy down low can turn boomy once you seal it in. A driver with a clean, controlled low end gives you something you can tune. [Driver selection guide](/learn/driver-selection-guide) covers the choice.
+A sealed cup changes the bass, often adding a hump, and the seal decides how much. A driver that's already heavy down low can turn boomy once you seal it in. A driver with a clean, controlled low end gives you something you can tune. [Driver selection guide](/learn/driver-selection-guide) covers the choice.
 
 ## Stage 2: Design a sealed cup with the right internal volume
 
@@ -30,7 +30,7 @@ This is the crux of the whole build. Too small a sealed volume stiffens the trap
 
 ## Stage 3: Print the parts
 
-Print both cups identically, per [manufacturing for consistency](/learn/manufacturing-for-consistency). Thicker walls or a denser material like PETG help damp the shell so it doesn't ring like a drum under bass, and a quiet shell is part of a clean closed-back, as [resonance control](/learn/resonance-control) stresses.
+Print both cups identically, per [manufacturing for consistency](/learn/manufacturing-for-consistency). Thicker walls and ribs keep the shell from ringing like a drum under bass. PETG is only slightly denser than PLA and less stiff, so the material won't do that job for you. A quiet shell is part of a clean closed-back, as [resonance control](/learn/resonance-control) stresses.
 
 ## Stage 4: Mount and wire with an airtight seal
 
