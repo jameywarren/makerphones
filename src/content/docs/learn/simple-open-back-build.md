@@ -78,9 +78,9 @@ Don't skip the continuity check to save five minutes. Once the baffle is screwed
 
 ### Close up the baffle
 
-Run a thin bead of glue around the gasket channel on the cup side to reinforce the seal, not across the whole mating face, or you'll never get back in. Set the baffle on, start all the screws finger-tight, then snug them in an X pattern rather than going around the circle. You're compressing the gasket evenly; chase one screw down first and the baffle tilts and the seal goes with it.
+Press gasket tape into the gasket channel on the cup side to make the seal, the same tape you used on the driver. Keep it in the channel, not across the whole mating face. Nothing permanent goes here either: the screws hold the baffle, so you can always get back in. Set the baffle on, start all the screws finger-tight, then snug them in an X pattern rather than going around the circle. You're compressing the gasket evenly; chase one screw down first and the baffle tilts and the seal goes with it.
 
-Then flex-test it: hold the assembled cup and press lightly around the baffle edge. Any flex is a spot that isn't sealing. A very thin bead of glue along the *exterior* seam closes minor gaps, but if there's real flex, fix the root cause rather than caulking over a warped part.
+Then flex-test it: hold the assembled cup and press lightly around the baffle edge. Any flex is a spot that isn't sealing. A very thin bead of removable sealant along the *exterior* seam closes minor gaps, but if there's real flex, fix the root cause rather than caulking over a warped part.
 
 ### Damp it lightly, on purpose
 
