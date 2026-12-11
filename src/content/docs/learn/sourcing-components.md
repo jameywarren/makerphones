@@ -12,7 +12,7 @@ description: "A complete guide to sourcing everything you need for DIY headphone
 excerpt: "You know what to buy. This guide covers WHERE to buy it, with specific suppliers and real pricing."
 ---
 
-You know what drivers you want. You have a design in mind. Now comes the practical question: where do you buy everything? After building dozens of headphones over the years, I've learned which suppliers are reliable, which ones to avoid, and how to find components that aren't always obvious. Let me save you the trial and error I went through.
+You know what drivers you want. You have a design in mind. Now comes the practical question: where do you buy everything? After building more than ten prototypes of my own, I've learned which suppliers are reliable, which ones to avoid, and how to find components that aren't always obvious. Let me save you the trial and error I went through.
 
 ## The Complete Parts List
 
