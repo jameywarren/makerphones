@@ -8,14 +8,14 @@ prerequisites: [budget-measurement-setup, why-measure-headphones]
 related: [budget-measurement-setup, why-measure-headphones, tuning-with-damping, understanding-frequency-response, resonance-control, sources-and-further-reading]
 read_time: 11
 tags: [measurement, rew, technique, frequency-response, interpretation]
-description: "How to take headphone measurements you can actually trust: seating, repeatability, smoothing, and how to read the resulting graph instead of chasing noise."
-excerpt: "A rig is only as good as your technique. The same headphone measures differently depending on how you seat it. Here's how to get data you can trust, and how to read it."
+description: "How to take headphone measurements you can trust: seating, repeatability, smoothing, and how to read the resulting graph instead of chasing noise."
+excerpt: "A rig is only as good as your technique. The same headphone measures differently depending on how you seat it. How to get data you can trust, and how to read it."
 ---
 
 import Figure from '../../../components/Figure.astro';
 import MeasurementDiagnosis from '../../../components/diagrams/MeasurementDiagnosis.astro';
 
-A measurement rig is only as good as your technique with it. The same headphone, on the same rig, will give you noticeably different graphs depending on how you seat it. And a graph you can't read is just a wiggly line. This chapter is the bridge between owning a rig and getting something useful out of it: how to take measurements you can trust, and how to interpret what you see.
+A measurement rig is only as good as your technique with it. The same headphone, on the same rig, will give you noticeably different graphs depending on how you seat it. And a graph you can't read is just a wiggly line. This chapter covers how to take measurements you can trust, and how to interpret what you see.
 
 ## Set up once, correctly
 
@@ -23,9 +23,9 @@ Before any of it means anything, get the basics right. Load your microphone and 
 
 ## How you seat it changes the graph
 
-Here is the single biggest source of variation in headphone measurement: how the headphone sits on the rig. Clamping force, centering, and the quality of the seal against the pinna all move the result, and they move it most in the regions that matter. So the trick is doing it the same way every single time. Place the headphone the same way, with the same downforce and the same seal.
+The single biggest source of variation in headphone measurement is how the headphone sits on the rig. Clamping force, centering, and the quality of the seal against the pinna all move the result, and they move it most in the regions that matter. So the trick is doing it the same way every single time. Place the headphone the same way, with the same downforce and the same seal.
 
-And then don't trust a single placement. Take several measurements, lifting and re-seating the headphone between each one. The headphone's real features show up in the same place every time. The stuff that jumps around between seatings is the fit and the rig, usually up in the treble, which is exactly where these rigs are least reliable anyway. Overlay your seatings, or average them, and let the agreement between them tell you what's real. Where three measurements land on top of each other, you're looking at the headphone. Where they scatter, you're looking at the seating.
+And then don't trust a single placement. Take several measurements, lifting and re-seating the headphone between each one. The headphone's real features show up in the same place every time. The stuff that jumps around between seatings is the fit and the rig, usually up in the treble, where these rigs are least reliable anyway. Overlay your seatings, or average them, and let the agreement between them tell you what's real. Where three measurements land on top of each other, you're looking at the headphone. Where they scatter, you're looking at the seating.
 
 Measure both channels under identical conditions, too, same seating routine, same level, or any left-right comparison you make later just measures your own technique and won't tell you anything about the build.
 
@@ -41,7 +41,7 @@ Then compare to a target. Overlay a target curve, a research-based preference cu
 
 Overlay left against right as well. The two channels should track closely; where they diverge you have a matching problem to chase back to the build: a seal, a damping difference, a driver mismatch.
 
-Throughout, keep the trust calibrated. Believe the broad shape and, above all, believe your before-and-after deltas. Those are what your rig is genuinely good at. Be skeptical of fine detail above roughly 10 kHz and of the exact frequency and height of features at the extremes, where the rig's limits live.
+Throughout, keep the trust calibrated. Believe the broad shape and, above all, believe your before-and-after deltas. Those are what your rig is good at. Be skeptical of fine detail above roughly 10 kHz and of the exact frequency and height of features at the extremes, where the rig's limits live.
 
 <Figure label="Fig. 1" caption="Reading a measurement as diagnosis, three flagged features (illustrative trace), each pointing at a cause and a fix: a seal leak, a cavity resonance, a channel mismatch.">
   <MeasurementDiagnosis />
@@ -53,7 +53,7 @@ A graph is only useful if it points at an action, and there's a chapter for each
 
 ## Keep a record
 
-Save every measurement with a name that says what it was: the build, the date, the change you'd just made. REW lets you keep many traces open at once, so you can overlay tonight's result against last week's and see the whole arc of a build rather than a single snapshot. A folder of well-named measurements is what turns a pile of graphs into a history you can actually learn from, and it's the same habit that makes the tuning loop work and repeatable builds possible. The five seconds it takes to name a file is nothing against the hour it saves when you're trying to remember what you did three sessions ago.
+Save every measurement with a name that says what it was: the build, the date, the change you'd just made. REW lets you keep many traces open at once, so you can overlay tonight's result against last week's and see the whole arc of a build rather than a single snapshot. A folder of well-named measurements is what turns a pile of graphs into a history you can learn from, and it's the same habit that makes the tuning loop work and repeatable builds possible. The five seconds it takes to name a file is nothing against the hour it saves when you're trying to remember what you did three sessions ago.
 
 ## When a measurement is good enough
 
@@ -75,4 +75,4 @@ Take at least three measurements, re-seating the headphone each time, and overla
 
 ## What's Next
 
-You can now take a measurement you trust and read what it's telling you, which is exactly what the tuning loop runs on. [Tuning with damping](/learn/tuning-with-damping) puts this to work: measure, make one change, measure again, and watch the build move toward your target.
+The tuning loop runs on measurements you can trust and read. [Tuning with damping](/learn/tuning-with-damping) puts this to work: measure, make one change, measure again, and watch the build move toward your target.
