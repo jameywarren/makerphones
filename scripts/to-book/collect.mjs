@@ -635,13 +635,13 @@ ${lofHtml}
 <section class="book-acknowledgments">
   <h2>Acknowledgments</h2>
   <p>This book carries a lot of other people's teaching.</p>
-  <p>I owe my understanding of headphones, specifically, to
-  <strong>Tyll Hertsens</strong> of HeadRoom. So much of what's in these pages
-  traces back to him. Thank you, Tyll.</p>
+  <p><strong>Tyll Hertsens</strong> of HeadRoom was a big influence on what I
+  know about headphones. He gave me my start there as a salesperson, a lot of
+  freedom to grow within the company, and the resources to learn. Thank you,
+  Tyll.</p>
   <p>My real audio-engineering education came from <strong>Michael and Eben
-  Grace</strong>. Seven years at Grace Design, working directly under the two
-  brothers, taught me more than any classroom could. I've always called it my
-  University of Rock &amp; Roll. Before that, the Conservatory of Recording
+  Grace</strong>. My years at Grace Design, working directly under the two
+  brothers, taught me more than any classroom could. Before that, the Conservatory of Recording
   Arts &amp; Sciences gave me the formal grounding to build on.</p>
   <p>And to the other mentors, colleagues, and friends in this small field,
   whose names I'll keep adding as I remember them: thank you.</p>
@@ -653,16 +653,11 @@ ${indexHtml}
 
 <section class="book-about-author">
   <h2>About the author</h2>
-  <p><strong>Jamey Warren</strong> has spent more than twenty-five years in
-  professional audio and the headphone industry. He was employee #1 at Grace
-  Design (1997–2001) and consulted for the company through 2003, seven years
-  he calls his University of Rock &amp; Roll. From 2003 to 2017 he was VP of
-  Operations and then President &amp; CEO of HeadRoom, where he relaunched the
-  entire headphone-amplifier line and oversaw the testing of thousands of
-  headphones.</p>
-  <p>He is now designing his own open-back headphone, the Daily Driver, in the
-  open, with AI as a design partner, using the same methods this book
-  teaches. The work, and its measurements, are published at makerphones.com.</p>
+  <p><strong>Jamey Warren</strong> started in audio in 1997 as the first
+  employee at Grace Design, working under Michael and Eben Grace. He later
+  spent three stints at HeadRoom, starting in sales and finishing as President
+  and CEO from 2012 to 2017. He calls those years his University of Rock &amp;
+  Roll. He runs Warren Labs in Livingston, Montana.</p>
 </section>
 
 <section class="book-colophon">
