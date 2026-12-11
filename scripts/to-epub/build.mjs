@@ -202,7 +202,7 @@ figcaption,.mp-figcaption{font-family:'JetBrains Mono',monospace;font-size:.74em
 /* ── front / back matter ───────────────────────────────────────────────── */
 const FM = {
   cover: () => xhtmlDoc('Cover',
-    `<section class="cover-img" epub:type="cover"><img src="cover.png" alt="${esc(BOOK_TITLE)} — cover" /></section>`),
+    `<section class="cover-img" epub:type="cover"><img src="cover.png" alt="${esc(BOOK_TITLE)}, cover" /></section>`),
   title: () => xhtmlDoc('Title Page',
     `<section class="book-title-page"><p class="bt-kicker">Warren Labs</p><h1 class="bt-title">${esc(BOOK_TITLE)}</h1>` +
     `<p class="bt-sub">${esc(BOOK_SUBTITLE)}</p><p class="bt-author">${esc(AUTHOR)}</p></section>`),
@@ -221,33 +221,33 @@ const FM = {
     `<section class="book-preface"><h2>How to use this book</h2>` +
     `<p>This is a reference manual you can read two ways. Read it front to back and it builds an argument: how headphones make ` +
     `sound, what the parts do, how to design and build an enclosure, how to measure what you made, and how to tune it. Or treat ` +
-    `it as a reference &#8212; each chapter tells you which other chapters to turn to, so you can come in from any direction and find your footing.</p>` +
+    `it as a reference. Each chapter tells you which other chapters to turn to, so you can come in from any direction and find your footing.</p>` +
     `<p>The six numbered parts climb from beginner to advanced. After them, the build guides walk through real headphones end to ` +
     `end, and the appendices collect a glossary, suppliers, resources, sources, troubleshooting, and a standing note on listening ` +
-    `safely. Figures are numbered by chapter &#8212; Fig. 27.2 is the second figure in Chapter 27.</p>` +
+    `safely. Figures are numbered by chapter: Fig. 27.2 is the second figure in Chapter 27.</p>` +
     `<p>Nothing here is theory for its own sake. Every claim that can be measured is, and the curve is shown. Where a value is a ` +
     `judgment call, it says so.</p>` +
-    `<p>A few things live only on the website &#8212; most of all the interactive 3D parts viewer. Where the page can&#8217;t carry them, the book points you to makerphones.com.</p></section>`),
+    `<p>A few things live only on the website, most of all the interactive 3D parts viewer. Where the page can&#8217;t carry them, the book points you to makerphones.com.</p></section>`),
   acknowledgments: () => xhtmlDoc('Acknowledgments',
     `<section class="book-acknowledgments"><h2>Acknowledgments</h2><p>This book carries a lot of other people&#8217;s teaching.</p>` +
     `<p>I owe my understanding of headphones, specifically, to <strong>Tyll Hertsens</strong> of HeadRoom. So much of what&#8217;s in ` +
     `these pages traces back to him. Thank you, Tyll.</p>` +
     `<p>My real audio-engineering education came from <strong>Michael and Eben Grace</strong>. Seven years at Grace Design, working ` +
-    `directly under the two brothers, taught me more than any classroom could &#8212; I&#8217;ve always called it my University of ` +
+    `directly under the two brothers, taught me more than any classroom could. I&#8217;ve always called it my University of ` +
     `Rock &amp; Roll. Before that, the Conservatory of Recording Arts &amp; Sciences gave me the formal grounding to build on.</p>` +
-    `<p>And to the others &#8212; mentors, colleagues, and friends in this small field &#8212; whose names I&#8217;ll keep adding as I remember them: thank you.</p></section>`),
+    `<p>And to the other mentors, colleagues, and friends in this small field, whose names I&#8217;ll keep adding as I remember them: thank you.</p></section>`),
   about: () => xhtmlDoc('About the author',
     `<section class="book-about-author"><h2>About the author</h2>` +
     `<p><strong>${esc(AUTHOR)}</strong> has spent more than twenty-five years in professional audio and the headphone industry. He ` +
-    `was employee #1 at Grace Design (1997&#8211;2001) and consulted for the company through 2003 &#8212; seven years he calls his ` +
+    `was employee #1 at Grace Design (1997&#8211;2001) and consulted for the company through 2003, seven years he calls his ` +
     `University of Rock &amp; Roll. From 2003 to 2017 he was VP of Operations and then President &amp; CEO of HeadRoom, where he ` +
     `relaunched the entire headphone-amplifier line and oversaw the testing of thousands of headphones.</p>` +
-    `<p>He is now designing his own open-back headphone, the Daily Driver, in the open &#8212; with AI as a design partner &#8212; ` +
+    `<p>He is now designing his own open-back headphone, the Daily Driver, in the open, with AI as a design partner, ` +
     `using the same methods this book teaches. The work, and its measurements, are published at makerphones.com.</p></section>`),
   colophon: () => xhtmlDoc('Colophon',
     `<section class="book-colophon"><h2>Colophon</h2>` +
     `<p>${esc(BOOK_TITLE)} was generated from the makerphones reference manual, an open Astro + Starlight site, by a single build ` +
-    `step that reuses the same content, diagrams, and design tokens as the website &#8212; one source, many outputs.</p>` +
+    `step that reuses the same content, diagrams, and design tokens as the website: one source, many outputs.</p>` +
     `<p>The text is set in <strong>Source Serif 4</strong>; headings in <strong>Schibsted Grotesk</strong>; technical labels and ` +
     `captions in <strong>JetBrains Mono</strong>. Every figure is a hand-built vector diagram, drawn for this manual.</p>` +
     `<p>${esc(IMPRINT)} &#8226; makerphones.com</p></section>`),
