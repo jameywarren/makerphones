@@ -5,12 +5,12 @@ type: build-guide
 difficulty: Intermediate
 time_estimate: A weekend or two
 description: "A closed-back headphone built for isolation and controlled bass, the harder, less forgiving build, where the seal is everything and a sealed cup wants to boom and ring until you tame it."
-excerpt: "Closed-back is the harder build, and a studio-oriented one is the most demanding of the approachable projects, which is exactly why it's worth doing. Seal the back and you get isolation and authoritative bass, but everything that makes open-back forgiving now works against you."
+excerpt: "Closed-back is the harder build, and a studio-oriented one is the most demanding of the approachable projects. That difficulty is why it's worth doing. Seal the back and you get isolation and authoritative bass, but everything that makes open-back forgiving now works against you."
 related: [driver-selection-guide, open-vs-closed-back-design, acoustic-chamber-design, driver-mounting-and-assembly, damping-strategy-and-application, tuning-with-damping, why-measure-headphones, budget-measurement-setup]
 tags: [build-guide, closed-back, studio, project, intermediate]
 ---
 
-Closed-back is the harder build, and a studio-oriented closed-back is the most demanding of the approachable projects, which is exactly why it's worth doing. Sealing the back gives you isolation, so you can monitor or track without sound leaking out or the room leaking in, and it gives you stronger, more authoritative bass. But everything that made the open-back forgiving is now working against you: the rear wave is trapped, the seal is make-or-break, and a sealed cup wants to resonate and boom if you don't control it. Get it right and you have a headphone you can actually work in.
+Closed-back is the harder build, and a studio-oriented closed-back is the most demanding of the approachable projects. That difficulty is why it's worth doing. Sealing the back gives you isolation, so you can monitor or track without sound leaking out or the room leaking in, and it gives you stronger, more authoritative bass. But everything that made the open-back forgiving is now working against you: the rear wave is trapped, the seal is make-or-break, and a sealed cup wants to resonate and boom if you don't control it. Get it right and you have a headphone you can work in.
 
 This is a real step up, so it's worth doing after you've got a build or two behind you. The reward is a headphone built for a job, monitoring while tracking, listening in a loud room, working without disturbing anyone, where isolation, controlled bass, and a response you can trust matter more than easy fun.
 
@@ -20,31 +20,31 @@ This is a real step up, so it's worth doing after you've got a build or two behi
 
 **Tools:** a 3D printer; a soldering iron and solder; hand tools; a multimeter is worth having; and a measurement rig is strongly recommended, because closed-back hides its problems and a rig is what lets you find them.
 
-## Stage 1 — Pick a driver that suits a sealed design
+## Stage 1: Pick a driver that suits a sealed design
 
-A closed-back reinforces bass, so a driver that's already heavy down low can turn boomy once you seal it in. A driver with a clean, controlled low end gives you something you can actually tune. [Driver selection guide](/learn/driver-selection-guide) covers the choice.
+A closed-back reinforces bass, so a driver that's already heavy down low can turn boomy once you seal it in. A driver with a clean, controlled low end gives you something you can tune. [Driver selection guide](/learn/driver-selection-guide) covers the choice.
 
-## Stage 2 — Design a sealed cup with the right internal volume
+## Stage 2: Design a sealed cup with the right internal volume
 
 This is the crux of the whole build. Too small a sealed volume stiffens the trapped air, producing a one-note bass hump and a resonance you'll spend the rest of the build fighting; enough volume keeps the bass even and natural. You can also add a small, carefully tuned vent to relieve the sealed-chamber resonance, a semi-closed approach that trades a little isolation for smoother bass. [Acoustic chamber design](/learn/acoustic-chamber-design) is essential reading here, and [open vs closed-back design](/learn/open-vs-closed-back-design) explains why the sealed cavity behaves the way it does.
 
-## Stage 3 — Print the parts
+## Stage 3: Print the parts
 
 Print both cups identically, per [manufacturing for consistency](/learn/manufacturing-for-consistency). Thicker walls or a denser material like PETG help damp the shell so it doesn't ring like a drum under bass, and a quiet shell is part of a clean closed-back, as [resonance control](/learn/resonance-control) stresses.
 
-## Stage 4 — Mount and wire with an airtight seal
+## Stage 4: Mount and wire with an airtight seal
 
 In a closed-back, leaks are the enemy. Any leak around the driver or a poor pad seal collapses the very bass you sealed the design to get, and undoes your isolation. Gasket the driver carefully, add strain relief, get the polarity right and both channels in phase, run a mono track to check the image, and then pressure-check the seal by gently pressing the cups. If the bass changes dramatically, you have a leak to find. [Driver mounting and assembly](/learn/driver-mounting-and-assembly) and [cables, connectors, and hardware](/learn/cables-connectors-hardware) cover the details.
 
-## Stage 5 — Fit isolating pads
+## Stage 5: Fit isolating pads
 
 Sealing pads with firm, even contact do double duty here: the pad seal is half your isolation and half your bass. Leatherette and protein-leather pads seal better than open velour, at some cost in breathability. Fit them evenly and treat the seal as load-bearing, per [ear pads and comfort](/learn/ear-pads-and-comfort).
 
-## Stage 6 — Tune with damping
+## Stage 6: Tune with damping
 
-Closed-back is where damping does the heavy lifting, because now you're fighting trapped-air resonances and internal reflections inside a sealed cup. Line the walls to kill reflections, add fill to tame the rear-chamber resonance and the bass hump, and use a thin layer to smooth the driver's peaks, but balance it carefully, because too little leaves boom and ring while too much deadens the life out of it. This is iterative work, one change at a time, and it's exactly where a measurement rig turns guesswork into seeing the problem. [Damping strategy and application](/learn/damping-strategy-and-application) and [tuning with damping](/learn/tuning-with-damping) walk through it.
+Closed-back is where damping does the heavy lifting, because now you're fighting trapped-air resonances and internal reflections inside a sealed cup. Line the walls to kill reflections, add fill to tame the rear-chamber resonance and the bass hump, and use a thin layer to smooth the driver's peaks, but balance it carefully, because too little leaves boom and ring while too much deadens the life out of it. This is iterative work, one change at a time, and it's where a measurement rig turns guesswork into seeing the problem. [Damping strategy and application](/learn/damping-strategy-and-application) and [tuning with damping](/learn/tuning-with-damping) walk through it.
 
-## Stage 7 — Measure
+## Stage 7: Measure
 
 This is the build where measurement matters most. The sealed bass hump, the chamber resonance, the channel matching, and your isolation are all hard to judge by ear alone, and easy to see on a graph. If you've been building by ear so far, the closed-back studio project is the one that makes a measurement rig worth it. [Why measure headphones](/learn/why-measure-headphones) makes the case, and [budget measurement setup](/learn/budget-measurement-setup) shows how to put one together affordably.
 
@@ -59,4 +59,4 @@ This is the build where measurement matters most. The sealed bass hump, the cham
 
 ## Where to go next
 
-This is the most demanding of the approachable builds, so finishing one well is a real milestone. From here it's refinement: measurement-driven tuning passes, dialing the vent and damping until the bass is even and the isolation holds, and then your own designs. A closed-back studio headphone is a tool you can actually work in, built with your own hands.
+This is the most demanding of the approachable builds, so finishing one well is a real milestone. From here it's refinement: measurement-driven tuning passes, dialing the vent and damping until the bass is even and the isolation holds, and then your own designs. A closed-back studio headphone you built yourself is a tool you can work in.
