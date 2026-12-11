@@ -24,7 +24,7 @@ The most useful mental model is a spring. The air trapped behind the diaphragm p
 
 ## Rear volume sets your bass
 
-A larger sealed rear chamber is a softer spring. It lets the diaphragm move more freely at low frequencies, which gives you deeper, more extended bass. A small sealed rear chamber is a stiff spring that fights the diaphragm on every excursion, producing bass that's tighter but shallower, and that, past a point, turns boxy and one-notey because the trapped air dominates the driver's natural behavior.
+A larger sealed rear chamber is a softer spring. It lets the diaphragm move more freely at low frequencies, which gives you deeper, more extended bass. A small sealed rear chamber is a stiff spring that fights the diaphragm on every excursion. You get less bass level, and the resonance of the driver in the cup moves up and gets more peaked. Whether that comes across as tight or as boxy and one-notey depends on the driver and on how much damping is in the cup, so measure your own build before you decide which one you have.
 
 This is why the most common complaint about a first closed-back build (thin, boxy, bass-light) is so often a rear chamber that's just too small. The instinct is to reach for foam, but foam won't conjure bass extension that the geometry never allowed. The fix is volume.
 
@@ -36,28 +36,44 @@ All of that is intuition, and intuition is where you start. But you still have t
 
 | Rear volume | What you get |
 | --- | --- |
-| `50–80cc` | Tight, controlled bass, resonance relatively high. You'll feel the limit in sub-bass extension. |
-| `80–120cc` | The sweet spot for most over-ear closed-back builds, deep enough to satisfy, manageable in cup size and weight. |
+| `50–80cc` | A stiff air spring: less bass level and a higher, more peaked resonance. It can come across as tight or as boxy, depending on the driver and the damping. |
+| `80–120cc` | The starting range for most over-ear closed-back builds, deep enough to satisfy, manageable in cup size and weight. |
 | `120–160cc` | Extended, potentially impressive sub-bass, but cups get large and heavy and resonances get harder to control. |
 
-Most commercial over-ear closed-backs land around `~80–130cc`, which is where performance and practicality meet. If you've got nowhere else to start, start there.
+If you've got nowhere else to start, start in the `80–120cc` row for a first print and let the measurement take it from there.
 
 ### The Thiele-Small parameters worth knowing
 
 If your driver has published specs (most headphone suppliers don't publish them, but some Dayton Audio drivers do, and salvaged drivers from good commercial headphones sometimes have documented numbers), a few Thiele-Small parameters give you real predictive power before you print anything.
 
-- **`Fs` (resonant frequency)**: where the driver resonates on its own suspension. Headphone drivers typically land `30–150Hz`. Lower `Fs` means the driver reaches deeper into the bass naturally; a `40Hz` driver extends further than a `120Hz` one, all else equal.
+- **`Fs` (resonant frequency)**: where the driver resonates on its own suspension. Headphone drivers typically land `30–150Hz`. Lower `Fs` means the driver reaches deeper into the bass in free air; a `40Hz` driver extends further than a `120Hz` one there. Sealed in a cup and against your ear, the chamber and the seal change the picture, so read `Fs` together with `Vas`.
 - **`Qts` (total Q factor)**: how damped that resonance is, i.e. how peaked or how broad it is. Above `~0.7` is a pronounced peak; below `~0.5` is well-damped and flat. Headphone drivers often sit around `~0.5–1.0`.
 - **`Vas` (equivalent compliance volume)**: the air volume with the same compliance as the driver's suspension. A large `Vas` wants a larger enclosure; a small `Vas` can live in a smaller chamber without going stiff.
 
-### A resonance rule of thumb
+### Working out the resonance
 
-This one ties volume and driver together. For a chamber in that `80–120cc` sweet spot, expect the system resonance to land somewhere around `1.0–1.5×` the driver's free-air `Fs`.
+This one ties volume and driver together. A driver in a sealed cup has two springs holding the diaphragm: its own suspension, and the air trapped behind it. The standard closed-box relation adds them up:
 
-So a driver with `Fs` of `60Hz` in a `100cc` chamber rolls off around `75–90Hz`, deep enough for satisfying bass. Drop in a stiffer `120Hz` driver and that same chamber pushes roll-off up toward `150–180Hz`, which is noticeably light in the low end. It's one more reason to weigh `Fs` when you pick the driver, not after.
+`system resonance = Fs × √(1 + Vas ÷ rear volume)`
+
+The smaller the cup is next to `Vas`, the more the air spring takes over and the higher the resonance goes. A cup the same size as `Vas` raises it about `1.4×`. A cup a quarter the size of `Vas` raises it about `2.2×`.
+
+Work it for the Dayton CE38MB-32 from the [driver selection guide](/learn/driver-selection-guide). Dayton's datasheet lists an `Fs` of `137.9Hz` and a `Vas` of `0.72L`, which is `720cc`.
+
+| Rear volume | Calculated resonance | Multiple of `Fs` |
+| --- | --- | --- |
+| `60cc` | about `497Hz` | `3.6×` |
+| `100cc` | about `395Hz` | `2.9×` |
+| `150cc` | about `332Hz` | `2.4×` |
+
+Those figures are calculated from the datasheet numbers, not measured. The formula assumes a perfectly sealed, empty cup. A real cup has leaks and damping, and both move the answer. To find the real number, run an impedance sweep with the driver mounted in the cup and read where the peak lands. [Measuring raw drivers](/learn/measuring-raw-drivers) covers the sweep.
+
+With a `Vas` of `720cc`, the air in a cup this size is a much stiffer spring than the driver's own suspension, so the cup sets most of the resonance. Going from `60cc` to `150cc` is two and a half times the volume, and it lowers the calculated resonance by about a third.
+
+Be careful about reading that resonance as the frequency where the bass rolls off. A speaker in a room works that way. A headphone sealed to your ear is closer to a small pressure chamber, and there the seal has a lot to say about how low the bass holds. Treat the resonance as a measure of how stiff the whole system is, and let the frequency response of the assembled cup show you where the bass falls away.
 
 :::tip
-These figures are ballparks. They get you a sensible first print and keep you from guessing in the dark, but the raw measurement off the assembled cup is the final word. If bass rolls off much higher than the rule of thumb predicts, suspect a chamber that's too small or a seal that's leaking.
+These figures are ballparks. They get you a sensible first print and keep you from guessing in the dark, but the raw measurement off the assembled cup is the final word. If the measured resonance lands well below the calculated one, look for a leak at the driver and the cup seams first, then recheck the volume you put in the formula.
 :::
 
 ## Sealed or vented
@@ -78,7 +94,7 @@ Because the pad sets so much of this distance, treat pad depth as part of the ac
 
 The single most useful principle in chamber design is to build in adjustability, because your first version will be wrong in some specific, fixable way and you want cheap ways to fix it.
 
-You can't easily add volume to a printed cup, but you can always fill or damp to reduce it. So err generous on the rear chamber: print it a little larger than your reference suggests, and bring it down with fill if the bass is loose or the build is too big to wear.
+You can't easily add volume to a printed cup, but you can always take some away with something solid, like a printed insert or a lump of modeling clay. Loose fiberfill doesn't do that job: [damping materials](/learn/damping-materials) explains how it makes a chamber act a little bigger. So err generous on the rear chamber: print it a little larger than your reference suggests, and bring it down if the bass is loose.
 
 Venting works the opposite way: easy to add, hard to take back once you've drilled it. So design vents you can open incrementally. The cheapest bass-tuning method in this whole hobby is to print the cup sealed but with a few small vent holes plugged, then open them one at a time and listen.
 
