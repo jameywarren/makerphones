@@ -22,9 +22,9 @@ You can buy drivers, pads, cable, and hardware. You can't buy the one cup that f
 
 ## Pick a tool you'll actually finish a part in
 
-CAD tools split into two camps. *Parametric* tools (FreeCAD, Onshape, Fusion 360, SolidWorks) build geometry from dimensions you can edit later. *Direct* or *mesh* tools (Blender, Tinkercad) let you push shapes around freely. For headphones, parametric wins, and it isn't close: you will change the same dimension twenty times, and you want that to be easy.
+CAD tools split into two camps. *Parametric* tools (FreeCAD, Onshape, Autodesk Fusion (formerly Fusion 360), SolidWorks) build geometry from dimensions you can edit later. *Direct* or *mesh* tools (Blender, Tinkercad) let you push shapes around freely. For headphones, parametric wins, and it isn't close: you will change the same dimension twenty times, and you want that to be easy.
 
-Several cost nothing to start: FreeCAD is free and open source; Onshape and Fusion 360 have free or hobbyist tiers (check their current terms, which change). If you've never touched CAD, Tinkercad is the gentlest on-ramp: learn the basics there, then move to something parametric when you outgrow it. The tool matters less than committing to one long enough to get fluent.
+Several cost nothing to start: FreeCAD is free and open source; Onshape and Fusion have free or hobbyist tiers (check their current terms, which change). If you've never touched CAD, Tinkercad is the gentlest on-ramp: learn the basics there, then move to something parametric when you outgrow it. The tool matters less than committing to one long enough to get fluent.
 
 ## Build it from named dimensions
 
@@ -52,7 +52,7 @@ This also lets you iterate one piece at a time: if the chamber's wrong, you repr
 
 A model that looks right on screen can be impossible to print or impossible to fit together. Build these in from the start:
 
-**Wall thickness.** Too thin and a cup wall warps as it cools and rings when the driver plays. For a structural cup, 2–3mm of PETG is a sensible starting point, rigid and acoustically dead without wasting filament. Tune from there.
+**Wall thickness.** Too thin and a cup wall warps as it cools and rings when the driver plays. For a structural cup, start at 3mm of PETG, and go to 4–5mm where you have the room. Then tap the printed cup. A wall that rings when you tap it needs more thickness or a rib.
 
 **Tolerance and fit.** Printed parts aren't dimensionally perfect, and they vary printer to printer. Any two parts that mate need a planned gap, a few tenths of a millimeter for a friction fit, and the only way to know the right number for *your* printer is to test it.
 
