@@ -31,9 +31,13 @@ editorial pass, one commit per correction, so the change history is clean.
 
 ## Outdated author bio in chapter bodies
 
-The canonical bio (Project-Compass.md) is **25+ years; Grace Design
-employee #1, 1997–2001; HeadRoom VP Ops → President & CEO, 2003–2017;
-now designing the Daily Driver in the open**. These chapters carried older "30 years"
+The bio is owned by hq/BIOFACTS.md (see it; copy of the short bio dated
+2026-12-11): "Jamey Warren started in audio in 1997 as the first employee at
+Grace Design, working under Michael and Eben Grace. He later spent three stints
+at HeadRoom, starting in sales and finishing as President and CEO from 2012 to
+2017. He calls those years his University of Rock & Roll. He runs Warren Labs
+in Livingston, Montana." Since 2026-12-11 no year count appears anywhere; the
+"25+ years" lines below were removed from these chapters. These chapters carried older "30 years"
 framing in body copy (migrated faithfully):
 
 - [x] `how-headphones-create-sound` — opening, "I've built headphones
