@@ -1,8 +1,8 @@
 # makerphones — Project Compass
 
-**Version 1.5 · June 26, 2026** *(1.5: chapter count corrected to 33 — `measuring-raw-drivers` is counted in the numbered chain (manual.ts / astro.config), so Part 4 is eight chapters and the manual is 33; index range 1–33. 1.4: build-guide count updated to 7 — added the "Choosing a 3D Printer for Headphones" buying guide. 1.3: content-format line updated to the current Astro + Starlight / GitHub Pages stack — Shopify mapping marked parked, not current; slug pointer aimed at the Content & Style Guide handle appendix. 1.2: "The manual" counts reconciled to the filesystem — 32 chapters, 6 appendices, 6 build guides; chapter index range corrected to 1–32. 1.1: numbering rule updated for the v2 design — decimal numbers allowed in nav chrome)*
+**Version 1.6 · December 11, 2026** *(1.6: author bio replaced with a dated copy of the short bio owned by hq/BIOFACTS.md. 1.5: chapter count corrected to 33 — `measuring-raw-drivers` is counted in the numbered chain (manual.ts / astro.config), so Part 4 is eight chapters and the manual is 33; index range 1–33. 1.4: build-guide count updated to 7 — added the "Choosing a 3D Printer for Headphones" buying guide. 1.3: content-format line updated to the current Astro + Starlight / GitHub Pages stack — Shopify mapping marked parked, not current; slug pointer aimed at the Content & Style Guide handle appendix. 1.2: "The manual" counts reconciled to the filesystem — 32 chapters, 6 appendices, 6 build guides; chapter index range corrected to 1–32. 1.1: numbering rule updated for the v2 design — decimal numbers allowed in nav chrome)*
 
-*The single source of positioning, voice, and author bio for chat sessions. The repo is the source of truth for everything else (content, site, detailed docs). Keep only this + the voice/content rules + the slug reference in project knowledge; everything else lives in git.*
+*The single source of positioning and voice for chat sessions (the author bio here is a copy; see below). The repo is the source of truth for everything else (content, site, detailed docs). Keep only this + the voice/content rules + the slug reference in project knowledge; everything else lives in git.*
 
 ---
 
@@ -14,14 +14,11 @@ The makerphones manual is Jamey Warren's open reference for designing and buildi
 
 DIY makers and hobbyist headphone builders who want to understand how headphones work and build their own, from a first pair on up. (Industry peers are the Warren Labs audience, not this one. No customers yet.)
 
-## Author bio — canonical, use this exact framing
+## Author bio (copy)
 
-25+ years in professional audio and the headphone industry:
-- **Grace Design** — employee #1 (1997–2001)
-- **HeadRoom** — VP of Operations → President & CEO (2003–2017); relaunched the entire headphone-amplifier line
-- Now designing his own open-back headphone, the **Daily Driver**, in the open — with AI as a design partner
+Jamey Warren started in audio in 1997 as the first employee at Grace Design, working under Michael and Eben Grace. He later spent three stints at HeadRoom, starting in sales and finishing as President and CEO from 2012 to 2017. He calls those years his University of Rock & Roll. He runs Warren Labs in Livingston, Montana.
 
-*This supersedes older project docs that say "30 years" or "Grace Design employee #3." The credibility rests on the bio being exactly right and identical everywhere — reconcile older copies to this.*
+*The owner of every career fact is hq/BIOFACTS.md and hq/career/timeline.md; this is a copy dated 2026-12-11.*
 
 ## Voice
 
