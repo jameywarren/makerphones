@@ -28,17 +28,17 @@ For getting the overall tonal shape onto a target, EQ is fast, reversible, and f
 
 ## What EQ can't fix
 
-EQ moves the magnitude curve, but it does not change the physical behavior underneath it. Nobody tells you that part.
+EQ changes the signal going in. The headphone is the same as it was, so whatever caused the problem is still there, and the correction only fits the one position you measured.
 
-A **resonance** is the clearest example. You can pull the *level* of a resonant peak down with a narrow filter, and the magnitude curve will look flat right there. But the resonance is still a resonance: it still stores energy and rings after the signal stops, which you'd see on the decay plots in [advanced measurement topics](/learn/advanced-measurement-topics). A sharp resonance EQ'd flat in magnitude can still sound wrong. That's why the order is acoustic first, then electronic: you fix resonances with damping, not with a filter.
+A **resonance** is the clearest example. For an ordinary resonance, a narrow filter that matches the peak exactly, in frequency, depth and width, takes the peak down and the ringing with it. The trouble is keeping it matched. An acoustic resonance in a headphone can shift with the seal, pad wear, clamp and how the cup sits on your head, so a filter that fits today's measurement may not fit tomorrow's. A filter that misses leaves some of the ringing behind and adds some of its own, which you'd see on the decay plots in [advanced measurement topics](/learn/advanced-measurement-topics). Damping works on the resonance itself, wherever the cup sits. That's why the order is acoustic first, then electronic. Driver breakup is the same kind of problem: a resonance in the diaphragm itself, there at any volume.
 
-**Distortion and breakup** are the same story. If a driver is being pushed past its limits, EQ can't clean that up. Turning a band down a little doesn't restore linearity, and turning it up makes things worse.
+**Distortion** is another example. If a driver is being pushed past its limits, EQ can't clean that up. Turning a band down a little doesn't restore linearity, and turning it up makes things worse.
 
 A **broken seal or a comfort problem** can be papered over on the graph. EQ a seal-related bass loss back up and the curve looks fine, but the seal is still leaking and still unstable from one wearing to the next. Fix the mechanical cause.
 
 **Channel imbalance from mismatched cups** is the last trap. You *can* EQ each channel separately, but if your two builds don't match mechanically, you're chasing a moving target every time the seal shifts. Match them at the bench first, then EQ the pair together.
 
-EQ corrects frequency-response magnitude. Ringing, distortion, and leaks aren't magnitude problems, so EQ is the wrong tool.
+EQ corrects the frequency response at the one position you measured. A resonance that moves, distortion, and a leak all need fixing at the cause, so EQ is the wrong tool.
 
 ## Acoustic first, EQ last
 
@@ -53,7 +53,7 @@ EQ lives in your source: the player, the operating system, a little DSP box. It 
 ## Common Mistakes
 
 :::caution
-- **EQ-ing down a resonance and calling it fixed.** The peak's level drops; the ringing stays. Fix sharp resonances with damping first, then EQ whatever's left.
+- **EQ-ing down a resonance and calling it fixed.** A narrow filter only works while it lines up with the peak, and the peak can move when the seal or the pads change. Fix sharp resonances with damping first, then EQ whatever's left.
 - **Big boosts that clip.** Boosting eats headroom and can drive your source into distortion. Cut instead of boost where you can, and use a negative preamp when you must boost.
 - **EQ-ing on a bad measurement.** A correction is only as trustworthy as the curve underneath it. Re-seat and remeasure before you build a filter on a feature that might be an artifact.
 - **Chasing a flat graph until it sounds dead.** The same trap as over-damping. Magnitude-flat isn't the goal, sounding right is.
@@ -62,4 +62,4 @@ EQ lives in your source: the player, the operating system, a little DSP box. It 
 
 ## What's Next
 
-EQ is the electronic half of tuning; [tuning with damping](/learn/tuning-with-damping) is the acoustic half, and you'll almost always use them together: damping for the physical problems, EQ for the residual shape. To see the time-domain problems EQ can't touch, [advanced measurement topics](/learn/advanced-measurement-topics) covers decay and distortion plots. And both [understanding frequency response](/learn/understanding-frequency-response) and the [benchmarking](/learn/benchmarking-with-public-measurements) chapter cover the targets you're aiming all of this at.
+EQ is the electronic half of tuning; [tuning with damping](/learn/tuning-with-damping) is the acoustic half, and you'll almost always use them together: damping for the physical problems, EQ for the residual shape. To see ringing and distortion on your own build, [advanced measurement topics](/learn/advanced-measurement-topics) covers decay and distortion plots. And both [understanding frequency response](/learn/understanding-frequency-response) and the [benchmarking](/learn/benchmarking-with-public-measurements) chapter cover the targets you're aiming all of this at.
