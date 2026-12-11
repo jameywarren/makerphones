@@ -4,8 +4,9 @@
 
 Planning docs ported from `_source/` and pruned to **resource mode** (the
 manual is the product; commerce is parked). `Project-Compass.md` at the
-repo root is authoritative for positioning, the canonical author bio, and
-voice — these docs defer to it.
+repo root is authoritative for positioning and voice — these docs defer
+to it. The author bio is owned by hq/BIOFACTS.md and hq/career/timeline.md;
+the Compass carries a dated copy.
 
 - `makerphones-project-overview.md` — mission, audience, principles,
   success measures, and what's parked. Rewritten to resource mode.
