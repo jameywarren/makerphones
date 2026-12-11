@@ -18,15 +18,15 @@ None of this replaces the technique in the earlier chapters. It's the layer on t
 
 ## A prototype is the easy twenty percent
 
-Making something sound great once, on your own head, is the fun part, and it's the small part. The hard eighty percent is making it sound the same on the next unit, and the next hundred: the tolerances, the pad that wears, the seal that varies from head to head, the driver that came from a different batch. The industry learns this the hard way, usually right after it falls in love with a prototype. You can learn it cheaply by respecting it early, which is the whole reason the consistency chapter exists.
+Making something sound great once, on your own head, is the fun part, and it's the small part. The hard eighty percent is making it sound the same on the next unit, and the next hundred: the tolerances, the pad that wears, the seal that varies from head to head, the driver that came from a different batch. The industry learns this the hard way, usually right after it falls in love with a prototype. You can learn it cheaply by respecting it early. That's the whole reason the consistency chapter exists.
 
 ## The seal and the pad *are* the sound
 
-More than you would believe. A huge fraction of what people call a headphone's signature is actually the pad and the seal, and both vary across heads, wear over time, and move the bass dramatically. I have watched a "voicing problem" turn out to be nothing but a tired pad. Treat the pad and the seal as first-class design elements, not afterthoughts, and don't chase a one-decibel tweak in the tuning when a pad swap moves things by five. [Ear pads and comfort](/learn/ear-pads-and-comfort) does as much acoustic work as anything in the design — the comfort is almost a side effect.
+More than you would believe. A huge fraction of what people call a headphone's signature is the pad and the seal, and both vary across heads, wear over time, and move the bass dramatically. I have watched a "voicing problem" turn out to be nothing but a tired pad. Treat the pad and the seal as first-class design elements, not afterthoughts, and don't chase a one-decibel tweak in the tuning when a pad swap moves things by five. [Ear pads and comfort](/learn/ear-pads-and-comfort) does as much acoustic work as anything in the design. The comfort is almost a side effect.
 
-## There is no free lunch — design is choosing trade-offs
+## There is no free lunch: design is choosing trade-offs
 
-Isolation versus openness and stage. Bass extension versus midrange purity. Comfort versus seal. Smooth versus detailed and vivid. Beginners try to maximize all of them at once and end up with mush, because these things genuinely pull against each other. Good design picks a coherent intent and trades deliberately toward it. Decide what this headphone is *for*, and who it's for, and how it'll be used, then trade in that direction on purpose. A headphone trying to be everything ends up vague, and people feel that even when they can't tell you why. [Open vs closed back design](/learn/open-vs-closed-back-design) is the first and biggest of these forks, but it's far from the only one.
+Isolation versus openness and stage. Bass extension versus midrange purity. Comfort versus seal. Smooth versus detailed and vivid. Beginners try to maximize all of them at once and end up with mush, because these things pull against each other. Good design picks a coherent intent and trades deliberately toward it. Decide what this headphone is *for*, and who it's for, and how it'll be used, then trade in that direction on purpose. A headphone trying to be everything ends up vague, and people feel that even when they can't tell you why. [Open vs closed back design](/learn/open-vs-closed-back-design) is the first and biggest of these forks, but it's far from the only one.
 
 ## Voice to an intent, not to a graph
 
@@ -38,35 +38,35 @@ Over-engineering is a trap. More parts means more variation, more cost, more way
 
 ## The driver and the pad dominate both cost and sound
 
-Everything else supports them. Spend your attention, and your budget, where it actually moves the needle. A beautiful cup wrapped around a mediocre driver is a beautiful disappointment, and no amount of careful damping rescues a driver that was the wrong choice. When you're deciding where to put effort, start from the two parts that determine most of the result and work outward.
+Everything else supports them. Spend your attention, and your budget, where it moves the needle. A beautiful cup wrapped around a mediocre driver is a beautiful disappointment, and no amount of careful damping rescues a driver that was the wrong choice. When you're deciding where to put effort, start from the two parts that determine most of the result and work outward.
 
-## What manufacturers actually optimize for
+## What manufacturers optimize for
 
 Visiting manufacturers and talking with their engineers taught me something: when you buy a commercial headphone, the acoustics are not the only thing that got optimized, and for most mass-market products they're not even the primary thing. The team balanced acoustics against manufacturing cost, assembly time, component yield, warranty return rate, packaging appeal, and competitive positioning against everything else at that price point. The acoustic engineer usually knows the headphone could sound better with different materials, and the margin doesn't support those materials. So it ships to hit the margin, even though the engineer knows it could sound better.
 
-That's not cynicism, it's just how product development works at scale, and it's completely reasonable given the constraints. But it changes how you read commercial products: some of their design decisions are compromises you don't have to make. You're not building to a margin, you have no assembly-line clock, and you can use materials and methods that would be impractical in production. Copy the good decisions, not the compromised ones.
+That's just how product development works at scale, and it's completely reasonable given the constraints. But it changes how you read commercial products: some of their design decisions are compromises you don't have to make. You're not building to a margin, you have no assembly-line clock, and you can use materials and methods that would be impractical in production. Copy the good decisions, not the compromised ones.
 
-## Every serious manufacturer measures — "by ear alone" is mostly mythology
+## Every serious manufacturer measures. "By ear alone" is mostly mythology
 
-The romantic idea that real audiophile designers work by ear and leave the test gear to the bean counters is, in my experience, backwards. Every serious manufacturer measures extensively, GRAS ear simulators, anechoic chambers, distortion rigs, and the listening sessions come *after* the measurements, not instead of them. The best work integrates both, which is exactly the discipline the [measurement chapters](/learn/why-measure-headphones) are trying to hand you. Don't let anyone talk you out of the rig.
+The romantic idea that real audiophile designers work by ear and leave the test gear to the bean counters is, in my experience, backwards. Every serious manufacturer measures extensively, GRAS ear simulators, anechoic chambers, distortion rigs, and the listening sessions come *after* the measurements, not instead of them. The best work integrates both. That's the discipline the [measurement chapters](/learn/why-measure-headphones) are trying to hand you. Don't let anyone talk you out of the rig.
 
-One thing that stays genuinely hidden, though, is damping. The specific combination of damping materials, their precise placement, and the reasoning behind those choices is some of the most proprietary knowledge in the industry. The ZMF damping patent is a rare public glimpse: most of it stays internal. The good news is that systematic measurement and iteration can reverse-engineer the *effects* even when the exact recipe stays locked in someone's lab.
+One thing that stays hidden, though, is damping. The specific combination of damping materials, their precise placement, and the reasoning behind those choices is some of the most proprietary knowledge in the industry. The ZMF damping patent is a rare public glimpse: most of it stays internal. Systematic measurement and iteration can reverse-engineer the *effects* even when the exact recipe stays locked in someone's lab.
 
 ## Expect to build more prototypes than you think
 
 If there's one number worth tattooing somewhere, it's this: serious headphone designs go through roughly `15–40 prototypes` before a version ships. The first one almost never sounds right, the fourth is closer, and the design the company ships might be revision twenty. So when a DIY builder gets frustrated and walks away after `3–4 iterations`, they're not failing, they're stopping early by professional standards. Version one is a draft whose whole job is to tell you what to fix in version two.
 
-## Where DIY builders actually win
+## Where DIY builders win
 
 For all that, you hold advantages no product company can touch. Your iteration is fast because cost isn't a variable in the loop: you can make ten damping changes over two weekends without a single margin meeting. You're fitting one specific head, so clamp, pad depth, and cup size can all be tuned for the person actually wearing them, which no mass-market product can do. You're free to chase walnut cups, odd driver pairings, and experimental damping, because the worst case is that you learn something and reprint. And you can document everything honestly: the tuning decisions and dead ends a company has to keep as competitive secrets, you can publish, and get feedback that makes the next build better.
 
 ## Listen to people who live with it
 
-Listen past the measurement, and past the loudest voice on the forum. What spec-sheets well and what people actually reach for every day are not always the same headphone. Real, long-term listening, is it comfortable for hours, is it fatiguing, do I keep coming back to it, tells you things a five-minute graph never will. Get your builds onto other heads and ask what they notice after a week, not after a minute. Forums chase whatever's fashionable. The person who just quietly keeps wearing your build — that's your real signal.
+Listen past the measurement, and past the loudest voice on the forum. What spec-sheets well and what people reach for every day are not always the same headphone. Real, long-term listening, is it comfortable for hours, is it fatiguing, do I keep coming back to it, tells you things a five-minute graph never will. Get your builds onto other heads and ask what they notice after a week, not after a minute. Forums chase whatever's fashionable. The person who just quietly keeps wearing your build is your real signal.
 
-## Stay humble — even after all those years, I get it wrong
+## Stay humble: even after all those years, I get it wrong
 
-I still misjudge things and iterate. Everyone does, at every level. Build many, measure, listen, kill your darlings, and stay curious. That isn't a beginner's disclaimer to be outgrown: it's the actual job, and the people who are best at it are the ones who never stopped treating it that way. You're learning in public, and so is everyone worth learning from.
+I still misjudge things and iterate. Everyone does, at every level. Build many, measure, listen, kill your darlings, and stay curious. That's the actual job, and the people who are best at it are the ones who never stopped treating it that way. You're learning in public, and so is everyone worth learning from.
 
 :::tip
 Before you obsess over the graph, do the boring checks: is the seal good, are the pads fresh and matched, does the headphone fit *your* head right. The large majority of "mystery" sound problems are one of those three, and chasing them in the tuning, when the real cause is a worn pad or a poor fit, is how you burn a whole weekend solving the wrong problem.
