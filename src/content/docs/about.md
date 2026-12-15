@@ -37,8 +37,7 @@ measured, and nothing has been print-verified yet. Its
 [design spec](/learn/first-chair-design-spec/) is in the build guides, and the source files live
 at [github.com/makerphones/first-chair](https://github.com/makerphones/first-chair).
 
-The Daily Driver, an open-back over-ear, is back in design as of December 2026, around a 50mm
-driver. It's being designed with AI as a
+The Daily Driver, an open-back over-ear, is in design too, around a 50mm driver. It's being designed with AI as a
 design partner, the workflow the
 [Designing Headphones with AI](/learn/designing-headphones-with-ai/) chapter lays out. Its
 [design spec](/learn/daily-driver-design-spec/) and
