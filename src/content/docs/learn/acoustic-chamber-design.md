@@ -84,11 +84,21 @@ A vent is just a deliberate, controlled leak. Opening a small hole relieves the 
 
 The catch is that venting trades isolation and bass quantity for evenness. A small vent smooths things; a large one bleeds away low-end punch and lets the outside world in. Where exactly to land that vent is the part you'll fiddle with most.
 
+### Holes in the baffle
+
+A rear vent opens the cup to the outside. A hole in the baffle beside the driver connects the air behind the diaphragm to the air in front of it. Those two sides are always pushing in opposite directions, so a bare hole lets the bass cancel. Cover the hole with cloth, felt, or paper and less air gets through, so you keep more of the bass. That makes the covering one of your main bass controls, on an open cup or a closed one, and it works separately from any rear vent.
+
+One builder using the 50mm Peerless HPD-50N25PR00-32 in an open-back [posted their results](https://forum.headphones.com/t/diy-headphone-adventure/16962). Sealing the baffle openings completely raised everything from 400Hz down by more than 10dB. They settled on felt over the openings with paper towel behind it, the paper cut back until it covered about a third of the area. That was measured on a homemade rig, so take it as one builder's report and don't expect the same numbers.
+
+To try it, keep the holes inside the pad's inner opening so they lead into the front chamber. Leave a flat ring around them on the baffle so the covering has something to stick to. Tape it on while you're testing, and glue it once you've settled on a material.
+
 ## The front cavity shapes the top end
 
 The front chamber, diaphragm to ear, is set by how deep your cup is and how thick your pad is. It does less for the bass and more for the upper midrange and treble, and for the sense of how close or distant the sound feels. A deeper front cavity tends to move treble peaks downward and push the presentation back, making it feel more spacious or more distant; a shallow cavity brings the sound forward and brighter. This region is also where the resonance that gives headphones their characteristic presence lives, so small changes here are audible.
 
 Because the pad sets so much of this distance, treat pad depth as part of the acoustic design, a sound decision as much as a comfort one: see [ear pads and comfort](/learn/ear-pads-and-comfort). Swapping to a thicker pad changes how the headphone feels on your head, and it also re-voices the top end.
+
+You can also change the angle of the driver. The builder with the Peerless driver tilted it 8 degrees, moved it slightly forward, and liked the result. With the bare driver in front of a 3D-printed ear, tilting it moved a peak at 7kHz higher. Moving it farther away evened out the treble and raised it above about 4kHz, where you'd normally expect distance to cost you treble. They also warned that the curves would change once the driver was in a cup. If you want to experiment with angle, print a second baffle and measure the two against each other.
 
 ## Design for room to tune
 

@@ -30,6 +30,8 @@ A decay plot (you'll see it called cumulative spectral decay, a waterfall, or a 
 
 This is the single most useful "advanced" plot for a builder, because it shows you exactly which frequencies are misbehaving, the ones to chase with damping or a structural fix, and it shows you whether your fix worked. A clean, fast decay is the tight, controlled sound you're after. Long tails are the smear and fatigue you're trying to get rid of.
 
+When you compare two decay plots, compare each frequency against its own starting level. Look at how many decibels it has dropped after the same number of milliseconds. If you go by absolute level, anything your change made quieter sinks into the floor sooner, and it looks like it's decaying faster when it only started lower.
+
 ## Impulse and step response
 
 The impulse and step responses show the driver's raw reaction to a sharp input in the time domain: how it starts and how it stops. A clean impulse rises sharply and settles quickly back to the line; a messy one wobbles, overshoots, or shows a delayed second bump. That second bump is the tell you care about: it usually means a reflection or resonance bouncing around inside the cup and arriving late, the same problem the decay plot shows from a different angle.
