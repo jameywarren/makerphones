@@ -98,7 +98,9 @@ The front chamber, diaphragm to ear, is set by how deep your cup is and how thic
 
 Because the pad sets so much of this distance, treat pad depth as part of the acoustic design, a sound decision as much as a comfort one: see [ear pads and comfort](/learn/ear-pads-and-comfort). Swapping to a thicker pad changes how the headphone feels on your head, and it also re-voices the top end.
 
-You can also change the angle of the driver. The builder with the Peerless driver tilted it 8 degrees, moved it slightly forward, and liked the result. With the bare driver in front of a 3D-printed ear, tilting it moved a peak at 7kHz higher. Moving it farther away evened out the treble and raised it above about 4kHz, where you'd normally expect distance to cost you treble. They also warned that the curves would change once the driver was in a cup. If you want to experiment with angle, print a second baffle and measure the two against each other.
+You can also change the angle of the driver. The builder with the Peerless driver tilted it 8 degrees, moved it slightly forward, and liked the result. With the bare driver in front of a 3D-printed ear, tilting it moved a peak at 7kHz higher. Moving it farther away evened out the treble and raised it above about 4kHz, where you'd normally expect distance to cost you treble. They also warned that the curves would change once the driver was in a cup.
+
+In the most basic sense, the closer the driver is, the more treble you get, and I've confirmed that by listening. But in a finished headphone, moving the driver can also change the size of the chamber, and that could change the sound too. If you want to experiment with angle, print a second baffle and measure the two against each other.
 
 ## Design for room to tune
 
